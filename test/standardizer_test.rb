@@ -275,6 +275,12 @@ class StandardizerCharacterizationTest < ActiveSupport::TestCase
     end
   end
 
+  # The result is plain text: escape it before rendering it as HTML.
+  def test_utf8_encode_returns_plain_text_not_html
+    assert_equal '<b>Boston</b>', Standardizer.utf8_encode('&lt;b&gt;Boston&lt;/b&gt;')
+    assert_equal 'Boston', Standardizer.utf8_encode('<script>x</script>Boston')
+  end
+
   def test_utf8_encode_of_non_strings
     assert_equal '', Standardizer.utf8Encode(nil)
     assert_equal '5', Standardizer.utf8Encode(5)

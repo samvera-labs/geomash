@@ -101,6 +101,10 @@ module Geomash
       end
 
       # TODO: Better name for this. Should be part of an overall helper gem.
+      #
+      # Returns plain text, not HTML: real tags and script/style content are
+      # dropped and entity-encoded markup (&lt;b&gt;) is decoded to the literal
+      # characters, so callers must escape the result when rendering it as HTML.
       def utf8_encode(value)
         text = value.to_s.gsub(/\r?\n?\t/, ' ').gsub(/\r?\n/, ' ').gsub(%r{<br\s*/>}, ' ')
 

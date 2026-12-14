@@ -76,8 +76,10 @@ module Geomash
         body ? Reply.new(200, body) : reply
       end
 
+      # Sorted name=value pairs; a :username in +params+ is left out as well.
       def cache_parts(params)
-        params.sort_by { |name, _value| name.to_s }.map { |name, value| "#{name}=#{value}" }.join('&')
+        params.reject { |name, _value| name.to_s == 'username' }
+              .sort_by { |name, _value| name.to_s }.map { |name, value| "#{name}=#{value}" }.join('&')
       end
 
       def cacheable?(reply)

@@ -246,6 +246,17 @@ class GeonamesTest < ActiveSupport::TestCase
     assert_requested stub, times: 1
   end
 
+  def test_a_username_in_the_params_is_not_part_of_the_cache_key
+    stub = stub_request(:get, %r{\Ahttp://api\.geonames\.org/hierarchy})
+           .to_return(status: 200, body: geonames_fixture('hierarchy_4984500.xml'))
+
+    %w[first-user second-user].each do |name|
+      Geomash::Geonames.send(:get, 'hierarchy', lang: 'en', geonameId: '4984500', username: name)
+    end
+
+    assert_requested stub, times: 1
+  end
+
   def test_a_timeout_is_retried_and_then_reported_without_caching
     stub = stub_request(:get, %r{\Ahttp://api\.geonames\.org/hierarchy}).to_timeout
     sleeps = []

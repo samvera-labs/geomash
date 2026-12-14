@@ -16,6 +16,7 @@ module Geomash
     UNSET_GOOGLE_PREMIER = %w[key client channel].freeze
     # A request that failed on the network is tried this often before giving up.
     MAX_ATTEMPTS = 3
+    private_constant :UNSET_MAPQUEST_KEY, :UNSET_BING_KEY, :UNSET_GOOGLE_KEY, :UNSET_GOOGLE_PREMIER, :MAX_ATTEMPTS
 
     class << self
       def cache_enabled
