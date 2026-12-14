@@ -186,7 +186,7 @@ It is safe to leave on without a configured geocoder cache.
 * **Geonames:** answers are cached through `Geomash::Cache` (never an error answer, and the username is not part of the
   key), requests time out (5 s connect, 20 s total) and a timeout is retried like an HTTP 500. After three failed
   attempts the search raises a generic error and `get_geonames_data` returns `{}`. The service is still reached over
-  plain `http://` (its https certificate does not verify), so the username is sent unencrypted.
+  `http://` because its https certificate does not verify (TLS verification is not switched off).
 * **`Standardizer` changes:** `strip_value` and `LCSHize` no longer use `Fixnum` (they raised `NameError` on Ruby 3.2+
   for most input) and `utf8Encode` no longer needs ActionView. It uses Nokogiri's HTML5 parser, so entities written
   without a semicolon (`&amp`, `&copy`) are decoded too, and script and style text is dropped. Snake_case aliases

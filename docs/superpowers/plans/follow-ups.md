@@ -29,9 +29,6 @@ it; if it is kept, fix it then.
 
 ## Geonames
 
-* The Geonames https certificate does not verify from the dev machine, so the gem
-  keeps plain `http://api.geonames.org` (the username is therefore sent unencrypted;
-  use an account that is fine with that). TLS verification is deliberately never
-  switched off. Revisit if Geonames fixes the certificate.
-* Re-recording the Geonames cassettes: `GEONAMES_USERNAME=... bundle exec rake geonames:record`
-  (real, throttled requests; the default suite replays them offline).
+* The Geonames https certificate does not verify, so the gem uses `http://api.geonames.org`.
+  TLS verification is deliberately never switched off. Revisit if the certificate is fixed.
+* Re-record the cassettes with `GEONAMES_USERNAME=... bundle exec rake geonames:record`.
