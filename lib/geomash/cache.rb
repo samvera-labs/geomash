@@ -92,21 +92,26 @@ module Geomash
 
       # Best-effort coalescing of concurrent fetches of one cold key: the first
       # caller holds the key's mutex while it fetches. Later callers wait for it,
-      # then fetch themselves (a warm hit, or a retry after a failure). A mutex
-      # is freed when its block raises or its thread is interrupted. Waiting on a
-      # mutex this thread holds (same key inside its own block) raises ThreadError.
+      # then fetch themselves (a warm hit, or a retry after a failure). Taking and
+      # releasing the mutex run with Thread#raise deferred, so an interrupt can
+      # only land in the caller's block or the wait, never between lock and
+      # unlock. Waiting on a mutex this thread holds (the same key inside its own
+      # block) raises ThreadError.
       def single_flight(key)
-        lock = GUARD.synchronize { flights[key] ||= Mutex.new }
-        unless lock.try_lock
-          lock.synchronize { nil }
-          return yield
-        end
-
-        begin
-          yield
-        ensure
-          lock.unlock
-          GUARD.synchronize { flights.delete(key) if flights[key].equal?(lock) }
+        Thread.handle_interrupt(Object => :never) do
+          lock = GUARD.synchronize { flights[key] ||= Mutex.new }
+          leader = lock.try_lock
+          begin
+            Thread.handle_interrupt(Object => :immediate) do
+              lock.synchronize { nil } unless leader
+              yield
+            end
+          ensure
+            if leader
+              lock.unlock
+              GUARD.synchronize { flights.delete(key) if flights[key].equal?(lock) }
+            end
+          end
         end
       end
 
