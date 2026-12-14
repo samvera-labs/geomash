@@ -7,6 +7,10 @@ makes them, and move them under a version heading when releasing.
 
 ## [Unreleased]
 
+### Changed
+
+- `Geomash::Cache` is simplified (a per-key lock instead of its own scheduler) with no API change, and the test app now redacts credentials from its log.
+
 ## [0.6.0]
 
 0.6.0 is a breaking release; "Upgrading to 0.6.0" in the README has the details and reasons.

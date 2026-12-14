@@ -46,6 +46,8 @@ further details.
 
 ## Development setup and tests
 
+A tool-neutral guide for contributors and coding agents is in [docs/AGENTS.md](docs/AGENTS.md).
+
 Geomash is a plain Ruby gem (Ruby >= 3.3, developed on 3.4; CI runs 3.3 and 3.4); Rails is optional.
 
 ```

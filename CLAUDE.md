@@ -16,6 +16,8 @@ Geomash is a Ruby gem (Ruby >= 3.3 per the gemspec; developed on 3.4, CI runs 3.
 
 ## Commands
 
+A tool-neutral contributor/agent guide is in `docs/AGENTS.md`.
+
 ```bash
 bundle install
 bundle exec rake                      # default task = full test suite (offline, replays cassettes)
@@ -45,7 +47,7 @@ Notes:
 
 - Config is read from `<app_root>/config/geomash.yml`, keyed by environment (`Geomash.config` in `lib/geomash.rb`). Outside Rails, `app_root` is `.` and env is `development`, so when running from a checkout the file is `config/geomash.yml` (gitignored; copy from `config/geomash.yml.sample`). The test suite uses `test/internal/config/geomash.yml` (placeholder values only).
 - TGN lookups are enabled unless the config sets `tgn_enabled: false` (`Geomash::TGN.tgn_enabled?`). Caching options (`cache_enabled`, `cache_ttl`, `cache_empty_ttl`, `cache_store`) are documented in the sample config and in `lib/geomash/cache.rb`. `cache_store` takes a store name (`memory`, `null_store`, `redis_cache_store`, `mem_cache_store`; an unknown name raises); anything with options (and any `file_store` path) is set in Ruby with `Geomash.cache_store = [:redis_cache_store, { url: ... }]` (any `ActiveSupport::Cache.lookup_store` argument).
-- **The suite is offline.** `test/test_helper.rb` runs WebMock with `disable_net_connect!` and VCR cassettes in `test/cassettes/` (Getty traffic in `tgn*/` and `geomash/`, Geonames traffic in `geonames/`) plus recorded geocoder fixtures in `test/fixtures/`. No test may make a real HTTP call; a request that no cassette answers is refused and fails the test (`with_getty_cassette` / `with_geonames_cassette`). Cassettes are scrubbed of credentials and session headers before being written (`test/support/helpers.rb`).
+- **The suite is offline.** `test/test_helper.rb` runs WebMock with `disable_net_connect!` and VCR cassettes in `test/cassettes/` (Getty traffic in `tgn*/` and `geomash/`, Geonames traffic in `geonames/`) plus recorded geocoder fixtures in `test/fixtures/`. No test may make a real HTTP call; a request that no cassette answers is refused and fails the test (`with_getty_cassette` / `with_geonames_cassette`). Cassettes are scrubbed of credentials and session headers before being written (`test/support/helpers.rb`). The test app redacts credentials (`username`, `key`, tokens ...) from its log via `test/internal/config/initializers/filter_parameter_logging.rb`.
 - Tests are plain Minitest/`ActiveSupport::TestCase` (no `minitest/mock`; stub with plain Ruby objects/singleton methods) using Combustion (`test/internal`) as a minimal Rails app.
 - **Re-recording Getty cassettes** is a deliberate, networked step:
 
