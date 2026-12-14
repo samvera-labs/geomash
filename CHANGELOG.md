@@ -16,7 +16,9 @@ makes them, and move them under a version heading when releasing.
 0.6.0 is a breaking release; "Upgrading to 0.6.0" in the README has the details and reasons.
 
 ### Added
-- Ruby 3.4 support: the gem loads without warnings on 3.4 and still supports Ruby 3.3 (`required_ruby_version >= 3.3`).
+- Ruby 3.4 support: it is the recommended and default version and the gem loads without warnings on it. Ruby 3.3 stays
+  supported until its end of life in March 2027 (`required_ruby_version >= 3.3`). Ruby 4.0 support is in development
+  (CI runs it without blocking).
 - `Geomash::Text.ascii`, which folds accents and typographic punctuation to ASCII for comparisons.
 - `Geomash::Getty` (Linked Art place documents and SPARQL at `data.getty.edu`) behind the unchanged `Geomash::TGN`
   facade, with bounded retries, negative caching of unknown places, and one followed redirect to another TGN id.
@@ -28,7 +30,7 @@ makes them, and move them under a version heading when releasing.
 - `Geomash.deprecator`; Mapquest support is deprecated (one warning per process when a Mapquest request is made).
 - Snake_case aliases `Standardizer.lcshize` and `Standardizer.utf8_encode`.
 - Recorded VCR cassettes for Getty and Geonames (`rake getty:record`, `rake geonames:record`), RuboCop, GitHub Actions
-  CI for Ruby 3.3 and 3.4 on Rails 7.2, 8.0 and 8.1, and Appraisal gemfiles.
+  CI for Ruby 3.3, 3.4 and 4.0 (4.0 non-blocking) on Rails 7.2, 8.0 and 8.1, and Appraisal gemfiles.
 
 ### Changed
 - Getty identifiers live in one place, `Geomash::Getty::Vocab`.

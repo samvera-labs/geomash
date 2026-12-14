@@ -7,7 +7,8 @@ tooling is required: the same rules apply to a person with an editor.
 
 ## Ground rules
 
-- Ruby >= 3.3 must keep working while 3.4 is the development default. RuboCop targets 3.4, so do not use 3.4-only
+- Ruby 3.4 is the recommended version and the development default. Ruby 3.3 must keep working until its end of life
+  (March 2027); Ruby 4.0 support is still in development (CI runs it, non-blocking). RuboCop targets 3.4, so do not use 3.4-only
   syntax such as the `it` block parameter.
 - The gem works without Rails and with ActiveSupport 7.2 through 8.x. Use `Rails.*` only when it is defined.
 - The public API stays stable. Rename with a delegating alias; keep a constant that is no longer used with

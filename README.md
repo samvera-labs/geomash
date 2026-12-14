@@ -160,11 +160,19 @@ again. Only that term's entry is removed; blank results are not treated as failu
 
 It is safe to leave on without a configured geocoder cache.
 
+## Ruby support
+
+| Ruby | Status |
+|---|---|
+| 3.4 | Recommended and the development default (`.ruby-version`). |
+| 3.3 | Supported until Ruby 3.3 reaches end of life in March 2027; the code must keep working on it until then. |
+| 4.0 | Support is in development. CI runs it, but a failure there does not block a change. |
+
 ## Upgrading to 0.6.0
 
 0.6.0 is a breaking release.
 
-* **Requirements:** Ruby >= 3.3 (3.4 is the development default and loads without warnings) and ActiveSupport 7.2 or newer (Rails is optional; 7.2 through 8.1 are tested).
+* **Requirements:** Ruby >= 3.3 (3.4 is recommended and loads without warnings; see "Ruby support") and ActiveSupport 7.2 or newer (Rails is optional; 7.2 through 8.1 are tested).
 * **stringex is no longer a dependency.** Accent folding for comparisons now lives in `Geomash::Text.ascii`.
 * **TGN now uses Getty's current endpoints** (Linked Art and SPARQL at `data.getty.edu`) instead of the old TGN
   vocabulary files. The shape of the hashes is unchanged, but values come from Getty's current data, so some

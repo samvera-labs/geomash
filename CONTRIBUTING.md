@@ -48,7 +48,7 @@ further details.
 
 A tool-neutral guide for contributors and coding agents is in [docs/AGENTS.md](docs/AGENTS.md).
 
-Geomash is a plain Ruby gem (Ruby >= 3.3, developed on 3.4; CI runs 3.3.14, 3.4.13 and 4.0.10, the last one non-blocking); Rails is optional.
+Geomash is a plain Ruby gem (Ruby 3.4 recommended and the default; 3.3 supported until its end of life in March 2027; 4.0 support is in development; CI runs 3.3.14, 3.4.13 and 4.0.10, the last one non-blocking); Rails is optional.
 
 ```
 bundle install
