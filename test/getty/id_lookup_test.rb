@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 require 'test_helper'
-require 'cgi'
+require 'uri'
 require 'json'
 
 # IdLookup against canned SPARQL answers. Every search the lookup sends is
@@ -44,7 +44,7 @@ class GettyIdLookupTest < ActiveSupport::TestCase
   end
 
   def answer(request)
-    query = CGI.parse(request.body).fetch('query').first
+    query = URI.decode_www_form(request.body).to_h.fetch('query')
     @queries << query
     _, id = @rules.find { |needles, _| needles.all? { |needle| query.include?(needle) } }
     bindings = id ? [{ 'id' => { 'type' => 'literal', 'value' => id.to_s } }] : []

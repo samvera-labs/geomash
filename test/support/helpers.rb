@@ -6,7 +6,7 @@ GEONAMES_FIXTURE_DIR = File.expand_path('../fixtures/geonames', __dir__)
 PARSER_RESULTS_FIXTURE = File.expand_path('../fixtures/parser_results.yml', __dir__)
 
 require 'json'
-require 'cgi'
+require 'cgi/escape'
 require 'yaml'
 
 module GeomashTestHelpers

@@ -48,7 +48,7 @@ further details.
 
 A tool-neutral guide for contributors and coding agents is in [docs/AGENTS.md](docs/AGENTS.md).
 
-Geomash is a plain Ruby gem (Ruby >= 3.3, developed on 3.4; CI runs 3.3 and 3.4); Rails is optional.
+Geomash is a plain Ruby gem (Ruby >= 3.3, developed on 3.4; CI runs 3.3.14, 3.4.13 and 4.0.10, the last one non-blocking); Rails is optional.
 
 ```
 bundle install
@@ -197,7 +197,7 @@ be considered for inclusion in the code base and history of this repository.
 We adopted [Github's Pull Request Review](https://help.github.com/articles/about-pull-request-reviews/) for our repositories.
 Common checks that may occur in our repositories:
 
-1. GitHub Actions (`.github/workflows/ci.yml`) - runs the test suite on Ruby 3.3 and 3.4 against Rails 7.2, 8.0 and 8.1 (the 8.1 job is non-blocking), and RuboCop
+1. GitHub Actions (`.github/workflows/ci.yml`) - runs the test suite on Ruby 3.3.14, 3.4.13 and 4.0.10 against Rails 7.2, 8.0 and 8.1 (the 8.1 job is non-blocking), and RuboCop
 2. RuboCop - where we check for style violations
 3. Approval Required - Github enforces at least one person approve a pull request. Also, all reviewers that have chimed in must approve.
 

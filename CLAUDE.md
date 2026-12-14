@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Geomash is a Ruby gem (Ruby >= 3.3 per the gemspec; developed on 3.4, CI runs 3.3 and 3.4; RuboCop targets 3.4, so never use 3.4-only syntax such as the `it` block parameter) that parses free-text geographic strings (addresses, "Paris, France", LCSH subjects like "Women--Employment--Massachusetts--Holyoke") into hierarchical data plus coordinates, and matches them to Getty TGN and Geonames IDs. It is plain Ruby with no Rails dependency; it only uses `Rails.root`/`Rails.env`/`Rails.logger` opportunistically when present.
+Geomash is a Ruby gem (Ruby >= 3.3 per the gemspec; developed on 3.4, CI runs 3.3.14, 3.4.13 and 4.0.10 (4.0 is non-blocking); RuboCop targets 3.4, so never use 3.4-only syntax such as the `it` block parameter) that parses free-text geographic strings (addresses, "Paris, France", LCSH subjects like "Women--Employment--Massachusetts--Holyoke") into hierarchical data plus coordinates, and matches them to Getty TGN and Geonames IDs. It is plain Ruby with no Rails dependency; it only uses `Rails.root`/`Rails.env`/`Rails.logger` opportunistically when present.
 
 ## Design notes
 

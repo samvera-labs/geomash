@@ -17,12 +17,12 @@ jobs:
     name: Ruby ${{ matrix.ruby }} / ${{ matrix.gemfile }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    # Rails 8.1 is not a required check yet; its failures do not block.
-    continue-on-error: ${{ matrix.gemfile == 'rails_8_1_stable' }}
+    # Rails 8.1 and Ruby 4.0 are not required checks yet; their failures do not block.
+    continue-on-error: ${{ matrix.gemfile == 'rails_8_1_stable' || matrix.ruby == '4.0.10' }}
     strategy:
       fail-fast: false
       matrix:
-        ruby: ['3.3', '3.4']
+        ruby: ['3.3.14', '3.4.13', '4.0.10']
         gemfile: [rails_7.2, rails_8_stable, rails_8_1_stable]
     env:
       BUNDLE_GEMFILE: gemfiles/${{ matrix.gemfile }}.gemfile
@@ -47,6 +47,6 @@ jobs:
           persist-credentials: false
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4'
+          ruby-version: '3.4.13'
           bundler-cache: true
       - run: bundle exec rubocop
