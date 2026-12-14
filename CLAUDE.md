@@ -63,7 +63,7 @@ Notes:
 All code lives under `lib/geomash/` and is wired together by `lib/geomash.rb`. Everything is class/module methods (no instances to manage), and everything that talks to Getty is stateless and thread-safe.
 
 **`Geomash.parse(term, parse_term = false)`** is the main pipeline:
-1. `Parser` (provider code in `parser/`) geocodes the string, falling through on blank results: `parse_mapquest_api` -> `parse_bing_api` -> `parse_google_api`. Each returns a normalized hash (`:city_part`, `:state_part`, `:country_part`, `:street_part`, coordinates, etc.). `parse_term = true` first runs `Standardizer.parse_for_geographic_term` to extract the geographic piece of an LCSH-style subject (USA only).
+1. `Parser` (provider code in `parser/`) geocodes the string, falling through on blank results: `parse_mapquest_api` (deprecated: warns once per process via `Geomash.deprecator` when a Mapquest key is configured and a request is made; behaviour unchanged) -> `parse_bing_api` -> `parse_google_api`. Each returns a normalized hash (`:city_part`, `:state_part`, `:country_part`, `:street_part`, coordinates, etc.). `parse_term = true` first runs `Standardizer.parse_for_geographic_term` to extract the geographic piece of an LCSH-style subject (USA only).
 2. If a country was found, `TGN.tgn_id_from_geo_hash` looks up a TGN ID. If that misses, or the match differs from the original string and a state is present, it retries with `Standardizer.try_with_entered_names` (using the originally entered names rather than the geocoder's) and keeps whichever result has the greater `:parse_depth`.
 3. `Geonames.geonames_id_from_geo_hash` adds a `:geonames` match.
 

@@ -21,8 +21,8 @@ not used. TGN is the exception: it needs no key, so it stays enabled unless `tgn
     geonames API account: http://www.geonames.org/login
 
     Mapquest API key: http://developer.mapquest.com/web/products/open
-    (NOTE: Recommended to skip this API key. I can't get reliable / good results. I've left in support just in case
-    someone wants to still use it or can improve this).
+    (NOTE: Mapquest support is deprecated and may be removed in a future release; configure `bing_key` or `google_key`
+    instead. See "Deprecations" below.)
 
     Bing API key: http://www.bingmapsportal.com
     (NOTE: Only semi-reliable as a geographic source. Recommended to skip this as well).
@@ -32,6 +32,15 @@ you have (the file is keyed by environment). The sample contains placeholders on
 so keep real keys out of version control. If you have checked this repository out directly, run `rake` in the root to
 run the unit tests (see "Running the tests" below; the suite uses its own committed config in `test/internal/config`
 and needs no keys).
+
+## Deprecations
+
+Mapquest support is deprecated and may be removed in a future release (no decision has been made). Behaviour is
+unchanged: when a `mapquest_key` is configured, Mapquest is still tried first. The first time a request to Mapquest is
+about to be made, `Geomash.deprecator` (an `ActiveSupport::Deprecation`) warns once per process with a message that
+contains neither the key nor the searched text. Apps that never set a `mapquest_key` see nothing. To silence it, set
+`Geomash.deprecator.silenced = true`; to route it somewhere else, set `Geomash.deprecator.behavior`. To move off
+Mapquest, remove `mapquest_key` and configure `bing_key` or `google_key`.
 
 ## Usage
 
@@ -168,6 +177,8 @@ It is safe to leave on without a configured geocoder cache.
   `geomash.yml` is ignored without error; you can delete it.
 * **`tgn_enabled: false` now really disables TGN lookups.** Before, the setting had no effect.
 * `TGN.get_tgn_data` and `TGN.tgn_id_from_geo_hash` return `nil` when Getty is unreachable.
+* **Deprecated:** Mapquest support (see "Deprecations" above). Nothing changes yet; a `mapquest_key` now produces a
+  one-time deprecation warning.
 * **Known limits of the ID lookup:** first-level divisions are searched a bounded number of levels below the country
   (1 below the United States, 2 below other countries), so a state-type place nested deeper is reported as not found
   and the lookup stops at the country. A city lookup without a state in a very large country can exceed the SPARQL

@@ -16,11 +16,16 @@ refactoring pass, not point fixes:
 
 Failing inputs so far: none recorded yet.
 
-## Mapquest US comparison bug (owner deferred)
+## Mapquest: deprecated, removal decision pending
 
-`Parser.parse_mapquest_api` compares the country name against `iso_short_name` in a way
-that misses the US. One test is skipped for it. Decide and fix together with the
-parser work.
+Mapquest support is now deprecated (`Geomash.deprecator` warns once per process when a
+`mapquest_key` is configured and a Mapquest request is made; behaviour is unchanged).
+The owner has not decided whether to remove it.
+
+While that is pending, the US comparison bug stays unfixed: `Parser.parse_mapquest_api`
+compares the country name against `iso_short_name` in a way that misses the US with the
+countries gem 8.x. One test is skipped for it. If Mapquest is removed, the bug goes with
+it; if it is kept, fix it then.
 
 ## Geonames
 

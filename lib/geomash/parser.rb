@@ -62,6 +62,7 @@ module Geomash
       end
 
       # Mapquest allows unlimited requests - start here?
+      # Deprecated: warns once per process, when a request is about to be made.
       def parse_mapquest_api(term, parse_term_flag = false)
         return {} if mapquest_key == UNSET_MAPQUEST_KEY
 
@@ -71,6 +72,7 @@ module Geomash
         # Messed up with just neighborhoods. Example: Hyde Park (Boston, Mass.)
         return {} if Terms.google_only?(searched)
 
+        Deprecation.warn_once(:mapquest, Deprecation::MAPQUEST)
         configure_geocoder(:mapquest, api_key: mapquest_key)
         found = Mapquest.parts(geocode(:mapquest, searched), searched)
         found.empty? ? {} : { original_term: term, standardized_term: searched }.merge(found)

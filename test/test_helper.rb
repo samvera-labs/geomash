@@ -54,3 +54,7 @@ end
 
 ActiveSupport::TestCase.include GeomashTestHelpers
 ActiveSupport::TestCase.setup { GeomashTestHelpers.clear_unhandled_requests }
+
+# Deprecation warnings stay out of the suite's output; test/deprecation_test.rb
+# turns them back on for the tests that assert them.
+Geomash.deprecator.silenced = true

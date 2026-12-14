@@ -13,6 +13,7 @@ require 'active_support/core_ext/hash'
 
 module Geomash
   require 'geomash/version'
+  require 'geomash/deprecation'
   require 'geomash/text'
   require 'geomash/cache'
   require 'geomash/geocoder_cache_store'

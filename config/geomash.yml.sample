@@ -2,7 +2,8 @@ development:
   #NOTE: false really disables TGN lookups (get_tgn_data and tgn_id_from_geo_hash return nil without any request). Omitted means enabled.
   tgn_enabled: true
   geonames_username: <username>
-  #NOTE: Mapquest is super unreliable on its matches...
+  #NOTE: Mapquest is super unreliable on its matches, and support for it is deprecated (it may be removed in a future
+  #release). Leave the key out and configure bing_key or google_key instead.
   mapquest_key: <mapquest_key>
   #NOTE: Bing also fairly unreliable but mostly works...
   bing_key: <bing_key>
@@ -25,7 +26,8 @@ test: &TEST_
   #NOTE: false disables TGN lookups; omitted means enabled.
   tgn_enabled: true
   geonames_username: <username>
-  #NOTE: Mapquest is super unreliable on its matches...
+  #NOTE: Mapquest is super unreliable on its matches, and support for it is deprecated (it may be removed in a future
+  #release). Leave the key out and configure bing_key or google_key instead.
   mapquest_key: <mapquest_key>
   #NOTE: Bing also fairly unreliable but mostly works...
   bing_key: <bing_key>
@@ -48,7 +50,8 @@ production:
   #NOTE: false disables TGN lookups; omitted means enabled.
   tgn_enabled: true
   geonames_username: <username>
-  #NOTE: Mapquest is super unreliable on its matches...
+  #NOTE: Mapquest is super unreliable on its matches, and support for it is deprecated (it may be removed in a future
+  #release). Leave the key out and configure bing_key or google_key instead.
   mapquest_key: <mapquest_key>
   #NOTE: Bing also fairly unreliable but mostly works...
   bing_key: <bing_key>
