@@ -28,5 +28,5 @@ parser work.
   keeps plain `http://api.geonames.org` (the username is therefore sent unencrypted;
   use an account that is fine with that). TLS verification is deliberately never
   switched off. Revisit if Geonames fixes the certificate.
-* Live checks: `GEOMASH_LIVE_GEONAMES_USERNAME=... bundle exec rake geonames:live`
-  (not part of the default suite).
+* Re-recording the Geonames cassettes: `GEONAMES_USERNAME=... bundle exec rake geonames:record`
+  (real, throttled requests; the default suite replays them offline).

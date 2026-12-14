@@ -9,7 +9,8 @@ require 'test_helper'
 #   test/fixtures/parser_results.yml (what a real Parser run returns).
 # * TGN lookups replay Getty's recorded answers (test/cassettes/geomash/<test>.yml,
 #   one cassette per test; re-record with `rake getty:record TEST=test/geomash_test.rb`).
-# * Geonames answers come from the canned XML in test/fixtures/geonames.
+# * Geonames lookups replay recorded answers (test/cassettes/geonames/geomash/<test>.yml,
+#   one cassette per test; re-record with `rake geonames:record TEST=test/geomash_test.rb`).
 #
 # The geocoder step is not exercised here (see parser_test.rb); what is checked
 # is the pipeline: provider fall-through, the TGN retry with the entered names
@@ -22,28 +23,6 @@ require 'test_helper'
 # Baden-Wurttemberg . No matches http://vocab.getty.edu/tgn/7003692
 
 class GeomashTest < ActiveSupport::TestCase
-  # Geonames search text (the q parameter) => canned answer. The ids are the
-  # ones the original live test expected; they are replayed, not looked up.
-  GEONAMES_SEARCH = {
-    'Massachusetts, United States' => 'search_6254926.xml',
-    'Chicopee, Massachusetts, United States' => 'search_4933002.xml',
-    'Rudolfsheim-Fünfhaus, Vienna, Austria' => 'search_2779138.xml',
-    'Baden-Wurttemberg, Germany' => 'search_2953481.xml',
-    'United States' => 'search_6252001.xml',
-    'Abbeville, Hauts-de-France, France' => 'search_3038789.xml',
-    'Boston, Massachusetts, United States' => 'search_4930956.xml',
-    'New York, New York, United States' => 'search_5128581.xml',
-    'Washington, District of Columbia, United States' => 'search_4140963.xml',
-    'Roxbury, Massachusetts, United States' => 'search_4949151.xml',
-    'Vietnam' => 'search_1562822.xml',
-    'Tokyo, Japan' => 'search_1850147.xml',
-    'Atlanta, Michigan, United States' => 'search_atlanta_michigan.xml',
-    'South Korea' => 'search_1835841.xml',
-    'Northern Ireland, United Kingdom' => 'search_2641364.xml',
-    'Ho Chi Minh City, Ho Chi Minh, Vietnam' => 'search_1566083.xml',
-    'Chestnut Hill, Massachusetts, United States' => 'search_4932957.xml'
-  }.freeze
-
   # Fixtures for the pipeline tests below.
   TERM = 'Boston, MA'
   BOSTON = {
@@ -71,7 +50,6 @@ class GeomashTest < ActiveSupport::TestCase
     # A fresh cache per test, so the cassette holds every request the test needs
     # whatever order the tests run in (a query asked twice is asked once).
     Geomash.cache_store = ActiveSupport::Cache::MemoryStore.new
-    stub_geonames(search: GEONAMES_SEARCH)
   end
 
   def teardown
@@ -79,13 +57,35 @@ class GeomashTest < ActiveSupport::TestCase
     super
   end
 
-  # Geomash.parse with canned geocoder answers and Getty replayed from this
-  # test's cassette.
+  # Geomash.parse with canned geocoder answers and Getty and Geonames replayed
+  # from this test's cassettes.
   def parse(term, parse_term = false)
     cassette = "geomash/#{name.delete_prefix('test_')}"
     with_getty_cassette(cassette) do
-      stub_parser_results(parser_results_fixture) { Geomash.parse(term, parse_term) }
+      stub_parser_results(parser_results_fixture) do
+        with_recorded_geonames(cassette) { Geomash.parse(term, parse_term) }
+      end
     end
+  end
+
+  # Opens the Geonames cassette around each Geonames lookup only, so that while
+  # recording, Getty requests go to the Getty cassette and Geonames requests to
+  # the Geonames one. A lookup retried without its finest part calls itself;
+  # that inner call stays inside the cassette already open.
+  def with_recorded_geonames(cassette, &)
+    original = Geomash::Geonames.method(:geonames_id_from_geo_hash)
+    open = false
+    lookup = lambda do |geo_hash|
+      next original.call(geo_hash) if open
+
+      open = true
+      begin
+        with_geonames_cassette(cassette) { original.call(geo_hash) }
+      ensure
+        open = false
+      end
+    end
+    swap_singleton(Geomash::Geonames, :geonames_id_from_geo_hash, lookup, &)
   end
 
   def test_parse_with_flag

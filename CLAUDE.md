@@ -23,7 +23,7 @@ bundle exec ruby -Ilib -Itest test/getty/client_test.rb                         
 bundle exec ruby -Ilib -Itest test/tgn_test.rb -n test_harbin                 # one test
 bin/console                           # IRB with the gem loaded
 
-GEOMASH_LIVE_GEONAMES_USERNAME=<account> bundle exec rake geonames:live   # opt-in live Geonames checks (real requests)
+GEONAMES_USERNAME=<account> bundle exec rake geonames:record   # re-record Geonames cassettes (real requests, throttled)
 
 bundle exec rubocop                   # lint; must report no offenses
 bundle exec rubocop -a                # apply safe autocorrects (review the diff afterwards)
@@ -45,7 +45,7 @@ Notes:
 
 - Config is read from `<app_root>/config/geomash.yml`, keyed by environment (`Geomash.config` in `lib/geomash.rb`). Outside Rails, `app_root` is `.` and env is `development`, so when running from a checkout the file is `config/geomash.yml` (gitignored; copy from `config/geomash.yml.sample`). The test suite uses `test/internal/config/geomash.yml` (placeholder values only).
 - TGN lookups are enabled unless the config sets `tgn_enabled: false` (`Geomash::TGN.tgn_enabled?`). Caching options (`cache_enabled`, `cache_ttl`, `cache_empty_ttl`, `cache_store`) are documented in the sample config and in `lib/geomash/cache.rb`. `cache_store` takes a store name (`memory`, `null_store`, `redis_cache_store`, `mem_cache_store`; an unknown name raises); anything with options (and any `file_store` path) is set in Ruby with `Geomash.cache_store = [:redis_cache_store, { url: ... }]` (any `ActiveSupport::Cache.lookup_store` argument).
-- **The suite is offline.** `test/test_helper.rb` runs WebMock with `disable_net_connect!` and VCR cassettes in `test/cassettes/` (Getty traffic) plus recorded geocoder/Geonames fixtures in `test/fixtures/`. No test may make a real HTTP call; a request that no cassette answers is refused and fails the test (`with_getty_cassette`). Cassettes are scrubbed of credentials and session headers before being written (`test/support/helpers.rb`).
+- **The suite is offline.** `test/test_helper.rb` runs WebMock with `disable_net_connect!` and VCR cassettes in `test/cassettes/` (Getty traffic in `tgn*/` and `geomash/`, Geonames traffic in `geonames/`) plus recorded geocoder fixtures in `test/fixtures/`. No test may make a real HTTP call; a request that no cassette answers is refused and fails the test (`with_getty_cassette` / `with_geonames_cassette`). Cassettes are scrubbed of credentials and session headers before being written (`test/support/helpers.rb`).
 - Tests are plain Minitest/`ActiveSupport::TestCase` (no `minitest/mock`; stub with plain Ruby objects/singleton methods) using Combustion (`test/internal`) as a minimal Rails app.
 - **Re-recording Getty cassettes** is a deliberate, networked step:
 
@@ -56,6 +56,7 @@ Notes:
   ```
 
   `getty:record` sets `GEOMASH_VCR_RECORD=new_episodes` (the default is `none`) and talks to the real Getty endpoints, so it needs network access and is slow. Review `git diff test/cassettes` for anything that should not be there before the user commits.
+- **Re-recording Geonames cassettes** (`test/cassettes/geonames/`) works the same way: `GEONAMES_USERNAME=<account> bundle exec rake geonames:record` (default files `test/geonames_test.rb test/geomash_test.rb`, overridable with `TEST=`; same `GEOMASH_RECORD_DELAY`). The task aborts without `GEONAMES_USERNAME`. The account name is stored as `<GEONAMES_USERNAME>` in the cassettes (`filter_sensitive_data` in `test/test_helper.rb`), and `with_geonames_cassette` makes the code under test use that same name, so cassettes replay with the test config's `test-user` and no env. Geonames free accounts are rate limited, so keep the number of real requests small (a fresh cache per test). Recording also makes Ethon write the account name into the git-ignored `test/internal/log/test.log`; clear it afterwards.
 
 ## Architecture
 

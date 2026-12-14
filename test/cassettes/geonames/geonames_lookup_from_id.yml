@@ -1,0 +1,701 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://api.geonames.org/hierarchy?geonameId=4984500&lang=en&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:24:01 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames>
+            <geoname>
+                <toponymName>Earth</toponymName>
+                <name>Earth</name>
+                <lat>0</lat>
+                <lng>0</lng>
+                <geonameId>6295630</geonameId>
+                <countryCode/>
+                <countryName/>
+                <fcl>L</fcl>
+                <fcode>AREA</fcode>
+                <fclName>parks,area, ...</fclName>
+                <fcodeName>area</fcodeName>
+                <population>6814400000</population>
+                <adminCode1/>
+                <adminName1/>
+                <asciiName>Earth</asciiName>
+                <alternateNames>Aarde,Earth,Er shary,Erde,Foeld,Föld,Ge,Globe,Globo,Jorden,La terdi,Lurra,Maa,Monde,Mondo,Mundo,Mundua,Orbs,Pamant,Pamânt,Pianeta Terra,Planeta Tierra,Tero,Terra,Terre,Tierra,Tiksimuyu,Welt,World,Ydrogeios,Yeryuezue,Yeryüzü,Zeme,Zemlja,Ziemia,el mon,el món,el planeta,nuestro planeta,prthibi,prthvi,Γη,Υδρόγειος,Ер шары,Земля,Җir shary,Җир шары,पृथ्वी,পৃথিবী,&#127760;</alternateNames>
+                <elevation/>
+                <srtm3>-32768</srtm3>
+                <astergdem>-9999</astergdem>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="abbr">&#127760;</alternateName>
+                <alternateName lang="ba">Ер шары</alternateName>
+                <alternateName lang="bn">পৃথিবী</alternateName>
+                <alternateName lang="ca">el món</alternateName>
+                <alternateName isPreferredName="true" lang="de">Erde</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="el">Γη</alternateName>
+                <alternateName isShortName="true" lang="en">Earth</alternateName>
+                <alternateName lang="eo">Tero</alternateName>
+                <alternateName lang="es">Tierra</alternateName>
+                <alternateName lang="eu">Mundua</alternateName>
+                <alternateName lang="fi">Maa</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="fr">Monde</alternateName>
+                <alternateName lang="hi">पृथ्वी</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="hu">Föld</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="it">Terra</alternateName>
+                <alternateName lang="jbo">La terdi</alternateName>
+                <alternateName lang="la">Terra</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Earth</alternateName>
+                <alternateName isPreferredName="true" lang="lv">Zeme</alternateName>
+                <alternateName lang="nl">Aarde</alternateName>
+                <alternateName lang="no">Jorden</alternateName>
+                <alternateName isPreferredName="true" lang="pl">Ziemia</alternateName>
+                <alternateName lang="qu">Tiksimuyu</alternateName>
+                <alternateName lang="ro">Pamânt</alternateName>
+                <alternateName isPreferredName="true" lang="ru">Земля</alternateName>
+                <alternateName isPreferredName="true" lang="tr">Yeryüzü</alternateName>
+                <alternateName lang="tt">Җир шары</alternateName>
+                <alternateName lang="wkdt">Q2</alternateName>
+            </geoname>
+            <geoname>
+                <toponymName>North America</toponymName>
+                <name>North America</name>
+                <lat>46.07323</lat>
+                <lng>-100.54688</lng>
+                <geonameId>6255149</geonameId>
+                <countryCode/>
+                <countryName/>
+                <fcl>L</fcl>
+                <fcode>CONT</fcode>
+                <fclName>parks,area, ...</fclName>
+                <fcodeName>continent</fcodeName>
+                <population>580000000</population>
+                <adminCode1/>
+                <adminName1/>
+                <asciiName>North America</asciiName>
+                <alternateNames>Abya Yala,America Septentrional,America del Nord,America del Norte,America do Norte,America settentrionale,Amerika Utara,Amerikaya Bakur,Amerique du Nord,Ameryka Polnocna,Ameryka Północna,Amerîkaya Bakur,Amèrica del Nord,América Septentrional,América del Norte,América do Norte,Amérique du Nord,Bac My,Boreia Amerike,Bắc Mỹ,Davvi-Amerihkka,Davvi-Amerihkká,Eszak-Amerika,Gogledd America,Kuzey Amerika,Meiricea Thuaidh,Meiriceá Thuaidh,Noord-Amerika,Nord-Amerika,Nordamerika,Nordameriko,Nordur-Amerika,Norteamerica,Norteamérica,North America,Norður-Ameríka,Pivnichna Amerika,Pohja-Ameerika,Pohjois-Amerikka,Põhja-Ameerika,Severna Amerika,Severnaja Amerika,Severni Amerika,Severná Amerika,Severní Amerika,Siaures Amerika,Sjeverna Amerika,Ziemelamerika,Ziemeļamerika,amryka alshmalyt,bei mei zhou,beiamerika,bug-amelika,uttari amarika,xmerikahenux,Észak-Amerika,Šiaurės Amerika,Βόρεια Αμερική,Північна Америка,Северна Америка,Северная Америка,אמריקה הצפונית,أمريكا الشمالية,شمالی امریکہ,उत्तरी अमरीका,อเมริกาเหนือ,北アメリカ,北美洲,북아메리카</alternateNames>
+                <elevation/>
+                <srtm3>570</srtm3>
+                <astergdem>566</astergdem>
+                <continentCode>NA</continentCode>
+                <cc2>AG,AI,AW,BB,BL,BM,BQ,BS,BZ,CA,CR,CU,CW,DM,DO,GD,GL,GP,GT,HN,HT,JM,KN,KY,LC,MF,MQ,MS,MX,NI,PA,PM,PR,SV,SX,TC,TT,US,VC,VG,VI</cc2>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="ar">أمريكا الشمالية</alternateName>
+                <alternateName lang="bg">Северна Америка</alternateName>
+                <alternateName lang="bs">Sjeverna Amerika</alternateName>
+                <alternateName lang="ca">Amèrica del Nord</alternateName>
+                <alternateName lang="cai">Abya Yala</alternateName>
+                <alternateName lang="cs">Severní Amerika</alternateName>
+                <alternateName lang="cy">Gogledd America</alternateName>
+                <alternateName lang="da">Nordamerika</alternateName>
+                <alternateName isPreferredName="true" lang="de">Nordamerika</alternateName>
+                <alternateName lang="el">Βόρεια Αμερική</alternateName>
+                <alternateName isPreferredName="true" lang="en">North America</alternateName>
+                <alternateName lang="eo">Nordameriko</alternateName>
+                <alternateName isShortName="true" lang="es">Norteamérica</alternateName>
+                <alternateName isPreferredName="true" lang="et">Põhja-Ameerika</alternateName>
+                <alternateName lang="fi">Pohjois-Amerikka</alternateName>
+                <alternateName isPreferredName="true" lang="fr">Amérique du Nord</alternateName>
+                <alternateName lang="ga">Meiriceá Thuaidh</alternateName>
+                <alternateName lang="he">אמריקה הצפונית</alternateName>
+                <alternateName lang="hi">उत्तरी अमरीका</alternateName>
+                <alternateName lang="hu">Észak-Amerika</alternateName>
+                <alternateName lang="id">Amerika Utara</alternateName>
+                <alternateName lang="is">Norður-Ameríka</alternateName>
+                <alternateName lang="it">America settentrionale</alternateName>
+                <alternateName lang="ja">北アメリカ</alternateName>
+                <alternateName isPreferredName="true" lang="ko">북아메리카</alternateName>
+                <alternateName lang="ku">Amerîkaya Bakur</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/North_America</alternateName>
+                <alternateName lang="lt">Šiaurės Amerika</alternateName>
+                <alternateName lang="lv">Ziemeļamerika</alternateName>
+                <alternateName lang="nb">Nord-Amerika</alternateName>
+                <alternateName lang="nl">Noord-Amerika</alternateName>
+                <alternateName lang="no">Nord-Amerika</alternateName>
+                <alternateName lang="pl">Ameryka Północna</alternateName>
+                <alternateName lang="pt">América do Norte</alternateName>
+                <alternateName isPreferredName="true" lang="ru">Северная Америка</alternateName>
+                <alternateName lang="se">Davvi-Amerihkká</alternateName>
+                <alternateName isPreferredName="true" lang="sk">Severná Amerika</alternateName>
+                <alternateName lang="sv">Nordamerika</alternateName>
+                <alternateName lang="th">อเมริกาเหนือ</alternateName>
+                <alternateName lang="tr">Kuzey Amerika</alternateName>
+                <alternateName lang="uk">Північна Америка</alternateName>
+                <alternateName lang="ur">شمالی امریکہ</alternateName>
+                <alternateName lang="vi">Bắc Mỹ</alternateName>
+                <alternateName lang="zh">北美洲</alternateName>
+                <alternateName lang="zh-Hant">北美洲</alternateName>
+                <timezone dstOffset="-6.0" gmtOffset="-7.0">America/Cambridge_Bay</timezone>
+                <bbox>
+                    <west>172.44476</west>
+                    <north>83.1355</north>
+                    <east>-21.47547</east>
+                    <south>5.49857</south>
+                    <accuracyLevel>7</accuracyLevel>
+                </bbox>
+            </geoname>
+            <geoname>
+                <toponymName>United States</toponymName>
+                <name>United States</name>
+                <lat>39.76</lat>
+                <lng>-98.5</lng>
+                <geonameId>6252001</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>A</fcl>
+                <fcode>PCLI</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>independent political entity</fcodeName>
+                <population>327167434</population>
+                <adminCode1>00</adminCode1>
+                <adminName1/>
+                <asciiName>United States</asciiName>
+                <alternateNames>'Amelika,A.S,ABD,ABS,ABŞ,ACSH,AISH,AKSH,ALeaa-Oko ti Amerika,AMN,ANU,AQSH,AS,Amelika,America,Amerika,Amerika Birlesik Devletleri,Amerika Birleşik Devletleri,Amerika Sarikat,Amerikan Yhdysvallat,Amerikas Foerenta Stater,Amerikas Forenede Stater,Amerikas Förenta Stater,Amerikas Savienotas Valstis,Amerikas Savienotās Valstis,Amerikas forente stater,Amerikayi Miacʻeal Nahangner,Amerikayi Miacʻyal Nahangner,Ameriketako Estatu Batuak,Ameriki,Amurka,Amérika Sarikat,Amɛrika,Amẹrikà,Bandariki Nordur-Ameriku,Bandarikin,Bandaríki Norður-Ameríku,Bandaríkin,DYA,Dei amerikanske sambandsstatane,Dewleten Yekbuyi yen Amerikaye,Dewletên Yekbûyî yên Amerîkayê,Dowlaaji Dentuɗi Amerik,EUA,Estados Unidos,Estats Units,Estatu Batuak,Etaa Sini,Etats-Unis,Etazonia,Feriene Steaten,Forente stater,Hoa Ky,Hoa Kỳ,Hononga o Amerika,IM,IPA,JAV,Jungtines Amerikos Valstijos,Jungtines Valstijos,Jungtinės Amerikos Valstijos,Jungtinės Valstijos,Leta Zunze Ubumwe za Amerika,Maraykanka,Marekani,Miacʻeal Nahangner,Qo'shma Shtatlar,S.U.A.,SA,SAD,SAM,SASHH,SHBA,SSHA,SU,SUA,Sambandsstatane,Sjedinene Americke Drzave,Sjedinene Drzave,Sjedinjene Americke Drzave,Sjedinjene Američke Države,Soedinennye Shtaty,Spojene staty,Spojene staty americke,Spojené státy,Spojené státy americké,Spojené štáty,Spojené štáty americké,Spoluceni Stati Ameriki,Stadis Unids da l'America,Stadis Unids da l’America,Stany Zjednoczone,Statele Unite ale Americii,Stati Uniti,Statys Unys,Suedineni shhati,U.S.,U.S.A.,UDA,US,USA,USA nutome,United States,United States of America,Usono,VS,VSA,Vereenegt Staaten,Vereinigte Staaten,Vereinigten Staaten von Amerika,Verenigde Staten,Yhdysvallat,ZDA,Zdruzene drzave Amerike,Združene države Amerike,Zlucanya Staty Ameryki,Zluchanyja Shtaty,alawlayat almthdt alamrykyt,alwlayat almthdt,alwlayat almthdt alamrykyt,amerika,amryka,ashsh,ayalat mthdh,ayalat mthdh amryka,i'u esa,i-U.S,l-Istati Uniti,ma. yu.,mei guo,migug,mthdh ayalat,p"s,sanyukta rajya amarika,sanyukta rajya amerika,sanyukta rajya:,shrath‡,wڵatە yەkgrtwwەkan,ya q sh,yu ʿesi,yu'es,yu.aisa.,yu.es,yu.es.,yu.esa.,yuktarastra,yuuaaatit,yuʿesi,yways,ywnayٹiڑ siٹyٹis,ÂLeaa-Ôko tî Amerika,États-Unis,ʻAmelika,ʼrh״b,ΗΠΑ,АИШ,АКШ,АНУ,АЦШ,АҚШ,Злучаныя Штаты,Злучаныя Штаты Амерыкі,ИМ,САД,САЩ,США,Соединенные Штаты,Сполучені Штати Америки,Съединени щати,Сједињене Америчке Државе,Сједињене Државе,ԱՄՆ,Ամերիկայի Միացեալ Նահանգներ,Ամերիկայի Միացյալ Նահանգներ,Միացեալ Նահանգներ,Միացյալ Նահանգներ,ארה״ב,פֿ"ש,ئا ق ش,الاولايات المتحدة الامريكية,الولايات المتحدة,الولايات المتحدة الأمريكية,امریکا,ایالات متحده,ایالات متحدهٔ امریکا,متحده آيالات,وڵاتە یەکگرتووەکان,يوايس,یوٗنایٹِڑ سِٹیٹِس,अमेरिका,यू.एस.,संयुक्त राज्य अमरिका,संयुक्त राज्य अमेरिका,संयुक्त राज्य:,ইউ এস,মা. যু.,ਯੂ.ਐੱਸ.,યુ.એસ.,ଯୁକ୍ତରାଷ୍ଟ୍ର,யூஎஸ்,యు.ఎస్.,ಯು.ಎಸ್,യു.എസ്,එ.ජ,สหรัฐฯ,ສະຫະລດ,ສະຫະລັດ,ཡ་ཨས་ཨ,ཡུ་ཨེས་ཨེ,ཨ་མ་ར་ཀ།,ཨ་མེ་རི་ཀ།,ယူအက်စ်,აშშ,ዩ ኤስ,ዩኤስ,ស.រ.អ,アメリカ,美国,美國,ꂰꇩ,미국</alternateNames>
+                <elevation/>
+                <srtm3>543</srtm3>
+                <astergdem>532</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName isPreferredName="true" lang="aa">United States</alternateName>
+                <alternateName isShortName="true" lang="abbr">US</alternateName>
+                <alternateName isPreferredName="true" lang="af">VSA</alternateName>
+                <alternateName isPreferredName="true" lang="ak">Amɛrika</alternateName>
+                <alternateName isPreferredName="true" lang="am">ዩ ኤስ</alternateName>
+                <alternateName isPreferredName="true" lang="ar">الولايات المتحدة الأمريكية</alternateName>
+                <alternateName isPreferredName="true" lang="as">মা. যু.</alternateName>
+                <alternateName isPreferredName="true" lang="az">ABŞ</alternateName>
+                <alternateName isPreferredName="true" lang="be">Злучаныя Штаты Амерыкі</alternateName>
+                <alternateName isPreferredName="true" lang="bg">САЩ</alternateName>
+                <alternateName isPreferredName="true" lang="bm">Ameriki</alternateName>
+                <alternateName isPreferredName="true" lang="bn">ইউ এস</alternateName>
+                <alternateName isPreferredName="true" lang="bo">ཨ་མེ་རི་ཀ།</alternateName>
+                <alternateName isPreferredName="true" lang="br">SU</alternateName>
+                <alternateName isPreferredName="true" lang="bs">SAD</alternateName>
+                <alternateName isPreferredName="true" lang="ca">EUA</alternateName>
+                <alternateName isPreferredName="true" lang="ce">АЦШ</alternateName>
+                <alternateName lang="ckb">وڵاتە یەکگرتووەکان</alternateName>
+                <alternateName isPreferredName="true" lang="cs">Spojené státy americké</alternateName>
+                <alternateName isPreferredName="true" lang="cy">UDA</alternateName>
+                <alternateName isPreferredName="true" lang="da">Amerikas Forenede Stater</alternateName>
+                <alternateName isShortName="true" lang="de">USA</alternateName>
+                <alternateName isPreferredName="true" lang="dz">ཡུ་ཨེས་ཨེ</alternateName>
+                <alternateName isPreferredName="true" lang="ee">USA nutome</alternateName>
+                <alternateName isPreferredName="true" lang="el">ΗΠΑ</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="en">United States</alternateName>
+                <alternateName isPreferredName="true" lang="eo">Usono</alternateName>
+                <alternateName isPreferredName="true" lang="es">Estados Unidos</alternateName>
+                <alternateName isPreferredName="true" lang="et">USA</alternateName>
+                <alternateName isPreferredName="true" lang="eu">Estatu Batuak</alternateName>
+                <alternateName isPreferredName="true" lang="fa">ایالات متحده</alternateName>
+                <alternateName isPreferredName="true" lang="ff">Dowlaaji Dentuɗi Amerik</alternateName>
+                <alternateName isPreferredName="true" lang="fi">USA</alternateName>
+                <alternateName isPreferredName="true" lang="fo">USA</alternateName>
+                <alternateName isPreferredName="true" lang="fr">États-Unis</alternateName>
+                <alternateName isPreferredName="true" lang="fy">VS</alternateName>
+                <alternateName isPreferredName="true" lang="ga">SAM</alternateName>
+                <alternateName isPreferredName="true" lang="gd">SA</alternateName>
+                <alternateName isPreferredName="true" lang="gl">EUA</alternateName>
+                <alternateName isPreferredName="true" lang="gu">યુ.એસ.</alternateName>
+                <alternateName isPreferredName="true" lang="ha">Amurka</alternateName>
+                <alternateName isPreferredName="true" lang="he">ארה״ב</alternateName>
+                <alternateName isPreferredName="true" lang="hi">संयुक्त राज्य अमेरिका</alternateName>
+                <alternateName isShortName="true" lang="hr">SAD</alternateName>
+                <alternateName isPreferredName="true" lang="hu">USA</alternateName>
+                <alternateName isShortName="true" lang="hy">ԱՄՆ</alternateName>
+                <alternateName isShortName="true" lang="hyw">ԱՄՆ</alternateName>
+                <alternateName isPreferredName="true" lang="ia">SUA</alternateName>
+                <alternateName isPreferredName="true" lang="id">AS</alternateName>
+                <alternateName isPreferredName="true" lang="ig">United States</alternateName>
+                <alternateName isPreferredName="true" lang="ii">ꂰꇩ</alternateName>
+                <alternateName isPreferredName="true" lang="is">Bandaríki Norður-Ameríku</alternateName>
+                <alternateName isPreferredName="true" lang="it">Stati Uniti</alternateName>
+                <alternateName isPreferredName="true" lang="ja">アメリカ</alternateName>
+                <alternateName isPreferredName="true" lang="jv">AS</alternateName>
+                <alternateName isPreferredName="true" lang="ka">აშშ</alternateName>
+                <alternateName isPreferredName="true" lang="ki">Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="kk">АҚШ</alternateName>
+                <alternateName isPreferredName="true" lang="kl">USA</alternateName>
+                <alternateName isPreferredName="true" lang="km">ស.រ.អ</alternateName>
+                <alternateName isPreferredName="true" lang="kn">ಯು.ಎಸ್</alternateName>
+                <alternateName isPreferredName="true" lang="ko">미국</alternateName>
+                <alternateName isPreferredName="true" lang="ks">یوٗنایٹِڑ سِٹیٹِس</alternateName>
+                <alternateName isPreferredName="true" lang="ku">DYA</alternateName>
+                <alternateName isPreferredName="true" lang="kw">Statys Unys</alternateName>
+                <alternateName isPreferredName="true" lang="ky">АКШ</alternateName>
+                <alternateName isPreferredName="true" lang="lb">Vereenegt Staaten</alternateName>
+                <alternateName isPreferredName="true" lang="lg">Amerika</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/United_States</alternateName>
+                <alternateName isPreferredName="true" lang="ln">Ameriki</alternateName>
+                <alternateName isPreferredName="true" lang="lo">ສະຫະລັດ</alternateName>
+                <alternateName isShortName="true" lang="lt">Jungtinės Valstijos</alternateName>
+                <alternateName isPreferredName="true" lang="lu">Ameriki</alternateName>
+                <alternateName isPreferredName="true" lang="lv">Amerikas Savienotās Valstis</alternateName>
+                <alternateName isPreferredName="true" lang="mg">Etazonia</alternateName>
+                <alternateName isPreferredName="true" lang="mi">Hononga o Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="mk">САД</alternateName>
+                <alternateName isPreferredName="true" lang="ml">യു.എസ്</alternateName>
+                <alternateName isPreferredName="true" lang="mn">АНУ</alternateName>
+                <alternateName isPreferredName="true" lang="mr">यू.एस.</alternateName>
+                <alternateName isPreferredName="true" lang="ms">A.S</alternateName>
+                <alternateName isPreferredName="true" lang="mt">l-Istati Uniti</alternateName>
+                <alternateName isPreferredName="true" lang="my">ယူအက်စ်</alternateName>
+                <alternateName isPreferredName="true" lang="nb">USA</alternateName>
+                <alternateName isPreferredName="true" lang="nd">Amelika</alternateName>
+                <alternateName isPreferredName="true" lang="ne">अमेरिका</alternateName>
+                <alternateName isPreferredName="true" lang="nl">Verenigde Staten</alternateName>
+                <alternateName lang="nn">Sambandsstatane</alternateName>
+                <alternateName isPreferredName="true" lang="no">USA</alternateName>
+                <alternateName isPreferredName="true" lang="oc">Estats Units</alternateName>
+                <alternateName isPreferredName="true" lang="om">United States</alternateName>
+                <alternateName isPreferredName="true" lang="or">ଯୁକ୍ତରାଷ୍ଟ୍ର</alternateName>
+                <alternateName isPreferredName="true" lang="os">АИШ</alternateName>
+                <alternateName isPreferredName="true" lang="pa">ਯੂ.ਐੱਸ.</alternateName>
+                <alternateName isPreferredName="true" lang="pl">Stany Zjednoczone</alternateName>
+                <alternateName isPreferredName="true" lang="ps">متحده آيالات</alternateName>
+                <alternateName isPreferredName="true" lang="pt">EUA</alternateName>
+                <alternateName isPreferredName="true" lang="qu">Estados Unidos</alternateName>
+                <alternateName isPreferredName="true" lang="rm">Stadis Unids da l’America</alternateName>
+                <alternateName isPreferredName="true" lang="rn">Leta Zunze Ubumwe za Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="ro">S.U.A.</alternateName>
+                <alternateName isPreferredName="true" lang="ru">США</alternateName>
+                <alternateName isPreferredName="true" lang="sa">संयुक्त राज्य:</alternateName>
+                <alternateName isPreferredName="true" lang="sd">يوايس</alternateName>
+                <alternateName isPreferredName="true" lang="se">USA</alternateName>
+                <alternateName isPreferredName="true" lang="sg">ÂLeaa-Ôko tî Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="si">එ.ජ</alternateName>
+                <alternateName isPreferredName="true" lang="sk">Spojené štáty americké</alternateName>
+                <alternateName isPreferredName="true" lang="sl">ZDA</alternateName>
+                <alternateName isPreferredName="true" lang="sn">Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="so">Maraykanka</alternateName>
+                <alternateName isPreferredName="true" lang="sq">SHBA</alternateName>
+                <alternateName isPreferredName="true" lang="sr">Сједињене Државе</alternateName>
+                <alternateName isPreferredName="true" lang="su">Amérika Sarikat</alternateName>
+                <alternateName isPreferredName="true" lang="sv">USA</alternateName>
+                <alternateName isPreferredName="true" lang="sw">Marekani</alternateName>
+                <alternateName isPreferredName="true" lang="ta">யூஎஸ்</alternateName>
+                <alternateName isPreferredName="true" lang="te">యు.ఎస్.</alternateName>
+                <alternateName isPreferredName="true" lang="tg">ИМ</alternateName>
+                <alternateName isPreferredName="true" lang="th">สหรัฐฯ</alternateName>
+                <alternateName isPreferredName="true" lang="ti">ዩኤስ</alternateName>
+                <alternateName isPreferredName="true" lang="tk">ABŞ</alternateName>
+                <alternateName isPreferredName="true" lang="to">ʻAmelika</alternateName>
+                <alternateName isShortName="true" lang="tr">ABD</alternateName>
+                <alternateName isPreferredName="true" lang="tt">АКШ</alternateName>
+                <alternateName isPreferredName="true" lang="ug">ئا ق ش</alternateName>
+                <alternateName isPreferredName="true" lang="uk">США</alternateName>
+                <alternateName isPreferredName="true" lang="ur">امریکا</alternateName>
+                <alternateName isPreferredName="true" lang="uz">Qo'shma Shtatlar</alternateName>
+                <alternateName isPreferredName="true" lang="vi">Hoa Kỳ</alternateName>
+                <alternateName lang="wkdt">Q30</alternateName>
+                <alternateName isPreferredName="true" lang="wo">Etaa Sini</alternateName>
+                <alternateName isPreferredName="true" lang="yi">פֿ"ש</alternateName>
+                <alternateName isPreferredName="true" lang="yo">Amẹrikà</alternateName>
+                <alternateName isPreferredName="true" lang="zh">美国</alternateName>
+                <alternateName isPreferredName="true" lang="zh-Hant">美國</alternateName>
+                <alternateName isPreferredName="true" lang="zu">i-U.S</alternateName>
+                <alternateName lang="zh-Hant">美国</alternateName>
+                <bbox>
+                    <west>172.43643</west>
+                    <north>71.38666</north>
+                    <east>-66.94919</east>
+                    <south>18.91019</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+            </geoname>
+            <geoname>
+                <toponymName>Michigan</toponymName>
+                <name>Michigan</name>
+                <lat>44.25029</lat>
+                <lng>-85.50033</lng>
+                <geonameId>5001836</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM1</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>first-order administrative division</fcodeName>
+                <population>9883360</population>
+                <adminCode1 ISO3166-2="MI">MI</adminCode1>
+                <adminName1>Michigan</adminName1>
+                <asciiName>Michigan</asciiName>
+                <alternateNames>Dilkʼischíító Hahoodzo,IMishigeni,MI,Mecegans,Michigan,Michigan Shitati,Michigan suyu,Michigania,Michigao,Michigen,Michigàn,Michigão,Michiign,Michygan,Mich·igan,Micigan,Micigana,Miciganas,Micigano,Micigen,Miciqan,Mikikana,Mishigen,Mishiigan,Misinkan,Mizigaanii,Miçigan,Miçiqan,Miĉigano,Mičigana,Mičiganas,Míchigan,Mėčėgans,State of Michigan,Wolverine State,mi xie gen zhou,mi zhi gen zhou,miccikan,michigani,micigan,micigana,mishigan zhou,misigan,misigana,misiganju,mshy gn,mshygn,myshygan,myshygan ayalty,myshyghan,myshyjan,myshyngan,mysygn,Μίσιγκαν,Мичиган,Мичиген,Мичиигн,Мишиген,Мічиган,Мічыган,Միշիկըն,Միչիգան,מישיגן,مشی گن,مشیگن,ميشيجان,ميشيغان,ميشيڭان,میشیګان,میشیگان,میشیگان ایالتی,ܡܫܝܓܢ,मिचिगन,मिशिगन,मिसिगन,মিশিগান,ਮਿਸ਼ੀਗਨ,મિશિગન,மிச்சிகன்,మిషిగన్,ಮಿಚಿಗನ್,മിഷിഗൺ,මිචිගන්,รัฐมิชิแกน,ລັດມິຊິແກນ,མི་ཅི་གྷན།,မီချီဂန်ပြည်နယ်,მიჩიგანი,მიჩიგანიშ შტატი,ሚሺጋን,ᎻᏏᎦᏂ,ミシガン州,密歇根州,密芝根州,ꯃꯤꯆꯤꯒꯥꯟ,미시간주,&#66364;&#66361;&#66371;&#66366;&#66361;&#66354;&#66352;&#66361;&#66365;</alternateNames>
+                <elevation>394</elevation>
+                <srtm3>394</srtm3>
+                <astergdem>387</astergdem>
+                <continentCode>NA</continentCode>
+                <adminTypeName>state</adminTypeName>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="abbr">MI</alternateName>
+                <alternateName lang="af">Michigan</alternateName>
+                <alternateName lang="am">ሚሺጋን</alternateName>
+                <alternateName lang="an">Michigan</alternateName>
+                <alternateName lang="ang">Michigan</alternateName>
+                <alternateName lang="ar">ميشيغان</alternateName>
+                <alternateName lang="arc">ܡܫܝܓܢ</alternateName>
+                <alternateName lang="ary">ميشيڭان</alternateName>
+                <alternateName lang="arz">ميشيجان</alternateName>
+                <alternateName lang="ast">Michigan</alternateName>
+                <alternateName lang="ay">Michigan suyu</alternateName>
+                <alternateName lang="az">Miçiqan</alternateName>
+                <alternateName lang="azb">میشیگان ایالتی</alternateName>
+                <alternateName lang="ban">Michigan</alternateName>
+                <alternateName lang="bar">Michigan</alternateName>
+                <alternateName lang="bcl">Michigan</alternateName>
+                <alternateName lang="be">Мічыган</alternateName>
+                <alternateName lang="bg">Мичиган</alternateName>
+                <alternateName lang="bho">मिसिगन</alternateName>
+                <alternateName lang="bi">Michigan</alternateName>
+                <alternateName lang="bn">মিশিগান</alternateName>
+                <alternateName lang="bo">མི་ཅི་གྷན།</alternateName>
+                <alternateName lang="bpy">মিশিগান</alternateName>
+                <alternateName lang="br">Michigan</alternateName>
+                <alternateName lang="bs">Michigan</alternateName>
+                <alternateName lang="bxr">Мичиган</alternateName>
+                <alternateName lang="ca">Michigan</alternateName>
+                <alternateName lang="cdo">Michigan</alternateName>
+                <alternateName lang="ce">Мичиган</alternateName>
+                <alternateName lang="ceb">Michigan</alternateName>
+                <alternateName lang="chr">ᎻᏏᎦᏂ</alternateName>
+                <alternateName lang="ckb">میشیگان</alternateName>
+                <alternateName lang="co">Michigan</alternateName>
+                <alternateName lang="crh">Miçigan</alternateName>
+                <alternateName lang="cs">Michigan</alternateName>
+                <alternateName lang="cv">Мичиган</alternateName>
+                <alternateName lang="cy">Michigan</alternateName>
+                <alternateName lang="da">Michigan</alternateName>
+                <alternateName lang="dag">Michigan</alternateName>
+                <alternateName lang="de">Michigan</alternateName>
+                <alternateName lang="diq">Michigan</alternateName>
+                <alternateName lang="el">Μίσιγκαν</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="en">Michigan</alternateName>
+                <alternateName lang="eo">Miĉigano</alternateName>
+                <alternateName isPreferredName="true" lang="es">Michigan</alternateName>
+                <alternateName lang="et">Michigan</alternateName>
+                <alternateName lang="eu">Michigan</alternateName>
+                <alternateName lang="fa">میشیگان</alternateName>
+                <alternateName lang="fi">Michigan</alternateName>
+                <alternateName lang="fo">Michigan</alternateName>
+                <alternateName lang="fr">Michigan</alternateName>
+                <alternateName lang="frp">Mich·igan</alternateName>
+                <alternateName lang="frr">Michigan</alternateName>
+                <alternateName lang="fy">Michigan</alternateName>
+                <alternateName lang="ga">Michigan</alternateName>
+                <alternateName lang="gag">Michigan</alternateName>
+                <alternateName lang="gd">Michigan</alternateName>
+                <alternateName lang="gl">Míchigan</alternateName>
+                <alternateName lang="gn">Michigan</alternateName>
+                <alternateName lang="got">&#66364;&#66361;&#66371;&#66366;&#66361;&#66354;&#66352;&#66361;&#66365;</alternateName>
+                <alternateName lang="gu">મિશિગન</alternateName>
+                <alternateName lang="gv">Michigan</alternateName>
+                <alternateName lang="ha">Michigan</alternateName>
+                <alternateName lang="hak">Michigan</alternateName>
+                <alternateName lang="haw">Mikikana</alternateName>
+                <alternateName lang="hbs">Michigan</alternateName>
+                <alternateName lang="he">מישיגן</alternateName>
+                <alternateName lang="hi">मिशिगन</alternateName>
+                <alternateName lang="hif">Michigan</alternateName>
+                <alternateName lang="hr">Michigan</alternateName>
+                <alternateName lang="hsb">Michigan</alternateName>
+                <alternateName lang="ht">Michigàn</alternateName>
+                <alternateName lang="hu">Michigan</alternateName>
+                <alternateName lang="hy">Միչիգան</alternateName>
+                <alternateName lang="hyw">Միշիկըն</alternateName>
+                <alternateName lang="ia">Michigan</alternateName>
+                <alternateName lang="id">Michigan</alternateName>
+                <alternateName lang="ie">Michigan</alternateName>
+                <alternateName lang="ig">Michigan</alternateName>
+                <alternateName lang="ik">Michigan</alternateName>
+                <alternateName lang="ilo">Michigan</alternateName>
+                <alternateName lang="io">Michigan</alternateName>
+                <alternateName lang="is">Michigan</alternateName>
+                <alternateName lang="it">Michigan</alternateName>
+                <alternateName lang="ja">ミシガン州</alternateName>
+                <alternateName lang="jv">Michigan</alternateName>
+                <alternateName lang="ka">მიჩიგანი</alternateName>
+                <alternateName lang="kab">Michigan</alternateName>
+                <alternateName lang="kbp">Mizigaanii</alternateName>
+                <alternateName lang="kk">Мичиган</alternateName>
+                <alternateName lang="kn">ಮಿಚಿಗನ್</alternateName>
+                <alternateName lang="ko">미시간주</alternateName>
+                <alternateName lang="ku">Michigan</alternateName>
+                <alternateName lang="kw">Michigan</alternateName>
+                <alternateName lang="ky">Мичиган</alternateName>
+                <alternateName lang="la">Michigania</alternateName>
+                <alternateName lang="lad">Michigan</alternateName>
+                <alternateName lang="lb">Michigan</alternateName>
+                <alternateName lang="lfn">Michigan</alternateName>
+                <alternateName lang="li">Michigan</alternateName>
+                <alternateName lang="lij">Michigan</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Michigan</alternateName>
+                <alternateName lang="lld">Michigan</alternateName>
+                <alternateName lang="lmo">Michigan</alternateName>
+                <alternateName lang="lo">ລັດມິຊິແກນ</alternateName>
+                <alternateName lang="lrc">میشیگان</alternateName>
+                <alternateName lang="lt">Mičiganas</alternateName>
+                <alternateName lang="lv">Mičigana</alternateName>
+                <alternateName lang="lzh">密歇根州</alternateName>
+                <alternateName lang="mai">मिचिगन</alternateName>
+                <alternateName lang="mg">Michigan</alternateName>
+                <alternateName lang="mhr">Мичиган</alternateName>
+                <alternateName lang="mi">Michigan</alternateName>
+                <alternateName lang="mk">Мичиген</alternateName>
+                <alternateName lang="ml">മിഷിഗൺ</alternateName>
+                <alternateName lang="mn">Мичиган</alternateName>
+                <alternateName lang="mni">ꯃꯤꯆꯤꯒꯥꯟ</alternateName>
+                <alternateName lang="mr">मिशिगन</alternateName>
+                <alternateName lang="mrj">Мичиган</alternateName>
+                <alternateName lang="ms">Michigan</alternateName>
+                <alternateName lang="my">မီချီဂန်ပြည်နယ်</alternateName>
+                <alternateName lang="mzn">میشیگان</alternateName>
+                <alternateName lang="na">Michigan</alternateName>
+                <alternateName lang="nah">Michigan</alternateName>
+                <alternateName lang="nan">Michigan</alternateName>
+                <alternateName lang="nb">Michigan</alternateName>
+                <alternateName lang="nds">Michigan</alternateName>
+                <alternateName lang="ne">मिचिगन</alternateName>
+                <alternateName lang="new">मिशिगन</alternateName>
+                <alternateName lang="nl">Michigan</alternateName>
+                <alternateName lang="nn">Michigan</alternateName>
+                <alternateName lang="nv">Dilkʼischíító Hahoodzo</alternateName>
+                <alternateName lang="oc">Michigan</alternateName>
+                <alternateName lang="om">Michigan</alternateName>
+                <alternateName lang="os">Мичиган</alternateName>
+                <alternateName lang="pa">ਮਿਸ਼ੀਗਨ</alternateName>
+                <alternateName lang="pam">Michigan</alternateName>
+                <alternateName lang="pap">Michigan</alternateName>
+                <alternateName lang="pcd">Michigan</alternateName>
+                <alternateName lang="pi">मिसिगन</alternateName>
+                <alternateName lang="pl">Michigan</alternateName>
+                <alternateName lang="pms">Michigan</alternateName>
+                <alternateName lang="pnb">مشیگن</alternateName>
+                <alternateName lang="ps">میشیګان</alternateName>
+                <alternateName lang="pt">Michigão</alternateName>
+                <alternateName lang="qu">Michigan suyu</alternateName>
+                <alternateName lang="rm">Michigan</alternateName>
+                <alternateName lang="rmy">Michigan</alternateName>
+                <alternateName lang="ro">Michigan</alternateName>
+                <alternateName lang="ru">Мичиган</alternateName>
+                <alternateName lang="rup">Michigan</alternateName>
+                <alternateName lang="sa">मिशिगन</alternateName>
+                <alternateName lang="sah">Мичиган</alternateName>
+                <alternateName lang="sc">Michigan</alternateName>
+                <alternateName lang="scn">Michigan</alternateName>
+                <alternateName lang="sco">Michigan</alternateName>
+                <alternateName lang="se">Michigan</alternateName>
+                <alternateName lang="sgs">Mėčėgans</alternateName>
+                <alternateName lang="si">මිචිගන්</alternateName>
+                <alternateName lang="sk">Michigan</alternateName>
+                <alternateName lang="sl">Michigan</alternateName>
+                <alternateName lang="smn">Michigan</alternateName>
+                <alternateName lang="sms">Michigan</alternateName>
+                <alternateName lang="so">Mishiigan</alternateName>
+                <alternateName lang="sq">Michigan</alternateName>
+                <alternateName lang="sr">Мишиген</alternateName>
+                <alternateName lang="stq">Michigan</alternateName>
+                <alternateName lang="sv">Michigan</alternateName>
+                <alternateName lang="sw">Michigan</alternateName>
+                <alternateName lang="szl">Michigan</alternateName>
+                <alternateName lang="ta">மிச்சிகன்</alternateName>
+                <alternateName lang="te">మిషిగన్</alternateName>
+                <alternateName lang="tg">Мичиган</alternateName>
+                <alternateName lang="th">รัฐมิชิแกน</alternateName>
+                <alternateName lang="tl">Michigan</alternateName>
+                <alternateName lang="tr">Michigan</alternateName>
+                <alternateName lang="tt">Мичиган</alternateName>
+                <alternateName lang="ug">Michigan Shitati</alternateName>
+                <alternateName lang="uk">Мічиган</alternateName>
+                <alternateName lang="ur">مشی گن</alternateName>
+                <alternateName lang="uz">Michigan</alternateName>
+                <alternateName lang="vec">Michigan</alternateName>
+                <alternateName lang="vi">Michigan</alternateName>
+                <alternateName lang="vo">Michigan</alternateName>
+                <alternateName lang="war">Michigan</alternateName>
+                <alternateName lang="wkdt">Q1166</alternateName>
+                <alternateName lang="wuu">密歇根州</alternateName>
+                <alternateName lang="xal">Мичиигн</alternateName>
+                <alternateName lang="xh">IMishigeni</alternateName>
+                <alternateName lang="xmf">მიჩიგანიშ შტატი</alternateName>
+                <alternateName lang="yi">מישיגן</alternateName>
+                <alternateName lang="yo">Michigan</alternateName>
+                <alternateName lang="yue">密芝根州</alternateName>
+                <alternateName lang="zea">Michigan</alternateName>
+                <alternateName lang="zh">密歇根州</alternateName>
+                <alternateName lang="zh-HK">密芝根州</alternateName>
+                <alternateName lang="zh-Hant">密芝根州</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/Detroit</timezone>
+                <bbox>
+                    <west>-90.41839</west>
+                    <north>48.26275</north>
+                    <east>-82.41347</east>
+                    <south>41.69612</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+            </geoname>
+            <geoname>
+                <toponymName>Montmorency County</toponymName>
+                <name>Montmorency</name>
+                <lat>45.02755</lat>
+                <lng>-84.12721</lng>
+                <geonameId>5002394</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM2</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>second-order administrative division</fcodeName>
+                <population>9153</population>
+                <adminCode1 ISO3166-2="MI">MI</adminCode1>
+                <adminName1>Michigan</adminName1>
+                <asciiName>Montmorency County</asciiName>
+                <alternateNames>Comitatul Montmorency,Comte de Montmorency,Comté de Montmorency,Condado de Montmorency,Condado han Montmorency,Contea di Montmorency,Hrabstwo Montmorency,Monmoransi,Montmorency,Montmorency Comitatus,Montmorency Kun,Montmorency Kūn,Montmorency konderria,Montmorency megye,Montmorensi,Montmorensi srjan,Montmorunsi,Okrug Montmorensi,Quan Montmorency,Quận Montmorency,mantamorenasi ka'unti,meng mo lang xi xian,monmoranshi jun,shhrstan mwnmwransy  myshygan,Монморанси,Монтморенсі,Монтморънси,Округ Монтморенси,Մոնտմորենսի շրջան,شهرستان مونمورانسی، میشیگان,مونٹمورینسی کاؤنٹی,مونٹمورینسی کاؤنٹی، مشی گن,মন্টমোরেনসি কাউন্টি,モンモランシー郡,蒙莫朗西縣</alternateNames>
+                <elevation>293</elevation>
+                <srtm3>294</srtm3>
+                <astergdem>296</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>119</adminCode2>
+                <adminName2>Montmorency</adminName2>
+                <alternateName lang="bg">Монтморънси</alternateName>
+                <alternateName lang="bpy">মন্টমোরেনসি কাউন্টি</alternateName>
+                <alternateName isShortName="true" lang="en">Montmorency</alternateName>
+                <alternateName lang="es">Condado de Montmorency</alternateName>
+                <alternateName lang="eu">Montmorency konderria</alternateName>
+                <alternateName lang="fa">شهرستان مونمورانسی، میشیگان</alternateName>
+                <alternateName lang="fr">Comté de Montmorency</alternateName>
+                <alternateName lang="hu">Montmorency megye</alternateName>
+                <alternateName lang="hy">Մոնտմորենսի շրջան</alternateName>
+                <alternateName lang="it">Contea di Montmorency</alternateName>
+                <alternateName lang="ja">モンモランシー郡</alternateName>
+                <alternateName lang="la">Montmorency Comitatus</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Montmorency_County%2C_Michigan</alternateName>
+                <alternateName lang="nan">Montmorency Kūn</alternateName>
+                <alternateName lang="pl">Hrabstwo Montmorency</alternateName>
+                <alternateName lang="pnb">مونٹمورینسی کاؤنٹی</alternateName>
+                <alternateName lang="pt">Condado de Montmorency</alternateName>
+                <alternateName lang="ro">Comitatul Montmorency</alternateName>
+                <alternateName lang="ru">Монморанси</alternateName>
+                <alternateName lang="sr">Округ Монтморенси</alternateName>
+                <alternateName lang="uk">Монтморенсі</alternateName>
+                <alternateName lang="ur">مونٹمورینسی کاؤنٹی، مشی گن</alternateName>
+                <alternateName lang="vi">Quận Montmorency</alternateName>
+                <alternateName lang="war">Condado han Montmorency</alternateName>
+                <alternateName lang="zh">蒙莫朗西縣</alternateName>
+                <alternateName lang="zh-Hant">蒙莫朗西縣</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/Detroit</timezone>
+                <bbox>
+                    <west>-84.37208</west>
+                    <north>45.20207</north>
+                    <east>-83.88023</east>
+                    <south>44.85475</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+            </geoname>
+            <geoname>
+                <toponymName>Township of Briley</toponymName>
+                <name>Briley Township</name>
+                <lat>45.02804</lat>
+                <lng>-84.18902</lng>
+                <geonameId>4987007</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM3</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>third-order administrative division</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="MI">MI</adminCode1>
+                <adminName1>Michigan</adminName1>
+                <asciiName>Township of Briley</asciiName>
+                <alternateNames>Briley Township</alternateNames>
+                <elevation>286</elevation>
+                <srtm3>283</srtm3>
+                <astergdem>279</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>119</adminCode2>
+                <adminName2>Montmorency</adminName2>
+                <adminCode3>10660</adminCode3>
+                <adminName3>Briley Township</adminName3>
+                <alternateName lang="en">Briley Township</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Briley_Township%2C_Michigan</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/Detroit</timezone>
+                <bbox>
+                    <west>-84.25338</west>
+                    <north>45.11323</north>
+                    <east>-84.12356</east>
+                    <south>44.94166</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+            </geoname>
+            <geoname>
+                <toponymName>Atlanta</toponymName>
+                <name>Atlanta</name>
+                <lat>45.00473</lat>
+                <lng>-84.14389</lng>
+                <geonameId>4984500</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>P</fcl>
+                <fcode>PPLA2</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>seat of a second-order administrative division</fcodeName>
+                <population>827</population>
+                <adminCode1 ISO3166-2="MI">MI</adminCode1>
+                <adminName1>Michigan</adminName1>
+                <asciiName>Atlanta</asciiName>
+                <alternateNames>Atlanta,Атланта</alternateNames>
+                <elevation>272</elevation>
+                <srtm3>268</srtm3>
+                <astergdem>267</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>119</adminCode2>
+                <adminName2>Montmorency</adminName2>
+                <adminCode3>10660</adminCode3>
+                <adminName3>Briley Township</adminName3>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Atlanta%2C_Michigan</alternateName>
+                <alternateName lang="post">49709</alternateName>
+                <alternateName lang="ru">Атланта</alternateName>
+                <alternateName lang="unlc">USQJA</alternateName>
+                <alternateName lang="wkdt">Q2316365</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/Detroit</timezone>
+                <bbox>
+                    <west>-84.18404</west>
+                    <north>45.01697</north>
+                    <east>-84.11884</east>
+                    <south>44.9886</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:24:02 GMT
+recorded_with: VCR 6.4.1

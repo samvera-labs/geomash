@@ -2,8 +2,10 @@
 
 require 'test_helper'
 
-# Geonames answers come from the canned XML in test/fixtures/geonames (WebMock);
-# the committed test config supplies a dummy username.
+# The happy paths replay answers recorded from the real service
+# (test/cassettes/geonames/<test>.yml; re-record with `rake geonames:record`).
+# What a recording cannot hold (error answers, timeouts, query shape, caching)
+# uses WebMock stubs. The committed test config supplies a dummy username.
 class GeonamesTest < ActiveSupport::TestCase
   def setup
     super
@@ -17,9 +19,7 @@ class GeonamesTest < ActiveSupport::TestCase
   end
 
   def test_geonames_lookup_from_id
-    stub_geonames(hierarchy: { '4984500' => 'hierarchy_4984500.xml' })
-
-    result = Geomash::Geonames.get_geonames_data('4984500')
+    result = with_geonames_cassette('geonames_lookup_from_id') { Geomash::Geonames.get_geonames_data('4984500') }
 
     assert_equal '45.00473', result[:coords][:latitude]
     assert_equal '-84.14389', result[:coords][:longitude]
@@ -38,11 +38,10 @@ class GeonamesTest < ActiveSupport::TestCase
   end
 
   def test_geonames_id_from_geo_hash
-    stub_geonames(search: { 'Atlanta, Michigan, United States' => 'search_atlanta_michigan.xml' })
     geo_hash = { city_part: 'Atlanta', state_part: 'Michigan', country_part: 'United States',
                  original_term: 'Atlanta, Mich.', standardized_term: 'Atlanta, Mich.' }
 
-    result = Geomash::Geonames.geonames_id_from_geo_hash(geo_hash)
+    result = with_geonames_cassette('geonames_id_from_geo_hash') { Geomash::Geonames.geonames_id_from_geo_hash(geo_hash) }
 
     assert_equal '4984500', result[:id]
     assert_equal 'http://sws.geonames.org/4984500/about.rdf', result[:rdf]
@@ -50,12 +49,17 @@ class GeonamesTest < ActiveSupport::TestCase
   end
 
   def test_geonames_id_from_geo_hash_drops_the_city_when_nothing_matches
-    stub_geonames(search: { 'Nowhereville, Michigan, United States' => 'search_empty.xml',
-                            'Michigan, United States' => 'search_empty.xml' })
     geo_hash = { city_part: 'Nowhereville', state_part: 'Michigan', country_part: 'United States',
                  original_term: 'Nowhereville, Mich.', standardized_term: 'Nowhereville, Mich.' }
 
-    assert_nil Geomash::Geonames.geonames_id_from_geo_hash(geo_hash)
+    result = with_geonames_cassette('geonames_id_from_geo_hash_drops_the_city_when_nothing_matches') do
+      Geomash::Geonames.geonames_id_from_geo_hash(geo_hash)
+    end
+
+    # Nothing is named Nowhereville, so the city is dropped and the state matches.
+    assert_equal '5001836', result[:id]
+    assert_equal 'http://sws.geonames.org/5001836/about.rdf', result[:rdf]
+    assert_equal true, result[:original_string_differs]
   end
 
   STATUS_XML = '<geonames><status message="user marker-user is not authorised" value="10"/></geonames>'

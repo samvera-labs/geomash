@@ -117,6 +117,35 @@ class HarnessTest < ActiveSupport::TestCase
     VCR::HTTPInteraction.new(request, response)
   end
 
+  def test_xml_bodies_are_recorded_as_they_came
+    xml = "<geonames>\n  <name>Z\u00fcrich</name>\n</geonames>\n"
+    interaction = interaction_with(200, xml.b, uri: 'http://api.geonames.org/search')
+    GeomashTestHelpers.prepare_for_recording(interaction)
+
+    assert_equal xml, interaction.response.body
+    assert_equal Encoding::UTF_8, interaction.response.body.encoding
+  end
+
+  def test_geonames_username_falls_back_to_the_test_config_name
+    original = ENV.fetch('GEONAMES_USERNAME', nil)
+    ENV['GEONAMES_USERNAME'] = ''
+
+    assert_equal 'test-user', GeomashTestHelpers.geonames_username
+    ENV['GEONAMES_USERNAME'] = 'someone else'
+
+    assert_equal 'someone else', GeomashTestHelpers.geonames_username
+  ensure
+    ENV['GEONAMES_USERNAME'] = original
+  end
+
+  def test_geonames_record_task_aborts_without_a_username
+    output, status = Open3.capture2e({ 'GEONAMES_USERNAME' => '' }, RbConfig.ruby, '-S', 'rake', 'geonames:record',
+                                     chdir: File.expand_path('..', __dir__))
+
+    refute_predicate status, :success?
+    assert_includes output, 'set GEONAMES_USERNAME'
+  end
+
   def test_recorded_cassettes_drop_failures_and_compact_json_without_referred_to_by
     Dir.mktmpdir do |dir|
       original = VCR.configuration.cassette_library_dir

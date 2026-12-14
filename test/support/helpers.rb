@@ -36,17 +36,35 @@ module GeomashTestHelpers
     end
   end
 
+  # Only JSON bodies are rewritten; the XML Geonames answers are kept as recorded.
   def self.compact_json_body(body)
+    return body unless body.to_s.lstrip.start_with?('{', '[')
+
     JSON.generate(strip_referred_to_by(JSON.parse(body)))
   rescue JSON::ParserError, TypeError
     body
+  end
+
+  # The Geonames account name used by the code under test while a Geonames
+  # cassette is in use: the real one while recording (GEONAMES_USERNAME), the
+  # committed test config's name otherwise. VCR stores it as a placeholder, so
+  # a recorded cassette replays with either. Never print this value.
+  def self.geonames_username
+    ENV['GEONAMES_USERNAME'].to_s.strip.then { |name| name.empty? ? 'test-user' : name }
+  end
+
+  # A body read as raw bytes would be written to the cassette as an opaque
+  # escaped string; keep it readable when it is valid UTF-8.
+  def self.utf8_body(body)
+    text = body.to_s.dup.force_encoding(Encoding::UTF_8)
+    text.valid_encoding? ? text : body
   end
 
   # Everything done to an interaction before it is written to a cassette.
   def self.prepare_for_recording(interaction)
     scrub_sensitive_headers(interaction)
     if recordable_status?(interaction.response.status.code)
-      interaction.response.body = compact_json_body(interaction.response.body)
+      interaction.response.body = compact_json_body(utf8_body(interaction.response.body))
     else
       interaction.ignore!
     end
@@ -57,13 +75,16 @@ module GeomashTestHelpers
   private_constant :UNHANDLED_REQUESTS_LOCK
 
   # Records a request VCR could not answer, as "METHOD URI" (without any query
-  # string, which is where an API key would sit) plus, for a Getty
-  # SPARQL query, the label it searched for (the query holds no credentials; no
-  # other body or header is kept).
+  # string, which is where an API key or account name would sit) plus, for a
+  # Getty SPARQL query, the label it searched for and, for a Geonames search,
+  # the searched text (neither holds credentials; no other body, header or
+  # parameter is kept).
   def self.note_unhandled_request(request)
     line = "#{request.method.to_s.upcase} #{request.uri.to_s.sub(/[?#].*\z/m, '')}"
     label = CGI.unescape(request.body.to_s)[/LCASE\(STR\(\?l\)\) = "([^"]*)"/, 1]
     line += " (label #{label.inspect})" if label
+    search = request.uri.to_s[/[?&]q=([^&#]*)/, 1] if request.uri.to_s.include?('api.geonames.org')
+    line += " (search #{CGI.unescape(search).inspect})" if search
     UNHANDLED_REQUESTS_LOCK.synchronize { @unhandled_requests << line }
   end
 
@@ -88,6 +109,22 @@ module GeomashTestHelpers
     missed = GeomashTestHelpers.unhandled_requests
 
     assert_empty missed, "cassette #{name} has no answer for:\n#{missed.join("\n")}"
+    result
+  end
+
+  # Runs the block with the Geonames cassette test/cassettes/geonames/<name>.yml
+  # and with the Geonames username that cassette was recorded under (see
+  # GeomashTestHelpers.geonames_username). Fails on any request the cassette
+  # cannot answer, like with_getty_cassette; the guard only looks at requests
+  # made inside the block, so it nests inside a Getty cassette.
+  def with_geonames_cassette(name, &)
+    already_missed = GeomashTestHelpers.unhandled_requests.size
+    result = swap_singleton(Geomash::Geonames, :geonames_username, -> { GeomashTestHelpers.geonames_username }) do
+      VCR.use_cassette("geonames/#{name}", &)
+    end
+    missed = GeomashTestHelpers.unhandled_requests.drop(already_missed)
+
+    assert_empty missed, "cassette geonames/#{name} has no answer for:\n#{missed.join("\n")}"
     result
   end
 
@@ -122,18 +159,6 @@ module GeomashTestHelpers
     stub_request(:get, config[:url])
       .with { |request| request.uri.query_values&.fetch(config[:text_param], nil) == term }
       .to_return(status: 200, body: geocoder_fixture(fixture), headers: { 'Content-Type' => 'application/json' })
-  end
-
-  # Registers WebMock stubs for api.geonames.org. +hierarchy+ maps a geonameId
-  # to a fixture in test/fixtures/geonames, +search+ maps the search text (the
-  # q parameter) to one. The username is neither matched nor stored.
-  def stub_geonames(hierarchy: {}, search: {})
-    hierarchy.each do |geoname_id, fixture|
-      stub_geonames_endpoint('hierarchy', 'geonameId', geoname_id, fixture)
-    end
-    search.each do |text, fixture|
-      stub_geonames_endpoint('search', 'q', text, fixture)
-    end
   end
 
   # Replaces the three Parser entry points with canned normalized hashes.
@@ -185,13 +210,5 @@ module GeomashTestHelpers
       singleton.send(:remove_method, method_name)
       singleton.send(:define_method, method_name, original) if owned
     end
-  end
-
-  private
-
-  def stub_geonames_endpoint(endpoint, param, value, fixture)
-    stub_request(:get, %r{\Ahttp://api\.geonames\.org/#{endpoint}(\?|\z)})
-      .with { |request| request.uri.query_values&.fetch(param, nil) == value }
-      .to_return(status: 200, body: geonames_fixture(fixture), headers: { 'Content-Type' => 'text/xml' })
   end
 end

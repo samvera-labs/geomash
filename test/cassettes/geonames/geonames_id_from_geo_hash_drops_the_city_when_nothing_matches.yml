@@ -1,0 +1,454 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=US&lang=en&name_equals=Nowhereville&q=Nowhereville,%20Michigan,%20United%20States&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:24:12 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>0</totalResultsCount>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:24:12 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=US&lang=en&name_equals=Michigan&q=Michigan,%20United%20States&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:24:17 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>5</totalResultsCount>
+            <geoname>
+                <toponymName>Michigan</toponymName>
+                <name>Michigan</name>
+                <lat>44.25029</lat>
+                <lng>-85.50033</lng>
+                <geonameId>5001836</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM1</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>first-order administrative division</fcodeName>
+                <population>9883360</population>
+                <adminCode1 ISO3166-2="MI">MI</adminCode1>
+                <adminName1>Michigan</adminName1>
+                <asciiName>Michigan</asciiName>
+                <alternateNames>Dilkʼischíító Hahoodzo,IMishigeni,MI,Mecegans,Michigan,Michigan Shitati,Michigan suyu,Michigania,Michigao,Michigen,Michigàn,Michigão,Michiign,Michygan,Mich·igan,Micigan,Micigana,Miciganas,Micigano,Micigen,Miciqan,Mikikana,Mishigen,Mishiigan,Misinkan,Mizigaanii,Miçigan,Miçiqan,Miĉigano,Mičigana,Mičiganas,Míchigan,Mėčėgans,State of Michigan,Wolverine State,mi xie gen zhou,mi zhi gen zhou,miccikan,michigani,micigan,micigana,mishigan zhou,misigan,misigana,misiganju,mshy gn,mshygn,myshygan,myshygan ayalty,myshyghan,myshyjan,myshyngan,mysygn,Μίσιγκαν,Мичиган,Мичиген,Мичиигн,Мишиген,Мічиган,Мічыган,Միշիկըն,Միչիգան,מישיגן,مشی گن,مشیگن,ميشيجان,ميشيغان,ميشيڭان,میشیګان,میشیگان,میشیگان ایالتی,ܡܫܝܓܢ,मिचिगन,मिशिगन,मिसिगन,মিশিগান,ਮਿਸ਼ੀਗਨ,મિશિગન,மிச்சிகன்,మిషిగన్,ಮಿಚಿಗನ್,മിഷിഗൺ,මිචිගන්,รัฐมิชิแกน,ລັດມິຊິແກນ,མི་ཅི་གྷན།,မီချီဂန်ပြည်နယ်,მიჩიგანი,მიჩიგანიშ შტატი,ሚሺጋን,ᎻᏏᎦᏂ,ミシガン州,密歇根州,密芝根州,ꯃꯤꯆꯤꯒꯥꯟ,미시간주,&#66364;&#66361;&#66371;&#66366;&#66361;&#66354;&#66352;&#66361;&#66365;</alternateNames>
+                <elevation>394</elevation>
+                <srtm3>394</srtm3>
+                <astergdem>387</astergdem>
+                <continentCode>NA</continentCode>
+                <adminTypeName>state</adminTypeName>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="abbr">MI</alternateName>
+                <alternateName lang="af">Michigan</alternateName>
+                <alternateName lang="am">ሚሺጋን</alternateName>
+                <alternateName lang="an">Michigan</alternateName>
+                <alternateName lang="ang">Michigan</alternateName>
+                <alternateName lang="ar">ميشيغان</alternateName>
+                <alternateName lang="arc">ܡܫܝܓܢ</alternateName>
+                <alternateName lang="ary">ميشيڭان</alternateName>
+                <alternateName lang="arz">ميشيجان</alternateName>
+                <alternateName lang="ast">Michigan</alternateName>
+                <alternateName lang="ay">Michigan suyu</alternateName>
+                <alternateName lang="az">Miçiqan</alternateName>
+                <alternateName lang="azb">میشیگان ایالتی</alternateName>
+                <alternateName lang="ban">Michigan</alternateName>
+                <alternateName lang="bar">Michigan</alternateName>
+                <alternateName lang="bcl">Michigan</alternateName>
+                <alternateName lang="be">Мічыган</alternateName>
+                <alternateName lang="bg">Мичиган</alternateName>
+                <alternateName lang="bho">मिसिगन</alternateName>
+                <alternateName lang="bi">Michigan</alternateName>
+                <alternateName lang="bn">মিশিগান</alternateName>
+                <alternateName lang="bo">མི་ཅི་གྷན།</alternateName>
+                <alternateName lang="bpy">মিশিগান</alternateName>
+                <alternateName lang="br">Michigan</alternateName>
+                <alternateName lang="bs">Michigan</alternateName>
+                <alternateName lang="bxr">Мичиган</alternateName>
+                <alternateName lang="ca">Michigan</alternateName>
+                <alternateName lang="cdo">Michigan</alternateName>
+                <alternateName lang="ce">Мичиган</alternateName>
+                <alternateName lang="ceb">Michigan</alternateName>
+                <alternateName lang="chr">ᎻᏏᎦᏂ</alternateName>
+                <alternateName lang="ckb">میشیگان</alternateName>
+                <alternateName lang="co">Michigan</alternateName>
+                <alternateName lang="crh">Miçigan</alternateName>
+                <alternateName lang="cs">Michigan</alternateName>
+                <alternateName lang="cv">Мичиган</alternateName>
+                <alternateName lang="cy">Michigan</alternateName>
+                <alternateName lang="da">Michigan</alternateName>
+                <alternateName lang="dag">Michigan</alternateName>
+                <alternateName lang="de">Michigan</alternateName>
+                <alternateName lang="diq">Michigan</alternateName>
+                <alternateName lang="el">Μίσιγκαν</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="en">Michigan</alternateName>
+                <alternateName lang="eo">Miĉigano</alternateName>
+                <alternateName isPreferredName="true" lang="es">Michigan</alternateName>
+                <alternateName lang="et">Michigan</alternateName>
+                <alternateName lang="eu">Michigan</alternateName>
+                <alternateName lang="fa">میشیگان</alternateName>
+                <alternateName lang="fi">Michigan</alternateName>
+                <alternateName lang="fo">Michigan</alternateName>
+                <alternateName lang="fr">Michigan</alternateName>
+                <alternateName lang="frp">Mich·igan</alternateName>
+                <alternateName lang="frr">Michigan</alternateName>
+                <alternateName lang="fy">Michigan</alternateName>
+                <alternateName lang="ga">Michigan</alternateName>
+                <alternateName lang="gag">Michigan</alternateName>
+                <alternateName lang="gd">Michigan</alternateName>
+                <alternateName lang="gl">Míchigan</alternateName>
+                <alternateName lang="gn">Michigan</alternateName>
+                <alternateName lang="got">&#66364;&#66361;&#66371;&#66366;&#66361;&#66354;&#66352;&#66361;&#66365;</alternateName>
+                <alternateName lang="gu">મિશિગન</alternateName>
+                <alternateName lang="gv">Michigan</alternateName>
+                <alternateName lang="ha">Michigan</alternateName>
+                <alternateName lang="hak">Michigan</alternateName>
+                <alternateName lang="haw">Mikikana</alternateName>
+                <alternateName lang="hbs">Michigan</alternateName>
+                <alternateName lang="he">מישיגן</alternateName>
+                <alternateName lang="hi">मिशिगन</alternateName>
+                <alternateName lang="hif">Michigan</alternateName>
+                <alternateName lang="hr">Michigan</alternateName>
+                <alternateName lang="hsb">Michigan</alternateName>
+                <alternateName lang="ht">Michigàn</alternateName>
+                <alternateName lang="hu">Michigan</alternateName>
+                <alternateName lang="hy">Միչիգան</alternateName>
+                <alternateName lang="hyw">Միշիկըն</alternateName>
+                <alternateName lang="ia">Michigan</alternateName>
+                <alternateName lang="id">Michigan</alternateName>
+                <alternateName lang="ie">Michigan</alternateName>
+                <alternateName lang="ig">Michigan</alternateName>
+                <alternateName lang="ik">Michigan</alternateName>
+                <alternateName lang="ilo">Michigan</alternateName>
+                <alternateName lang="io">Michigan</alternateName>
+                <alternateName lang="is">Michigan</alternateName>
+                <alternateName lang="it">Michigan</alternateName>
+                <alternateName lang="ja">ミシガン州</alternateName>
+                <alternateName lang="jv">Michigan</alternateName>
+                <alternateName lang="ka">მიჩიგანი</alternateName>
+                <alternateName lang="kab">Michigan</alternateName>
+                <alternateName lang="kbp">Mizigaanii</alternateName>
+                <alternateName lang="kk">Мичиган</alternateName>
+                <alternateName lang="kn">ಮಿಚಿಗನ್</alternateName>
+                <alternateName lang="ko">미시간주</alternateName>
+                <alternateName lang="ku">Michigan</alternateName>
+                <alternateName lang="kw">Michigan</alternateName>
+                <alternateName lang="ky">Мичиган</alternateName>
+                <alternateName lang="la">Michigania</alternateName>
+                <alternateName lang="lad">Michigan</alternateName>
+                <alternateName lang="lb">Michigan</alternateName>
+                <alternateName lang="lfn">Michigan</alternateName>
+                <alternateName lang="li">Michigan</alternateName>
+                <alternateName lang="lij">Michigan</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Michigan</alternateName>
+                <alternateName lang="lld">Michigan</alternateName>
+                <alternateName lang="lmo">Michigan</alternateName>
+                <alternateName lang="lo">ລັດມິຊິແກນ</alternateName>
+                <alternateName lang="lrc">میشیگان</alternateName>
+                <alternateName lang="lt">Mičiganas</alternateName>
+                <alternateName lang="lv">Mičigana</alternateName>
+                <alternateName lang="lzh">密歇根州</alternateName>
+                <alternateName lang="mai">मिचिगन</alternateName>
+                <alternateName lang="mg">Michigan</alternateName>
+                <alternateName lang="mhr">Мичиган</alternateName>
+                <alternateName lang="mi">Michigan</alternateName>
+                <alternateName lang="mk">Мичиген</alternateName>
+                <alternateName lang="ml">മിഷിഗൺ</alternateName>
+                <alternateName lang="mn">Мичиган</alternateName>
+                <alternateName lang="mni">ꯃꯤꯆꯤꯒꯥꯟ</alternateName>
+                <alternateName lang="mr">मिशिगन</alternateName>
+                <alternateName lang="mrj">Мичиган</alternateName>
+                <alternateName lang="ms">Michigan</alternateName>
+                <alternateName lang="my">မီချီဂန်ပြည်နယ်</alternateName>
+                <alternateName lang="mzn">میشیگان</alternateName>
+                <alternateName lang="na">Michigan</alternateName>
+                <alternateName lang="nah">Michigan</alternateName>
+                <alternateName lang="nan">Michigan</alternateName>
+                <alternateName lang="nb">Michigan</alternateName>
+                <alternateName lang="nds">Michigan</alternateName>
+                <alternateName lang="ne">मिचिगन</alternateName>
+                <alternateName lang="new">मिशिगन</alternateName>
+                <alternateName lang="nl">Michigan</alternateName>
+                <alternateName lang="nn">Michigan</alternateName>
+                <alternateName lang="nv">Dilkʼischíító Hahoodzo</alternateName>
+                <alternateName lang="oc">Michigan</alternateName>
+                <alternateName lang="om">Michigan</alternateName>
+                <alternateName lang="os">Мичиган</alternateName>
+                <alternateName lang="pa">ਮਿਸ਼ੀਗਨ</alternateName>
+                <alternateName lang="pam">Michigan</alternateName>
+                <alternateName lang="pap">Michigan</alternateName>
+                <alternateName lang="pcd">Michigan</alternateName>
+                <alternateName lang="pi">मिसिगन</alternateName>
+                <alternateName lang="pl">Michigan</alternateName>
+                <alternateName lang="pms">Michigan</alternateName>
+                <alternateName lang="pnb">مشیگن</alternateName>
+                <alternateName lang="ps">میشیګان</alternateName>
+                <alternateName lang="pt">Michigão</alternateName>
+                <alternateName lang="qu">Michigan suyu</alternateName>
+                <alternateName lang="rm">Michigan</alternateName>
+                <alternateName lang="rmy">Michigan</alternateName>
+                <alternateName lang="ro">Michigan</alternateName>
+                <alternateName lang="ru">Мичиган</alternateName>
+                <alternateName lang="rup">Michigan</alternateName>
+                <alternateName lang="sa">मिशिगन</alternateName>
+                <alternateName lang="sah">Мичиган</alternateName>
+                <alternateName lang="sc">Michigan</alternateName>
+                <alternateName lang="scn">Michigan</alternateName>
+                <alternateName lang="sco">Michigan</alternateName>
+                <alternateName lang="se">Michigan</alternateName>
+                <alternateName lang="sgs">Mėčėgans</alternateName>
+                <alternateName lang="si">මිචිගන්</alternateName>
+                <alternateName lang="sk">Michigan</alternateName>
+                <alternateName lang="sl">Michigan</alternateName>
+                <alternateName lang="smn">Michigan</alternateName>
+                <alternateName lang="sms">Michigan</alternateName>
+                <alternateName lang="so">Mishiigan</alternateName>
+                <alternateName lang="sq">Michigan</alternateName>
+                <alternateName lang="sr">Мишиген</alternateName>
+                <alternateName lang="stq">Michigan</alternateName>
+                <alternateName lang="sv">Michigan</alternateName>
+                <alternateName lang="sw">Michigan</alternateName>
+                <alternateName lang="szl">Michigan</alternateName>
+                <alternateName lang="ta">மிச்சிகன்</alternateName>
+                <alternateName lang="te">మిషిగన్</alternateName>
+                <alternateName lang="tg">Мичиган</alternateName>
+                <alternateName lang="th">รัฐมิชิแกน</alternateName>
+                <alternateName lang="tl">Michigan</alternateName>
+                <alternateName lang="tr">Michigan</alternateName>
+                <alternateName lang="tt">Мичиган</alternateName>
+                <alternateName lang="ug">Michigan Shitati</alternateName>
+                <alternateName lang="uk">Мічиган</alternateName>
+                <alternateName lang="ur">مشی گن</alternateName>
+                <alternateName lang="uz">Michigan</alternateName>
+                <alternateName lang="vec">Michigan</alternateName>
+                <alternateName lang="vi">Michigan</alternateName>
+                <alternateName lang="vo">Michigan</alternateName>
+                <alternateName lang="war">Michigan</alternateName>
+                <alternateName lang="wkdt">Q1166</alternateName>
+                <alternateName lang="wuu">密歇根州</alternateName>
+                <alternateName lang="xal">Мичиигн</alternateName>
+                <alternateName lang="xh">IMishigeni</alternateName>
+                <alternateName lang="xmf">მიჩიგანიშ შტატი</alternateName>
+                <alternateName lang="yi">מישיגן</alternateName>
+                <alternateName lang="yo">Michigan</alternateName>
+                <alternateName lang="yue">密芝根州</alternateName>
+                <alternateName lang="zea">Michigan</alternateName>
+                <alternateName lang="zh">密歇根州</alternateName>
+                <alternateName lang="zh-HK">密芝根州</alternateName>
+                <alternateName lang="zh-Hant">密芝根州</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/Detroit</timezone>
+                <bbox>
+                    <west>-90.41839</west>
+                    <north>48.26275</north>
+                    <east>-82.41347</east>
+                    <south>41.69612</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>115.30951690673828</score>
+            </geoname>
+            <geoname>
+                <toponymName>Lake Michigan</toponymName>
+                <name>Michigan</name>
+                <lat>44.00778</lat>
+                <lng>-86.75698</lng>
+                <geonameId>5001835</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>H</fcl>
+                <fcode>LK</fcode>
+                <fclName>stream, lake, ...</fclName>
+                <fcodeName>lake</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="MI">MI</adminCode1>
+                <adminName1>Michigan</adminName1>
+                <asciiName>Lake Michigan</asciiName>
+                <alternateNames>Lac Dauphin,Lac Des Ilinois,Lac Ilinois,Lac Michigan,Lac des Eaux de Mer,Lacus Ilinois,Lago Michigan,Lake Ilinois,Lake Illinese,Lake Michigan,Le Lac de Saint Joseph,Machihiganing,Match-I-Hi-Gan-Ing,Michi-gami,Michigan,Michigansee,Michigen,Misch-i-gon-ong,Mishigan Lake,Missihiganin,Mitchiganons,Мичиген</alternateNames>
+                <elevation>177</elevation>
+                <srtm3>175</srtm3>
+                <astergdem>176</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>105</adminCode2>
+                <adminName2>Mason</adminName2>
+                <alternateName lang="de">Michigansee</alternateName>
+                <alternateName isShortName="true" lang="en">Michigan</alternateName>
+                <alternateName lang="fr">Lac Michigan</alternateName>
+                <alternateName lang="hr">Michigan</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Lake_Michigan</alternateName>
+                <alternateName lang="oj">Michi-gami</alternateName>
+                <alternateName lang="sr">Мичиген</alternateName>
+                <alternateName lang="wkdt">Q1169</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/Detroit</timezone>
+                <bbox>
+                    <west>-87.91178</west>
+                    <north>46.1023</north>
+                    <east>-84.72398</east>
+                    <south>41.61793</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>63.357730865478516</score>
+            </geoname>
+            <geoname>
+                <toponymName>Michigan</toponymName>
+                <name>Michigan</name>
+                <lat>48.025</lat>
+                <lng>-98.11705</lng>
+                <geonameId>5060420</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>P</fcl>
+                <fcode>PPL</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>populated place</fcodeName>
+                <population>348</population>
+                <adminCode1 ISO3166-2="ND">ND</adminCode1>
+                <adminName1>North Dakota</adminName1>
+                <asciiName>Michigan</asciiName>
+                <alternateNames>Michigan,Michigan City,Мичиган</alternateNames>
+                <elevation>462</elevation>
+                <srtm3>460</srtm3>
+                <astergdem>462</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>063</adminCode2>
+                <adminName2>Nelson</adminName2>
+                <adminCode3>52740</adminCode3>
+                <adminName3>City of Michigan City</adminName3>
+                <alternateName isPreferredName="true" lang="en">Michigan</alternateName>
+                <alternateName lang="post">58259</alternateName>
+                <alternateName lang="ru">Мичиган</alternateName>
+                <alternateName lang="unlc">USIGX</alternateName>
+                <alternateName lang="wkdt">Q49357026</alternateName>
+                <timezone dstOffset="-5.0" gmtOffset="-6.0">America/Chicago</timezone>
+                <bbox>
+                    <west>-98.11839</west>
+                    <north>48.0259</north>
+                    <east>-98.1157</east>
+                    <south>48.0241</south>
+                    <accuracyLevel>2</accuracyLevel>
+                </bbox>
+                <score>60.600135803222656</score>
+            </geoname>
+            <geoname>
+                <toponymName>Michigan</toponymName>
+                <name>Michigan</name>
+                <lat>43.78951</lat>
+                <lng>-72.88483</lng>
+                <geonameId>5238482</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>P</fcl>
+                <fcode>PPL</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>populated place</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="VT">VT</adminCode1>
+                <adminName1>Vermont</adminName1>
+                <asciiName>Michigan</asciiName>
+                <alternateNames>Michigan,Michigan Camp</alternateNames>
+                <elevation>442</elevation>
+                <srtm3>452</srtm3>
+                <astergdem>445</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>021</adminCode2>
+                <adminName2>Rutland</adminName2>
+                <adminCode3>14350</adminCode3>
+                <adminName3>Town of Chittenden</adminName3>
+                <alternateName isPreferredName="true" lang="en">Michigan</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/New_York</timezone>
+                <bbox>
+                    <west>-72.89729</west>
+                    <north>43.7985</north>
+                    <east>-72.87237</east>
+                    <south>43.78052</south>
+                    <accuracyLevel>1</accuracyLevel>
+                </bbox>
+                <score>51.3795280456543</score>
+            </geoname>
+            <geoname>
+                <toponymName>Michigan</toponymName>
+                <name>Michigan</name>
+                <lat>33.54397</lat>
+                <lng>-105.73887</lng>
+                <geonameId>5479141</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>S</fcl>
+                <fcode>MN</fcode>
+                <fclName>spot, building, farm</fclName>
+                <fcodeName>mine(s)</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="NM">NM</adminCode1>
+                <adminName1>New Mexico</adminName1>
+                <asciiName>Michigan</asciiName>
+                <alternateNames/>
+                <elevation>2108</elevation>
+                <srtm3>2109</srtm3>
+                <astergdem>2133</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>027</adminCode2>
+                <adminName2>Lincoln</adminName2>
+                <alternateName lang="wkdt">Q49431537</alternateName>
+                <timezone dstOffset="-6.0" gmtOffset="-7.0">America/Denver</timezone>
+                <score>10.457061767578125</score>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:24:18 GMT
+recorded_with: VCR 6.4.1

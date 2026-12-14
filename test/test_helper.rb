@@ -21,8 +21,8 @@ require 'vcr'
 require_relative 'support/helpers'
 require_relative 'support/getty_docs'
 
-# No test may reach the network. Getty traffic is replayed from cassettes;
-# re-recording is a deliberate step via `rake getty:record`.
+# No test may reach the network. Getty and Geonames traffic is replayed from cassettes;
+# re-recording is a deliberate step via `rake getty:record` / `rake geonames:record`.
 WebMock.disable_net_connect!
 
 VCR.configure do |config|
@@ -32,6 +32,9 @@ VCR.configure do |config|
     record: (ENV['GEOMASH_VCR_RECORD'] || 'none').to_sym,
     match_requests_on: %i[method uri body]
   }
+  # The Geonames account name travels in the query string (URL-encoded) of every
+  # request; it is stored as a placeholder and put back on replay.
+  config.filter_sensitive_data('<GEONAMES_USERNAME>') { URI.encode_uri_component(GeomashTestHelpers.geonames_username) }
   # Cassettes must never carry credentials or session data, failed answers or
   # unused citation blocks.
   config.before_record { |interaction| GeomashTestHelpers.prepare_for_recording(interaction) }
@@ -42,7 +45,8 @@ VCR.configure do |config|
   end
   # A request no cassette answers is refused by VCR, but the Getty client turns
   # the refusal into UnavailableError (and TGN into nil), so a test could pass
-  # through a retry path. Note each one; with_getty_cassette fails on any.
+  # through a retry path. Note each one; with_getty_cassette and
+  # with_geonames_cassette fail on any.
   config.before_http_request(:unhandled?) do |request|
     GeomashTestHelpers.note_unhandled_request(request)
   end
