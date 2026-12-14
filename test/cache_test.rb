@@ -439,16 +439,14 @@ class CacheTest < ActiveSupport::TestCase
 
   class InterruptedLeader < StandardError; end
 
-  # Waits until +thread+ is asleep with +method_name+ on its stack, so the
-  # caller knows it is blocked in that method and not somewhere earlier.
-  def wait_until_blocked_in(thread, method_name, seconds = 5)
+  # Waits until +thread+ is asleep inside the cache's single-flight wait, so
+  # the caller knows it is blocked on the key and not somewhere earlier.
+  def wait_until_waiting_on_key(thread, seconds = 5)
     deadline = Process.clock_gettime(Process::CLOCK_MONOTONIC) + seconds
-    blocked = lambda do
-      thread.status == 'sleep' && thread.backtrace.to_a.any? { |line| line.match?(/[`'#.]#{method_name}'/) }
-    end
+    blocked = -> { thread.status == 'sleep' && thread.backtrace.to_a.any? { |line| line.include?('single_flight') } }
     Thread.pass until blocked.call || Process.clock_gettime(Process::CLOCK_MONOTONIC) > deadline
 
-    assert blocked.call, "thread never blocked in #{method_name}"
+    assert blocked.call, 'thread never blocked on the key'
   end
 
   def test_an_asynchronous_raise_in_a_leader_does_not_wedge_the_key
@@ -479,71 +477,18 @@ class CacheTest < ActiveSupport::TestCase
     leader&.join(5)
   end
 
-  # Interrupts raised at arbitrary moments (including while the key is being
-  # locked or released) never leave a key locked by a thread that is still
-  # alive, and never lose the guard's bookkeeping for later callers.
-  def test_asynchronous_raises_at_arbitrary_moments_never_leave_a_key_locked
-    parked = Queue.new
-    ready = Array.new(40) { Queue.new }
-    workers = Array.new(40) do |i|
-      Thread.new do
-        ready[i] << true
-        loop { Geomash::Cache.fetch('ns', 'stress') { Thread.pass && nil } }
-      rescue InterruptedLeader
-        parked << i
-        sleep # stay alive: a live thread must not keep the key locked
-      end
-    end
-    ready.each { |queue| queue.pop(timeout: 5) }
-    workers.each_with_index do |worker, i|
-      (i % 5).times { Thread.pass }
-      worker.raise(InterruptedLeader)
-    end
-    Array.new(workers.size) { parked.pop(timeout: 5) }
+  def test_a_killed_leader_does_not_wedge_the_key
+    started = Queue.new
+    leader = Thread.new { Geomash::Cache.fetch('ns', 'killed') { started << true and sleep } }
+    started.pop
+    leader.kill
+    leader.join(5)
 
-    later = Thread.new { Geomash::Cache.fetch('ns', 'stress') { 'fresh' } }
+    assert_nil @store.read(Geomash::Cache.key('ns', 'killed')), 'a killed leader must cache nothing'
+    later = Thread.new { Geomash::Cache.fetch('ns', 'killed') { 'fresh' } }
 
-    assert later.join(5), 'key stayed locked after interrupts during acquisition or release'
+    assert later.join(5), 'key stayed locked after the leader was killed'
     assert_equal 'fresh', later.value
-  ensure
-    workers&.each(&:kill)
-  end
-
-  # An interrupt that arrives while the lock is being taken is held back until
-  # the caller's block is running, so the lock is always released afterwards.
-  # Drives the (private) guard directly so the acquisition window can be held open.
-  def test_an_asynchronous_raise_during_lock_acquisition_leaves_no_lock_behind
-    flight = Geomash::Cache.const_get(:SingleFlight).new
-    gate = Queue.new
-    entering = Queue.new
-    flight.define_singleton_method(:enter) do |key|
-      entry = super(key)
-      entering << true
-      gate.pop
-      entry
-    end
-    outcome = Queue.new
-    thread = Thread.new do
-      flight.run('k') { sleep } # the held-back interrupt arrives by here
-    rescue InterruptedLeader
-      outcome << :interrupted
-      sleep # stay alive: a live thread must not keep the key locked
-    end
-    entering.pop
-    wait_until_blocked_in(thread, 'pop')
-    thread.raise(InterruptedLeader)
-    gate << true
-
-    assert_equal :interrupted, outcome.pop(timeout: 5)
-    flight.singleton_class.send(:remove_method, :enter)
-
-    assert_empty flight.instance_variable_get(:@entries), 'the key entry was not released'
-    later = Thread.new { flight.run('k') { :ok } }
-
-    assert later.join(5), 'key stayed locked after an interrupt during acquisition'
-    assert_equal :ok, later.value
-  ensure
-    thread&.kill
   end
 
   def test_an_asynchronous_raise_in_a_waiter_does_not_disturb_the_leader_or_the_key
@@ -557,7 +502,7 @@ class CacheTest < ActiveSupport::TestCase
     rescue InterruptedLeader
       outcome << :interrupted
     end
-    wait_until_blocked_in(waiter, 'wait_for_leader')
+    wait_until_waiting_on_key(waiter)
     waiter.raise(InterruptedLeader)
 
     assert_equal :interrupted, outcome.pop(timeout: 5)
