@@ -15,9 +15,10 @@ Gem::Specification.new do |s|
   s.summary     = 'Parse string for potential geographic matches and return that data along with the TGN ID and Geonames ID.'
   s.description = 'Parse string for potential geographic matches and return that data along with the TGN ID and Geonames ID.'
 
-  s.files = Dir['lib/**/*', 'config/geomash.yml.sample', 'README.md', 'LICENSE*']
+  s.files = Dir['lib/**/*', 'config/geomash.yml.sample', 'README.md', 'CHANGELOG.md', 'LICENSE*']
   s.required_ruby_version = '>= 3.3'
 
+  s.metadata['changelog_uri'] = 'https://github.com/samvera-labs/geomash/blob/main/CHANGELOG.md'
   s.metadata['rubygems_mfa_required'] = 'true'
 
   s.add_dependency 'activesupport', '>= 7.2'

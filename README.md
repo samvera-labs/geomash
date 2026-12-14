@@ -179,6 +179,25 @@ It is safe to leave on without a configured geocoder cache.
 * `TGN.get_tgn_data` and `TGN.tgn_id_from_geo_hash` return `nil` when Getty is unreachable.
 * **Deprecated:** Mapquest support (see "Deprecations" above). Nothing changes yet; a `mapquest_key` now produces a
   one-time deprecation warning.
+* **Cache store settings are stricter.** An unrecognised `cache_store` name in `geomash.yml` now raises an
+  `ArgumentError` (the message names the setting, never its value); before, it silently fell back to `Rails.cache`.
+  `rails` or leaving it unset still means `Rails.cache`. There is no `file_store` config name; set a file store from
+  Ruby with `Geomash.cache_store = [:file_store, path]`. Any `ActiveSupport::Cache.lookup_store` argument works there.
+* **Geonames:** answers are cached through `Geomash::Cache` (never an error answer, and the username is not part of the
+  key), requests time out (5 s connect, 20 s total) and a timeout is retried like an HTTP 500. After three failed
+  attempts the search raises a generic error and `get_geonames_data` returns `{}`. The service is still reached over
+  plain `http://` (its https certificate does not verify), so the username is sent unencrypted.
+* **`Standardizer` changes:** `strip_value` and `LCSHize` no longer use `Fixnum` (they raised `NameError` on Ruby 3.2+
+  for most input) and `utf8Encode` no longer needs ActionView. It uses Nokogiri's HTML5 parser, so entities written
+  without a semicolon (`&amp`, `&copy`) are decoded too, and script and style text is dropped. Snake_case aliases
+  `lcshize` and `utf8_encode` were added; the old names still work. `LCSHize('')` returns `nil` instead of raising.
+* **`TownLookup.state_town_lookup` picks the longest matching town name** ("East Boston" over "Boston"). This fixes
+  one wrong answer: `('MA', 'Wareham')` used to return Ware's TGN id (`2050814`) and now returns Wareham's (`2050815`).
+  An unknown state or a blank string returns `nil`.
+* **`Geomash::Constants` is a module of frozen tables** (it was a class; nothing instantiated it). The constants and
+  their contents are unchanged.
+* **Non-Latin text is no longer transliterated.** `Geomash::Text.ascii` folds accents and typographic punctuation to
+  ASCII for comparisons but leaves other scripts as they are, so two different non-Latin names never compare equal.
 * **Known limits of the ID lookup:** first-level divisions are searched a bounded number of levels below the country
   (1 below the United States, 2 below other countries), so a state-type place nested deeper is reported as not found
   and the lookup stops at the country. A city lookup without a state in a very large country can exceed the SPARQL
