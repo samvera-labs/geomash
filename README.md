@@ -181,9 +181,10 @@ It is safe to leave on without a configured geocoder cache.
     bundle exec rake                        # whole suite, offline
     bundle exec rubocop                     # lint, must report no offenses
 
-The suite never makes real HTTP requests: WebMock refuses them, Getty traffic is replayed from VCR cassettes in
-`test/cassettes/`, and the geocoder and Geonames answers are canned fixtures in `test/fixtures/`. A request no cassette
-answers fails the test. Tests use Combustion (`test/internal`) as a minimal Rails app and need no credentials.
+The suite never makes real HTTP requests: WebMock refuses them, Getty and Geonames answers are replayed from VCR
+cassettes in `test/cassettes/` (recorded from the real services), and the geocoder answers are canned fixtures in
+`test/fixtures/`. A request no cassette answers
+fails the test. Tests use Combustion (`test/internal`) as a minimal Rails app and need no credentials.
 
 To run against each supported Rails version (gemfiles are generated from `Appraisals`):
 
@@ -192,12 +193,13 @@ To run against each supported Rails version (gemfiles are generated from `Apprai
     bundle exec appraisal rails-8-stable rake
     bundle exec appraisal rails-8-1-stable rake
 
-Re-recording the Getty cassettes is a deliberate step that talks to the real Getty endpoints, is slow, and needs
-network access:
+Re-recording the Getty and Geonames cassettes is a deliberate step that talks to the real services, is slow, and needs
+network access (the Geonames account name is read from the environment and never stored in a cassette):
 
     bundle exec rake getty:record                            # tgn_test, tgn_lookup_test, geomash_test
     bundle exec rake getty:record TEST="test/tgn_test.rb"    # only the given files
     GEOMASH_RECORD_DELAY=10 bundle exec rake getty:record    # seconds to pause before each real request (default 5)
+    GEONAMES_USERNAME=<account> bundle exec rake geonames:record   # the same for the Geonames cassettes
 
 Review `git diff test/cassettes` before committing recorded changes.
 
