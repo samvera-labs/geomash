@@ -74,6 +74,29 @@ class NoRailsLoadTest < ActiveSupport::TestCase
     assert_equal 'ok', out.strip
     assert_empty err
   end
+
+  def test_paths_env_and_logger_default_without_rails
+    out, err, status = run_without_rails(<<~RUBY)
+      require 'geomash'
+      abort 'Rails is loaded' if defined?(Rails)
+      puts Geomash.app_root, Geomash.env, Geomash.config_path, Geomash.logger.inspect
+    RUBY
+
+    assert_predicate status, :success?, "subprocess failed: #{err}"
+    assert_equal ['.', 'development', File.join('.', 'config', 'geomash.yml'), 'nil'], out.lines.map(&:chomp)
+    assert_empty err
+  end
+
+  def test_app_root_constant_is_used_without_rails
+    out, err, status = run_without_rails(<<~RUBY)
+      APP_ROOT = '/srv/app'
+      require 'geomash'
+      puts Geomash.app_root, Geomash.config_path
+    RUBY
+
+    assert_predicate status, :success?, "subprocess failed: #{err}"
+    assert_equal ['/srv/app', '/srv/app/config/geomash.yml'], out.lines.map(&:chomp)
+  end
 end
 
 # Geomash.config reads config/geomash.yml under app_root; exercise the file
