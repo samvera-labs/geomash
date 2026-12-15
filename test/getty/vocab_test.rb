@@ -99,6 +99,13 @@ class GettyVocabTest < ActiveSupport::TestCase
     assert_nil Vocab.aat_id(nil)
   end
 
+  test 'tgn_uri and aat_uri build the namespace URIs that tgn_id and aat_id read back' do
+    assert_equal 'http://vocab.getty.edu/tgn/7013445', Vocab.tgn_uri('7013445')
+    assert_equal 'http://vocab.getty.edu/aat/300000776', Vocab.aat_uri('300000776')
+    assert_equal '7013445', Vocab.tgn_id(Vocab.tgn_uri('7013445'))
+    assert_equal '300000776', Vocab.aat_id(Vocab.aat_uri('300000776'))
+  end
+
   test 'numeric_id? accepts only all-digit values' do
     assert Vocab.numeric_id?('12')
     assert Vocab.numeric_id?(12)

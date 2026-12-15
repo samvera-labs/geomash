@@ -23,7 +23,7 @@ class GettyGetTgnDataTest < ActiveSupport::TestCase
   end
 
   def stub_cape
-    stub_request(:get, format(PLACE_URL, ID)).to_return(status: 200, body: cape_document)
+    stub_request(:get, place_url(ID)).to_return(status: 200, body: cape_document)
   end
 
   def cape_ancestors
@@ -83,14 +83,14 @@ class GettyGetTgnDataTest < ActiveSupport::TestCase
   end
 
   def test_a_missing_place_returns_nil
-    stub_request(:get, format(PLACE_URL, ID)).to_return(status: 404)
+    stub_request(:get, place_url(ID)).to_return(status: 404)
 
     assert_nil Geomash::TGN.get_tgn_data(ID)
     assert_not_requested :post, SPARQL_URL
   end
 
   def test_an_unavailable_getty_returns_nil_and_logs_a_generic_warning
-    stub_request(:get, format(PLACE_URL, ID)).to_return(status: 503)
+    stub_request(:get, place_url(ID)).to_return(status: 503)
     log = CapturedLog.new
 
     result = swap_singleton(Geomash, :logger, -> { log }) { without_sleeping { Geomash::TGN.get_tgn_data(ID) } }
@@ -103,20 +103,20 @@ class GettyGetTgnDataTest < ActiveSupport::TestCase
   def test_an_unavailable_ancestor_lookup_returns_nil_rather_than_a_partial_hierarchy
     stub_cape
     stub_request(:post, SPARQL_URL).to_return(status: 503)
-    stub_request(:get, format(PLACE_URL, '1002200')).to_return(status: 503)
+    stub_request(:get, place_url('1002200')).to_return(status: 503)
 
     assert_nil(without_sleeping { Geomash::TGN.get_tgn_data(ID) })
   end
 
   def test_a_place_without_label_and_type_returns_nil
-    stub_request(:get, format(PLACE_URL, '5')).to_return(status: 200, body: JSON.generate(place_doc(id: '5')))
+    stub_request(:get, place_url('5')).to_return(status: 200, body: JSON.generate(place_doc(id: '5')))
 
     assert_nil Geomash::TGN.get_tgn_data('5')
     assert_not_requested :post, SPARQL_URL
   end
 
   def test_the_world_root
-    stub_request(:get, format(PLACE_URL, '1000000'))
+    stub_request(:get, place_url('1000000'))
       .to_return(status: 200, body: File.read(File.join(GETTY_FIXTURE_DIR, 'place_no_parent.json')))
 
     assert_equal({ coords: nil, hier_geo: nil, non_hier_geo: { value: 'World', qualifier: nil } },
@@ -136,8 +136,8 @@ class GettyGetTgnDataTest < ActiveSupport::TestCase
   end
 
   def test_a_failed_lookup_is_not_cached
-    stub_request(:get, format(PLACE_URL, ID)).to_return(status: 503).times(Geomash::Getty::Client::MAX_ATTEMPTS)
-                                             .then.to_return(status: 200, body: cape_document)
+    stub_request(:get, place_url(ID)).to_return(status: 503).times(Geomash::Getty::Client::MAX_ATTEMPTS)
+                                     .then.to_return(status: 200, body: cape_document)
     cape_ancestors
 
     assert_nil(without_sleeping { Geomash::TGN.get_tgn_data(ID) })

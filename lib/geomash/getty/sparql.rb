@@ -11,11 +11,11 @@ module Geomash
     # Every value that is not a digit-validated id enters a query through
     # {.literal} (directly or via {.exact_label_filter}).
     module Sparql
-      PREFIXES = <<~SPARQL
+      PREFIXES = <<~SPARQL.freeze
         PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
         PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-        PREFIX tgn: <http://vocab.getty.edu/tgn/>
-        PREFIX aat: <http://vocab.getty.edu/aat/>
+        PREFIX tgn: <#{Vocab::TGN_NAMESPACE}>
+        PREFIX aat: <#{Vocab::AAT_NAMESPACE}>
       SPARQL
 
       VARIABLE_NAME = /\A[a-z_][a-z0-9_]*\z/i

@@ -4,30 +4,28 @@ require 'test_helper'
 require 'json'
 
 class GettyLinkedArtPlaceTest < ActiveSupport::TestCase
-  Place = Geomash::Getty::LinkedArtPlace
+  include GettyDocs
 
-  AAT = 'http://vocab.getty.edu/aat/'
-  ENGLISH = '300388277'
-  PINYIN = '300388118'
+  Place = Geomash::Getty::LinkedArtPlace
+  Vocab = Geomash::Getty::Vocab
+
+  ENGLISH = Vocab::ENGLISH
+  PINYIN = Vocab::PINYIN
   OTHER_LANGUAGE = '300388401' # Hebrew
 
   def fixture_place(name)
     Place.new(JSON.parse(File.read(File.join(GETTY_FIXTURE_DIR, name))))
   end
 
-  def concept(id, label = nil)
-    { 'id' => "#{AAT}#{id}", '_label' => label, 'type' => 'Type' }.compact
-  end
-
   # A Name entry. +via+ is how Getty marks the preferred term: on the Name's own
   # classified_as, or by an AttributeAssignment (used when a language is given).
   def term(content, language: nil, preferred: :classified_as)
     entry = { 'type' => 'Name', 'content' => content }
-    entry['language'] = [{ 'id' => "#{AAT}#{language}", 'type' => 'Language' }] if language
+    entry['language'] = [concept(language).merge('type' => 'Language')] if language
     case preferred
-    when :classified_as then entry['classified_as'] = [concept('300404670', 'preferred term')]
+    when :classified_as then entry['classified_as'] = [concept(Vocab::PREFERRED_TERM, 'preferred term')]
     when :attributed_by
-      entry['attributed_by'] = { 'assigned' => [concept('300404670')], 'type' => 'AttributeAssignment' }
+      entry['attributed_by'] = { 'assigned' => [concept(Vocab::PREFERRED_TERM)], 'type' => 'AttributeAssignment' }
     end
     entry
   end
@@ -38,21 +36,6 @@ class GettyLinkedArtPlaceTest < ActiveSupport::TestCase
 
   def place_with_names(*names)
     place_with(identified_by: names)
-  end
-
-  def place_type(id, label, preferred: false)
-    entry = concept(id, label).merge('classified_as' => [concept('300435109', 'place types')])
-    if preferred
-      entry['attributed_by'] = [{ 'assigned' => [concept('300460407', 'preferred place type')],
-                                  'type' => 'AttributeAssignment' }]
-    end
-    entry
-  end
-
-  def parent(tgn_id, preferred: true)
-    entry = { 'id' => "http://vocab.getty.edu/tgn/#{tgn_id}", 'type' => 'Place' }
-    entry['classified_as'] = [concept('300449152', 'preferred parent')] if preferred
-    entry
   end
 
   # -- construction ---------------------------------------------------------
@@ -132,7 +115,7 @@ class GettyLinkedArtPlaceTest < ActiveSupport::TestCase
     document = JSON.parse(File.read(File.join(GETTY_FIXTURE_DIR, 'place_pinyin_only.json')))
     preferred = document['identified_by'].select do |entry|
       marks = [entry['classified_as'], entry.dig('attributed_by', 'assigned')].flatten.compact
-      marks.any? { |mark| mark['id'].end_with?('300404670') }
+      marks.any? { |mark| mark['id'].end_with?(Vocab::PREFERRED_TERM) }
     end
 
     assert_equal [[PINYIN]], preferred.map { |entry| entry['language'].map { |l| l['id'].split('/').last } },
@@ -175,15 +158,15 @@ class GettyLinkedArtPlaceTest < ActiveSupport::TestCase
   end
 
   test 'the preferred place type is chosen even when listed after non-preferred ones' do
-    place = place_with(classified_as: [place_type('300008389', 'cities'),
-                                       place_type('300008347', 'inhabited places', preferred: true)])
+    place = place_with(classified_as: [type_entry('300008389', 'cities'),
+                                       type_entry('300008347', 'inhabited places', preferred: true)])
 
     assert_equal '300008347', place.place_type_id
     assert_equal 'inhabited places', place.place_type_label
   end
 
   test 'a place type without an inline label has a nil label but still an id' do
-    entry = place_type('300008347', nil, preferred: true)
+    entry = type_entry('300008347', nil, preferred: true)
     place = place_with(classified_as: [entry])
 
     assert_equal '300008347', place.place_type_id
@@ -244,7 +227,7 @@ class GettyLinkedArtPlaceTest < ActiveSupport::TestCase
 
   test 'label accepts the preferred-term marker as a single hash or a list' do
     listed = term('Listed', preferred: nil).merge(
-      'attributed_by' => [{ 'assigned' => [concept('300404670')] }]
+      'attributed_by' => [{ 'assigned' => [concept(Vocab::PREFERRED_TERM)] }]
     )
 
     assert_equal 'Listed', place_with_names(listed).label
@@ -306,23 +289,23 @@ class GettyLinkedArtPlaceTest < ActiveSupport::TestCase
   # -- parent ---------------------------------------------------------------
 
   test 'preferred parent wins over an earlier non-preferred part_of entry' do
-    place = place_with(part_of: [parent('111', preferred: false), parent('222')])
+    place = place_with(part_of: [parent_entry('111'), parent_entry('222', preferred: true)])
 
     assert_equal '222', place.parent_id
   end
 
   test 'without a preferred parent the first part_of entry is used' do
-    place = place_with(part_of: [parent('111', preferred: false), parent('222', preferred: false)])
+    place = place_with(part_of: [parent_entry('111'), parent_entry('222')])
 
     assert_equal '111', place.parent_id
   end
 
   test 'part_of as a single hash is tolerated' do
-    assert_equal '333', place_with(part_of: parent('333')).parent_id
+    assert_equal '333', place_with(part_of: parent_entry('333', preferred: true)).parent_id
   end
 
   test 'a parent whose id is not a TGN id gives nil' do
-    odd = { 'id' => 'http://vocab.getty.edu/aat/300000000', 'classified_as' => [concept('300449152')] }
+    odd = { 'id' => Vocab.aat_uri('300000000'), 'classified_as' => [concept(Vocab::PREFERRED_PARENT)] }
 
     assert_nil place_with(part_of: [odd]).parent_id
   end
@@ -340,11 +323,11 @@ class GettyLinkedArtPlaceTest < ActiveSupport::TestCase
   end
 
   test 'the world facet alone marks the root' do
-    assert_predicate place_with(classified_as: [concept('300386699', 'facets')]), :world_root?
+    assert_predicate place_with(classified_as: [concept(Vocab::WORLD_FACET, 'facets')]), :world_root?
   end
 
   test 'the hierarchy root place type alone marks the root' do
-    type = concept('300387516', 'hierarchy roots').merge('classified_as' => [concept('300435109')])
+    type = concept(Vocab::HIERARCHY_ROOT, 'hierarchy roots').merge('classified_as' => [concept(Vocab::PLACE_TYPES)])
 
     assert_predicate place_with(classified_as: [type]), :world_root?
   end

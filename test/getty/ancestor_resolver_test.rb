@@ -207,7 +207,7 @@ class GettyAncestorResolverTest < ActiveSupport::TestCase
 
   def test_a_parent_getty_has_no_document_for_ends_the_chain
     stub_ancestors(ancestor_row('1002200', 'Brevard', COUNTY, '7007240'))
-    stub_request(:get, format(PLACE_URL, '7007240')).to_return(status: 404)
+    stub_request(:get, place_url('7007240')).to_return(status: 404)
 
     assert_equal %w[1002200], Resolver.call(cape).map(&:id)
     assert_place_requested('7007240')
@@ -233,7 +233,7 @@ class GettyAncestorResolverTest < ActiveSupport::TestCase
 
   def test_a_missing_row_never_returns_a_shorter_chain_when_the_document_is_unavailable
     stub_ancestors(ancestor_row('1002200', 'Brevard', COUNTY, '7007240'))
-    stub_request(:get, format(PLACE_URL, '7007240')).to_return(status: 503)
+    stub_request(:get, place_url('7007240')).to_return(status: 503)
 
     assert_raises(Geomash::Getty::UnavailableError) { without_sleeping { Resolver.call(cape) } }
   end
@@ -478,7 +478,7 @@ class GettyAncestorResolverTest < ActiveSupport::TestCase
     stub_ancestors
     stub_place_doc('1002200', place_doc(id: '1002200', label: 'Brevard', types: [[COUNTY, 'c']],
                                         parent: '7007240'))
-    stub_request(:get, format(PLACE_URL, '7007240')).to_return(status: 404)
+    stub_request(:get, place_url('7007240')).to_return(status: 404)
 
     assert_equal %w[1002200], Resolver.call(cape).map(&:id)
   end
@@ -497,7 +497,7 @@ class GettyAncestorResolverTest < ActiveSupport::TestCase
 
   def test_an_unavailable_ancestor_document_fails_the_whole_lookup
     stub_ancestors
-    stub_request(:get, format(PLACE_URL, '1002200')).to_return(status: 503)
+    stub_request(:get, place_url('1002200')).to_return(status: 503)
 
     assert_raises(Geomash::Getty::UnavailableError) { without_sleeping { Resolver.call(cape) } }
   end
@@ -505,7 +505,7 @@ class GettyAncestorResolverTest < ActiveSupport::TestCase
   def test_an_unavailable_disambiguation_document_fails_the_whole_lookup
     stub_ancestors(ancestor_row('1002200', 'Brevard', COUNTY, '7007240'),
                    ancestor_row('1002200', 'Brevard', COUNTY, '8725217'))
-    stub_request(:get, format(PLACE_URL, '1002200')).to_return(status: 503)
+    stub_request(:get, place_url('1002200')).to_return(status: 503)
 
     assert_raises(Geomash::Getty::UnavailableError) { without_sleeping { Resolver.call(cape) } }
   end
@@ -514,7 +514,7 @@ class GettyAncestorResolverTest < ActiveSupport::TestCase
     stub_ancestors(ancestor_row('1002200', 'Brevard', COUNTY, '7007240'),
                    ancestor_row('1002200', 'Brevard', COUNTY, '8725217'),
                    ancestor_row('7007240', 'Florida', STATE))
-    stub_request(:get, format(PLACE_URL, '1002200')).to_return(status: 404)
+    stub_request(:get, place_url('1002200')).to_return(status: 404)
 
     assert_equal %w[1002200], Resolver.call(cape).map(&:id)
   end

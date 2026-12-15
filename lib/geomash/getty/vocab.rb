@@ -98,6 +98,11 @@ module Geomash
 
       # -- URIs -----------------------------------------------------------------
 
+      # The namespaces Getty's own documents and SPARQL data use for the two
+      # vocabularies (the public place URL is +place_url+).
+      AAT_NAMESPACE = 'http://vocab.getty.edu/aat/'
+      TGN_NAMESPACE = 'http://vocab.getty.edu/tgn/'
+
       TGN_URI_ID = %r{/tgn/(\d+)\z}
       AAT_URI_ID = %r{/aat/(\d+)\z}
       NUMERIC_ID = /\A\d+\z/
@@ -115,6 +120,18 @@ module Geomash
       # @return [String, nil] the AAT id digits, or nil when +uri+ is not an AAT URI
       def self.aat_id(uri)
         uri.is_a?(String) ? AAT_URI_ID.match(uri)&.captures&.first : nil
+      end
+
+      # @param id [String] a numeric TGN id
+      # @return [String] e.g. +http://vocab.getty.edu/tgn/7013445+, the inverse of +tgn_id+
+      def self.tgn_uri(id)
+        "#{TGN_NAMESPACE}#{id}"
+      end
+
+      # @param id [String] a numeric AAT id
+      # @return [String] e.g. +http://vocab.getty.edu/aat/300000776+, the inverse of +aat_id+
+      def self.aat_uri(id)
+        "#{AAT_NAMESPACE}#{id}"
       end
 
       # True when +value+ (converted to a String) is one or more ASCII digits and
