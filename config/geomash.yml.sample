@@ -16,7 +16,7 @@ default: &default
     - key
     - client
     - channel
-  timeout: 7
+  timeout: 10
   # See the README (Optional caching) before enabling this.
   parser_cache_enabled: false
 
