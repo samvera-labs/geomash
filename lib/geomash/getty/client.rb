@@ -13,8 +13,6 @@ module Geomash
     # Nothing that could identify a request (URL, query text, body, headers)
     # is ever put in an exception message or a log line.
     class Client
-      SPARQL_URL = 'https://data.getty.edu/vocab/sparql'
-
       MAX_ATTEMPTS = 3
       BASE_DELAY = 0.5
       MAX_DELAY = 8.0
@@ -45,7 +43,7 @@ module Geomash
         bindings = results['bindings'] if results.is_a?(Hash)
         !bindings.is_a?(Array) || bindings.empty?
       }
-      private_constant :SPARQL_URL, :TIME_BUDGET, :CONNECT_TIMEOUT, :RETRYABLE_STATUSES, :DEFAULT_SLEEPER,
+      private_constant :TIME_BUDGET, :CONNECT_TIMEOUT, :RETRYABLE_STATUSES, :DEFAULT_SLEEPER,
                        :GENERIC_FAILURE, :INVALID_JSON, :PLACE_ACCEPT, :SPARQL_ACCEPT, :USER_AGENT,
                        :RETRY_AFTER_PATTERN, :NOT_FOUND_KEY, :NOT_FOUND_MARKER, :PLACE_EMPTY, :SPARQL_EMPTY,
                        :REDIRECTED
@@ -72,7 +70,7 @@ module Geomash
         # Raises UnavailableError on any failure.
         def sparql(query, sleeper: DEFAULT_SLEEPER)
           Cache.fetch('getty/sparql', query, empty: SPARQL_EMPTY) do
-            parse_json(request(:post, SPARQL_URL, SPARQL_ACCEPT, { query: query }, sleeper, SPARQL_TIMEOUT))
+            parse_json(request(:post, Getty::SPARQL_URL, SPARQL_ACCEPT, { query: query }, sleeper, SPARQL_TIMEOUT))
           end
         rescue Redirected
           # Queries are never re-sent to another location. Callers treat any

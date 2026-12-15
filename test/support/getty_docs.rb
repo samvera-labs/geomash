@@ -7,8 +7,8 @@ require 'json'
 module GettyDocs
   AAT = 'http://vocab.getty.edu/aat/'
   TGN = 'http://vocab.getty.edu/tgn/'
-  PLACE_URL = 'https://data.getty.edu/vocab/tgn/%s'
-  SPARQL_URL = 'https://data.getty.edu/vocab/sparql'
+  PLACE_URL = "#{Geomash::Getty::TGN_URL}/%s".freeze
+  SPARQL_URL = Geomash::Getty::SPARQL_URL
 
   # A Linked Art place document.
   #   types:  [[aat_id, label], ...]; the first is preferred unless +preferred+ is given

@@ -9,7 +9,7 @@ require 'json'
 class GettyIdLookupTest < ActiveSupport::TestCase
   IdLookup = Geomash::Getty::IdLookup
 
-  SPARQL_URL = 'https://data.getty.edu/vocab/sparql'
+  SPARQL_URL = Geomash::Getty::SPARQL_URL
   PREFERRED = '?place rdfs:label ?l .'
   ANY_LABEL = 'P1_is_identified_by'
   US = '7012149'

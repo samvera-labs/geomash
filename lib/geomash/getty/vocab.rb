@@ -101,10 +101,9 @@ module Geomash
       TGN_URI_ID = %r{/tgn/(\d+)\z}
       AAT_URI_ID = %r{/aat/(\d+)\z}
       NUMERIC_ID = /\A\d+\z/
-      PLACE_URL_PREFIX = 'https://data.getty.edu/vocab/tgn/'
       TOP_TYPES = [WORLD_FACET, HIERARCHY_ROOT].freeze
       private_constant :DISTRICT_OF_COLUMBIA, :HIER_KEY_GROUPS, :TGN_URI_ID, :AAT_URI_ID, :NUMERIC_ID,
-                       :PLACE_URL_PREFIX, :TOP_TYPES
+                       :TOP_TYPES
 
       # @param uri [String, nil] e.g. +http://vocab.getty.edu/tgn/7013445+
       # @return [String, nil] the TGN id digits, or nil when +uri+ is not a TGN URI
@@ -127,7 +126,7 @@ module Geomash
       # The public Linked Art document URL of a place.
       # @param id [String] a numeric TGN id
       def self.place_url(id)
-        "#{PLACE_URL_PREFIX}#{id}"
+        "#{Getty::TGN_URL}/#{id}"
       end
 
       # The inverse of +place_url+: the TGN id digits when +url+ is exactly the

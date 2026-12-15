@@ -3,6 +3,12 @@
 module Geomash
   # Access to Getty's Linked Art / SPARQL service.
   module Getty
+    # Every Getty URL is built from this one.
+    BASE_URL = 'https://data.getty.edu/vocab'
+    SPARQL_URL = "#{BASE_URL}/sparql".freeze
+    # A place is at "#{TGN_URL}/<id>".
+    TGN_URL = "#{BASE_URL}/tgn".freeze
+
     # Base class for everything Getty-related that can go wrong.
     class Error < StandardError; end
 

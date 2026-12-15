@@ -6,8 +6,9 @@ class GettyClientTest < ActiveSupport::TestCase
   Client = Geomash::Getty::Client
 
   PLACE_ID = '7013445'
-  PLACE_URL = "https://data.getty.edu/vocab/tgn/#{PLACE_ID}".freeze
-  SPARQL_URL = 'https://data.getty.edu/vocab/sparql'
+  TGN_URL = Geomash::Getty::TGN_URL
+  SPARQL_URL = Geomash::Getty::SPARQL_URL
+  PLACE_URL = "#{TGN_URL}/#{PLACE_ID}".freeze
   SECRET_QUERY = 'SELECT ?s WHERE { ?s rdfs:label "needle-in-query" }'
   PLACE_DOC = { '@id' => PLACE_URL, 'type' => 'Place' }.freeze
   SPARQL_DOC = { 'results' => { 'bindings' => [{ 's' => { 'value' => 'x' } }] } }.freeze
@@ -34,7 +35,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def stub_place(id = PLACE_ID)
-    stub_request(:get, "https://data.getty.edu/vocab/tgn/#{id}")
+    stub_request(:get, "#{TGN_URL}/#{id}")
   end
 
   def test_get_place_returns_parsed_json_and_sends_ld_json_accept
@@ -373,7 +374,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_redirect_to_another_tgn_place_is_followed_once
-    first = stub_place('1').to_return(redirect_to('https://data.getty.edu/vocab/tgn/2'))
+    first = stub_place('1').to_return(redirect_to("#{TGN_URL}/2"))
     second = stub_place('2').to_return(json_response(PLACE_DOC))
 
     assert_equal PLACE_DOC, Client.get_place('1', sleeper: @sleeper)
@@ -383,7 +384,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_followed_redirect_is_cached_under_the_requested_id
-    first = stub_place('1').to_return(redirect_to('https://data.getty.edu/vocab/tgn/2'))
+    first = stub_place('1').to_return(redirect_to("#{TGN_URL}/2"))
     second = stub_place('2').to_return(json_response(PLACE_DOC))
 
     2.times { assert_equal PLACE_DOC, Client.get_place('1', sleeper: @sleeper) }
@@ -402,8 +403,8 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_redirect_chain_is_not_followed_twice
-    first = stub_place('1').to_return(redirect_to('https://data.getty.edu/vocab/tgn/2'))
-    second = stub_place('2').to_return(redirect_to('https://data.getty.edu/vocab/tgn/3'))
+    first = stub_place('1').to_return(redirect_to("#{TGN_URL}/2"))
+    second = stub_place('2').to_return(redirect_to("#{TGN_URL}/3"))
     third = stub_place('3').to_return(json_response(PLACE_DOC))
 
     assert_raises(Geomash::Getty::NotFoundError) { Client.get_place('1', sleeper: @sleeper) }
@@ -416,8 +417,8 @@ class GettyClientTest < ActiveSupport::TestCase
 
   def test_redirect_is_never_logged_as_unavailable
     stub_place('1').to_return(redirect_to('https://example.test/secret-location'))
-    stub_place('2').to_return(redirect_to('https://data.getty.edu/vocab/tgn/3'))
-    stub_place('3').to_return(redirect_to('https://data.getty.edu/vocab/tgn/4'))
+    stub_place('2').to_return(redirect_to("#{TGN_URL}/3"))
+    stub_place('3').to_return(redirect_to("#{TGN_URL}/4"))
 
     warnings = capture_warnings do
       assert_raises(Geomash::Getty::NotFoundError) { Client.get_place('1', sleeper: @sleeper) }
@@ -429,7 +430,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_sparql_redirect_is_unavailable_not_retried_and_not_logged
-    stub = stub_request(:post, SPARQL_URL).to_return(redirect_to('https://data.getty.edu/vocab/tgn/2', status: 307))
+    stub = stub_request(:post, SPARQL_URL).to_return(redirect_to("#{TGN_URL}/2", status: 307))
     error = nil
     warnings = capture_warnings do
       error = assert_raises(Geomash::Getty::UnavailableError) { Client.sparql(SECRET_QUERY, sleeper: @sleeper) }
@@ -445,7 +446,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_redirect_with_a_query_string_is_not_found
-    stub_place('1').to_return(redirect_to('https://data.getty.edu/vocab/tgn/2?x=1'))
+    stub_place('1').to_return(redirect_to("#{TGN_URL}/2?x=1"))
     target = stub_place('2').to_return(json_response(PLACE_DOC))
 
     assert_raises(Geomash::Getty::NotFoundError) { Client.get_place('1', sleeper: @sleeper) }
@@ -459,13 +460,13 @@ class GettyClientTest < ActiveSupport::TestCase
       'vocab/tgn/2',
       'https://data.getty.edu:8443/vocab/tgn/2',
       'https://user@data.getty.edu/vocab/tgn/2',
-      'https://data.getty.edu/vocab/tgn/2#frag',
+      "#{TGN_URL}/2#frag",
       'https://data.getty.edu/vocab/aat/2',
-      'https://data.getty.edu/vocab/tgn/abc',
-      'https://data.getty.edu/vocab/tgn/2/',
+      "#{TGN_URL}/abc",
+      "#{TGN_URL}/2/",
       'https://other.getty.edu/vocab/tgn/2',
       'https://data.getty.edu.example.test/vocab/tgn/2',
-      'https://data.getty.edu/vocab/tgn/2 ',
+      "#{TGN_URL}/2 ",
       'ht!tp://%%%',
       ''
     ].each_with_index do |location, index|
@@ -473,9 +474,9 @@ class GettyClientTest < ActiveSupport::TestCase
       stub_place(id).to_return(redirect_to(location))
 
       assert_raises(Geomash::Getty::NotFoundError, location) { Client.get_place(id, sleeper: @sleeper) }
-      assert_requested :get, "https://data.getty.edu/vocab/tgn/#{id}", times: 1
+      assert_requested :get, "#{TGN_URL}/#{id}", times: 1
     end
-    assert_not_requested :get, 'https://data.getty.edu/vocab/tgn/2'
+    assert_not_requested :get, "#{TGN_URL}/2"
   end
 
   def test_redirect_without_a_location_is_not_found
@@ -488,7 +489,7 @@ class GettyClientTest < ActiveSupport::TestCase
   def test_redirect_errors_never_include_the_location
     location = 'https://example.test/needle-location'
     stub_place('1').to_return(redirect_to(location))
-    stub_place('2').to_return(redirect_to('https://data.getty.edu/vocab/tgn/3'))
+    stub_place('2').to_return(redirect_to("#{TGN_URL}/3"))
     stub_place('3').to_return(redirect_to(location))
 
     %w[1 2].each do |id|
@@ -501,7 +502,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_followed_request_is_retried_like_any_other
-    stub_place('1').to_return(redirect_to('https://data.getty.edu/vocab/tgn/2'))
+    stub_place('1').to_return(redirect_to("#{TGN_URL}/2"))
     target = stub_place('2').to_return(status: 503).then.to_return(json_response(PLACE_DOC))
 
     assert_equal PLACE_DOC, Client.get_place('1', sleeper: @sleeper)
@@ -510,7 +511,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_followed_request_that_stays_unavailable_is_not_cached
-    stub_place('1').to_return(redirect_to('https://data.getty.edu/vocab/tgn/2'))
+    stub_place('1').to_return(redirect_to("#{TGN_URL}/2"))
     stub_place('2').to_return(status: 503).times(Client::MAX_ATTEMPTS).then.to_return(json_response(PLACE_DOC))
 
     assert_raises(Geomash::Getty::UnavailableError) { Client.get_place('1', sleeper: @sleeper) }
@@ -518,7 +519,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_followed_request_that_gives_up_carries_no_redirect_in_its_cause_chain
-    stub_place('1').to_return(redirect_to('https://data.getty.edu/vocab/tgn/2'))
+    stub_place('1').to_return(redirect_to("#{TGN_URL}/2"))
     stub_place('2').to_return(status: 503)
 
     error = assert_raises(Geomash::Getty::UnavailableError) { Client.get_place('1', sleeper: @sleeper) }
@@ -529,7 +530,7 @@ class GettyClientTest < ActiveSupport::TestCase
   end
 
   def test_followed_request_answered_with_404_is_not_found
-    stub_place('1').to_return(redirect_to('https://data.getty.edu/vocab/tgn/2'))
+    stub_place('1').to_return(redirect_to("#{TGN_URL}/2"))
     stub_place('2').to_return(status: 404)
 
     assert_raises(Geomash::Getty::NotFoundError) { Client.get_place('1', sleeper: @sleeper) }
@@ -555,7 +556,7 @@ class GettyClientTest < ActiveSupport::TestCase
     assert_equal ids.sort, results.keys.sort
     ids.each do |id|
       assert_equal({ '@id' => id }, results[id])
-      assert_requested :get, "https://data.getty.edu/vocab/tgn/#{id}", times: 2
+      assert_requested :get, "#{TGN_URL}/#{id}", times: 2
     end
     delays = recorded_delays
 
