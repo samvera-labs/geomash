@@ -38,6 +38,5 @@ it; if it is kept, fix it then.
 
 ## Geonames
 
-* The Geonames https certificate does not verify, so the gem uses `http://api.geonames.org`.
-  TLS verification is deliberately never switched off. Revisit if the certificate is fixed.
-* Re-record the cassettes with `GEONAMES_USERNAME=... bundle exec rake geonames:record`.
+The gem talks to Geonames over plain `http://` because the https certificate does not verify (see
+`notes/architecture.md`). Revisit if the certificate is fixed.

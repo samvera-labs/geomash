@@ -13,7 +13,6 @@ Hash keys and shape are unchanged.
 | Where | field | old | new | reason |
 |---|---|---|---|---|
 | `TGN.tgn_id_from_geo_hash` result | `:rdf` | `https://vocab.getty.edu/tgn/<id>.rdf` | `https://data.getty.edu/vocab/tgn/<id>` | The old `.rdf` URL now answers 404 (checked with one HEAD request on 2026-12-08). The new URL is the place's JSON-LD document, the one `get_tgn_data` reads. The key is unchanged; callers that follow the URL get JSON-LD instead of RDF/XML. |
-
 | `TownLookup.state_town_lookup('MA', 'Wareham')` | returned TGN id | `2050814` (Ware) | `2050815` (Wareham) | The old code ranked matches by word count and a tie went to the first town in the list, so Ware beat Wareham. The longest matching name now wins ("East Boston" over "Boston"). |
 
 ## Unmatched ID lookups
@@ -38,8 +37,7 @@ Task 10):
 
 - **State-search depth cap.** A first-level division is searched at most 1 step
   below the United States and 2 steps below any other country, not at any
-  depth. An unbounded walk below the United States did not finish within the
-  45 s SPARQL timeout, and even 2 steps below Germany took about 16 s. A
+  depth (timings: `notes/getty-sparql-data.md`, `max_depth`; 2 steps below Germany took about 16 s). A
   state-type place deeper than the cap (possible where the first-level divisions
   are island groups or regions, for example Japan) is reported as not found: the
   lookup then stops at the country with `original_string_differs` true and no
@@ -63,9 +61,8 @@ lookups replay `test/cassettes/geomash/*.yml`, Geonames answers are canned XML.
 
 **Changed assertions (TGN ids / hash values): none.** Every TGN id, depth flag
 and city/state/country/neighborhood/street assertion of the old test is kept and
-met on Getty's current data (7007517, 2049596, 7003321, 7003692, 7012149,
-7010587, 7013445, 7007567, 7013962, 7015002, 1000145, 7013445 for Fenway,
-1000120, 2051159, 7000299, 7002448, 7001069, 7032056). **Unmatched: none.**
+met on Getty's current data (the ids are listed under "Unmatched ID lookups"
+above; Fenway also expects 7013445). **Unmatched: none.**
 
 What did change, none of it a Getty value:
 
