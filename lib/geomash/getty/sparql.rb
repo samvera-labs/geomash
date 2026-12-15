@@ -5,16 +5,8 @@ module Geomash
     # Builds the SPARQL query strings sent to Getty's endpoint. Pure: this
     # module never makes a request (see Getty::Client for that).
     #
-    # Getty's SPARQL data is CIDOC-CRM shaped. A place (+tgn:<id>+) carries:
-    # +rdfs:label+ (the preferred English-or-best label, one per place, no
-    # language tag), +crm:P190_has_symbolic_content+ (its numeric TGN id, an
-    # xsd:integer), +crm:P89_falls_within+ (parents; a place can have more than
-    # one, e.g. the United States also falls within a trade-agreement node),
-    # +crm:P168_place_is_defined_by+ (WKT point), +crm:P1_is_identified_by+
-    # (its own id node plus one Name node per term, +tgn:term/<n>+) and
-    # +crm:P2_has_type+ (AAT concepts; place types are mixed in with unrelated
-    # classifications such as "physical features" or "Getty Vocabularies
-    # Identifier").
+    # How Getty's data is shaped, and why the queries look as they do, is in
+    # docs/superpowers/notes/getty-sparql-data.md.
     #
     # Every value that is not a digit-validated id enters a query through
     # {.literal} (directly or via {.exact_label_filter}).
@@ -62,36 +54,12 @@ module Geomash
 
       # Every ancestor of a place, one row per (ancestor, place type, parent).
       #
-      # Columns: +?ancestor+ (TGN IRI), +?label+ (its +rdfs:label+, a single
-      # value per place), +?label_en+ (its preferred English name, unbound when
-      # there is none), +?type+ (AAT IRI of one of its place types) and
-      # +?parent+ (one of the ancestor's own immediate parents, unbound for the
-      # top of the tree).
-      #
-      # Learned from the live data:
-      # * +crm:P89_falls_within+ is the parent link, so the transitive path
-      #   +crm:P89_falls_within+ (one or more steps) walks every ancestor in one query. It follows
-      #   every parent, so non-geographic branches come back too ("North
-      #   American Free Trade Agreement", "Top of the TGN hierarchy"); their
-      #   types are not hier_geo types. +?parent+ lets the caller follow the
-      #   chain upward from the place's own parent and ignore such branches.
-      # * +?type crm:P2_has_type+ the place-types concept (Vocab::PLACE_TYPES)
-      #   keeps only real place-type concepts and drops the unrelated
-      #   classifications.
-      # * A place can still have several place types (Florida: a state type and
-      #   a general-area type), so an ancestor may appear in several rows. The
-      #   endpoint's data does NOT say which type is the preferred one: the
-      #   "preferred" assignments (Vocab::PREFERRED_PLACE_TYPE) exist only as
-      #   blank nodes without a link to the place or the type. Callers that need
-      #   exactly one type per ancestor must choose it themselves.
-      # * +?label+ (+rdfs:label+) is the preferred name in the place's own
-      #   language (Italia, Zhongguo, Iritriyā). The English preferred name
-      #   (Italy, China, Eritrea) is a separate Name node: language English
-      #   (+crm:P72_has_language+) that carries a preferred-term attribution
-      #   (+crm:P140i_was_attributed_by+); other English names have no
-      #   attribution. It is optional, so +?label_en+ can be unbound.
-      # * Row order is arbitrary. An ancestor with no place type matching the
-      #   join does not appear.
+      # Columns: +?ancestor+ (TGN IRI), +?label+ (its +rdfs:label+), +?label_en+
+      # (its preferred English name, unbound when there is none), +?type+ (AAT
+      # IRI of one of its place types) and +?parent+ (one of its immediate
+      # parents, unbound at the top of the tree). An ancestor can appear in
+      # several rows, and the data does not say which place type is preferred,
+      # so callers choose.
       def ancestors_query(tgn_id)
         id = numeric_id!(tgn_id, 'TGN id')
         <<~SPARQL
@@ -113,34 +81,11 @@ module Geomash
 
       # Finds TGN ids of places whose label equals +label+ (case-insensitive,
       # exact), that have one of the AAT place types +type_ids+ and that fall
-      # within every TGN place in +within+.
+      # within every TGN place in +within+. Column: +?id+.
       #
-      # Column: +?id+ (the numeric TGN id, an xsd:integer literal).
-      #
-      # Learned from the live data:
-      # * The numeric id is +crm:P190_has_symbolic_content+ on the place.
-      # * +crm:P2_has_type+ lists unrelated classifications next to the place
-      #   type, so the type is matched with +FILTER(?type IN (...))+. A place
-      #   also matches on a non-preferred type, which cannot be told apart from
-      #   the preferred one (see {.ancestors_query}).
-      # * Preferred label only: +?place rdfs:label ?l+. Any label: the place's
-      #   +crm:P1_is_identified_by+ Name nodes (+tgn:term/<n>+) each hold their
-      #   text in +crm:P190_has_symbolic_content+ (the preferred Name has the
-      #   same text as +rdfs:label+; the place's id node is also reachable
-      #   this way, which is harmless for text that is not all digits).
-      #   Matching an alternate name was confirmed against Getty (Atlanta
-      #   within Michigan) but only with the narrow +within+ of a state.
-      # * Cost is dominated by the label scan and the descendant path: with
-      #   +within+ as large as a whole country it can take tens of seconds, so
-      #   pass the narrowest ancestor known (a state rather than the country).
-      #   A +VALUES+ list of label spellings in place of the filter was not
-      #   faster.
-      # * Unordered; several places can share a label, hence the small LIMIT.
-      # * +max_depth+ (1 to 5) limits the +within+ walk to that many parent
-      #   steps instead of every level below the ancestor. Under a whole
-      #   country that is what keeps the search fast: the unbounded walk over
-      #   the United States did not finish in 45 seconds even for a state
-      #   label, while the states are only one step below it.
+      # Pass the narrowest +within+ known: a country-wide search can take tens
+      # of seconds. +max_depth+ (1 to 5) limits the walk to that many parent
+      # steps. +preferred_label_only: false+ also matches alternate names.
       def place_search_query(label:, type_ids:, within: [], preferred_label_only: true, max_depth: nil)
         types = numeric_ids!(type_ids, 'place type id')
         raise ArgumentError, 'at least one place type id is required' if types.empty?

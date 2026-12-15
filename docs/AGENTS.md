@@ -2,7 +2,8 @@
 
 A short guide for anyone (human or agent) making changes here. `CLAUDE.md` in the repository root has the
 architecture and the full command list; `README.md` is the user documentation; `CHANGELOG.md` records changes.
-Design notes and past plans are in `docs/superpowers/` (specs, plans, `follow-ups.md` for open items). None of the
+Design notes and past plans are in `docs/superpowers/` (specs, plans, `follow-ups.md` for open items, and `notes/` for
+findings about external data such as Getty's SPARQL model). None of the
 tooling is required: the same rules apply to a person with an editor.
 
 ## Ground rules
