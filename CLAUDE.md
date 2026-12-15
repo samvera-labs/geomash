@@ -9,6 +9,17 @@ Geomash is a plain-Ruby gem that parses free-text geographic strings (addresses,
 "Women--Employment--Massachusetts--Holyoke") into hierarchical data plus coordinates, and matches them to Getty TGN and
 Geonames IDs.
 
+What it does:
+- Geocodes a string through the configured providers (Mapquest (deprecated), Bing, Google via Geocoder) and normalizes
+  the answer into one hash (`:city_part`, `:state_part`, `:country_part`, `:street_part`, coordinates, and
+  `:standardized_term`).
+- Finds the matching Getty TGN and Geonames IDs, flagging whether the match can replace the original string
+  (`:original_string_differs`).
+- Retrieves a TGN place's coordinates and hierarchy (`TGN.get_tgn_data`) from Getty's public endpoints.
+- Caches Getty and Geonames answers (and, optionally, geocoder responses) through any `ActiveSupport::Cache` store;
+  errors are never cached.
+
+Support:
 - Ruby >= 3.3 (gemspec). 3.4 is recommended and the default; 3.3 is supported until its EOL in March 2027; Ruby 4.0
   support is in development. CI runs 3.3.14, 3.4.13 and 4.0.10 (4.0 is non-blocking; Rails 8.1 is required).
   RuboCop targets 3.4, so never use 3.4-only syntax such as the `it` block parameter.
