@@ -3572,4 +3572,355 @@ http_interactions:
             </geoname>
         </geonames>
   recorded_at: Mon, 14 Dec 2026 15:23:24 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=KH&lang=en&name_equals=Phnom%20Penh&q=Phnom%20Penh,%20Phnom%20Penh,%20Cambodia&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Tue, 15 Dec 2026 16:18:43 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>4</totalResultsCount>
+            <geoname>
+                <toponymName>Phnom Penh</toponymName>
+                <name>Phnom Penh</name>
+                <lat>11.56245</lat>
+                <lng>104.91601</lng>
+                <geonameId>1821306</geonameId>
+                <countryCode>KH</countryCode>
+                <countryName>Cambodia</countryName>
+                <fcl>P</fcl>
+                <fcode>PPLC</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>capital of a political entity</fcodeName>
+                <population>1573544</population>
+                <adminCode1 ISO3166-2="12">22</adminCode1>
+                <adminName1>Phnom Penh</adminName1>
+                <asciiName>Phnom Penh</asciiName>
+                <alternateNames>Krong Chaktomuk,Nam Van,Nam-Vang,Nom Pen,PNH,Phnom Pen,Phnom Penh,Phnom Pénh,Phnom-Penh,Phnompen,Phnompenh,Phnum Penh,Phnum Peny,Phnum Pénh,Phnum Pény,Phnôm Pênh,Phon Phen,Pnampen',Pnom Pehn',Pnom Pen,Pnom Pen'ch,Pnom Pene,Pnom Penh,Pnompen,Pnompen',Pnompena,Pnompenis,Pnompeno,Pnompeņa,Ville de Phnom Penh,bnwm bnh,fnwm pn,fnwm pېn,jin bian,namapenha,panoma pena,peunompen,phnm pen,phnmpey,pnwm pn,punom pen,punonpen,Πνομ Πενχ,Пнампень,Пном Пен,Пном Пэнь,Пномпень,Պնոմպեն,פנום פן,بنوم بنه,فنوم پن,فنوم پېن,پنوم پن,پنوم‌پن,پنۆم پێن,नामपेन्ह,पनॉम पेन,প্‌নম পেন,புனோம் பென்,พนมเปญ,พนมเปณ,ཕོམ་ཕེན།,ဖနွမ်းပင်မြို့,პნომპენი,ፕኖም ፔን,ភនកពងតរាច,ភនពេញ,ភ្នំកំពង់ត្រាច,ភ្នំពេញ,プノンペン,金边,프놈펜</alternateNames>
+                <elevation/>
+                <srtm3>20</srtm3>
+                <astergdem>17</astergdem>
+                <continentCode>AS</continentCode>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="af">Phnom Penh</alternateName>
+                <alternateName lang="am">ፕኖም ፔን</alternateName>
+                <alternateName lang="ar">بنوم بنه</alternateName>
+                <alternateName lang="az">Pnompen</alternateName>
+                <alternateName lang="be">Пнампень</alternateName>
+                <alternateName lang="bg">Пном Пен</alternateName>
+                <alternateName lang="bjn">Phnum Pény</alternateName>
+                <alternateName lang="bn">প্‌নম পেন</alternateName>
+                <alternateName lang="bo">ཕོམ་ཕེན།</alternateName>
+                <alternateName lang="ckb">پنۆم پێن</alternateName>
+                <alternateName lang="cs">Phnompenh</alternateName>
+                <alternateName lang="da">Phnom Penh</alternateName>
+                <alternateName lang="de">Phnom Penh</alternateName>
+                <alternateName lang="el">Πνομ Πενχ</alternateName>
+                <alternateName lang="en">Phnom Penh</alternateName>
+                <alternateName lang="eo">Pnompeno</alternateName>
+                <alternateName lang="es">Nom Pen</alternateName>
+                <alternateName lang="fa">پنوم‌پن</alternateName>
+                <alternateName lang="fi">Phnom Penh</alternateName>
+                <alternateName lang="fr">Phnom Penh</alternateName>
+                <alternateName lang="frp">Phnom Penh</alternateName>
+                <alternateName lang="fy">Pnom Pen</alternateName>
+                <alternateName lang="he">פנום פן</alternateName>
+                <alternateName lang="hi">नामपेन्ह</alternateName>
+                <alternateName lang="hr">Phnom Penh</alternateName>
+                <alternateName lang="hu">Phnompen</alternateName>
+                <alternateName lang="hy">Պնոմպեն</alternateName>
+                <alternateName lang="iata">PNH</alternateName>
+                <alternateName lang="id">Phnom Penh</alternateName>
+                <alternateName lang="io">Phnom Penh</alternateName>
+                <alternateName lang="it">Phnom Penh</alternateName>
+                <alternateName lang="ja">プノンペン</alternateName>
+                <alternateName lang="ka">პნომპენი</alternateName>
+                <alternateName lang="km">ភ្នំពេញ</alternateName>
+                <alternateName lang="ko">프놈펜</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Phnom_Penh</alternateName>
+                <alternateName lang="lt">Pnompenis</alternateName>
+                <alternateName lang="lv">Pnompeņa</alternateName>
+                <alternateName lang="mk">Пном Пен</alternateName>
+                <alternateName lang="mr">पनॉम पेन</alternateName>
+                <alternateName lang="my">ဖနွမ်းပင်မြို့</alternateName>
+                <alternateName lang="nl">Phnom-Penh</alternateName>
+                <alternateName lang="no">Phnom Penh</alternateName>
+                <alternateName lang="os">Пномпень</alternateName>
+                <alternateName lang="pl">Phnom Penh</alternateName>
+                <alternateName lang="pnb">فنوم پن</alternateName>
+                <alternateName lang="pt">Pnom Pene</alternateName>
+                <alternateName lang="ru">Пномпень</alternateName>
+                <alternateName lang="sah">Пном Пэнь</alternateName>
+                <alternateName lang="sk">Phnom Pénh</alternateName>
+                <alternateName lang="sl">Phnom Penh</alternateName>
+                <alternateName lang="sr">Пном Пен</alternateName>
+                <alternateName lang="sv">Phnom Penh</alternateName>
+                <alternateName lang="sw">Phnom Penh</alternateName>
+                <alternateName lang="ta">புனோம் பென்</alternateName>
+                <alternateName lang="th">พนมเปณ</alternateName>
+                <alternateName lang="tr">Phnom Penh</alternateName>
+                <alternateName lang="ug">فنوم پېن</alternateName>
+                <alternateName lang="uk">Пномпень</alternateName>
+                <alternateName lang="unlc">KHPNH</alternateName>
+                <alternateName lang="ur">پنوم پن</alternateName>
+                <alternateName lang="vi">Phnôm Pênh</alternateName>
+                <alternateName lang="vo">Phnum Pénh</alternateName>
+                <alternateName lang="wkdt">Q1850</alternateName>
+                <alternateName lang="wuu">金边</alternateName>
+                <alternateName lang="zh">金边</alternateName>
+                <alternateName lang="zh-CN">金边</alternateName>
+                <alternateName lang="zh-Hant">金边</alternateName>
+                <timezone dstOffset="7.0" gmtOffset="7.0">Asia/Phnom_Penh</timezone>
+                <bbox>
+                    <west>104.74972</west>
+                    <north>11.72527</north>
+                    <east>105.0823</east>
+                    <south>11.39963</south>
+                    <accuracyLevel>2</accuracyLevel>
+                </bbox>
+                <score>449.294189453125</score>
+            </geoname>
+            <geoname>
+                <toponymName>Phnom Penh</toponymName>
+                <name>Phnom Penh</name>
+                <lat>11.57489</lat>
+                <lng>104.91394</lng>
+                <geonameId>1830103</geonameId>
+                <countryCode>KH</countryCode>
+                <countryName>Cambodia</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM1</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>first-order administrative division</fcodeName>
+                <population>2352851</population>
+                <adminCode1 ISO3166-2="12">22</adminCode1>
+                <adminName1>Phnom Penh</adminName1>
+                <asciiName>Phnom Penh</asciiName>
+                <alternateNames>Krong Phnum Penh,Krŏng Phnum Pénh,Municipalite de Phnom-Penh,Municipalité de Phnom-Penh,Nam Vang,Phnom Penh,Phnum Penh,Phnum Pénh</alternateNames>
+                <elevation/>
+                <srtm3>8</srtm3>
+                <astergdem>-6</astergdem>
+                <continentCode>AS</continentCode>
+                <adminTypeName>krŏng (municipality)</adminTypeName>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="fr">Municipalité de Phnom-Penh</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Phnom_Penh</alternateName>
+                <alternateName lang="vi">Nam Vang</alternateName>
+                <timezone dstOffset="7.0" gmtOffset="7.0">Asia/Phnom_Penh</timezone>
+                <bbox>
+                    <west>104.71277</west>
+                    <north>11.73632</north>
+                    <east>105.05047</east>
+                    <south>11.42242</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>125.25426483154297</score>
+            </geoname>
+            <geoname>
+                <toponymName>Phnom Penh International Airport</toponymName>
+                <name>Phnom Penh International Airport</name>
+                <lat>11.54656</lat>
+                <lng>104.84414</lng>
+                <geonameId>1821302</geonameId>
+                <countryCode>KH</countryCode>
+                <countryName>Cambodia</countryName>
+                <fcl>S</fcl>
+                <fcode>AIRP</fcode>
+                <fclName>spot, building, farm</fclName>
+                <fcodeName>airport</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="12">22</adminCode1>
+                <adminName1>Phnom Penh</adminName1>
+                <asciiName>Phnom Penh International Airport</asciiName>
+                <alternateNames>Aeroport de Pochentong,Aeroporto Internacional de Phnom Penh,Aeroporto Internazionale di Phnom Penh,Aeroportul International Phnom Penh,Aeroportul Internațional Phnom Penh,Aeropuerto Internacional de Nom Pen,Akas Yean Andarcheate Pouthichentong,Akas Yean Than Antaracheat Pouchentong,Akas Yéan Andârchéatĕ Poŭthĭchĕntŏng,Akas Yéan Than Ântarachéat Poŭchéntŏng,Bandar Udara Internasional Phnom Penh,Flughafen Phnom Penh,Hókʼą́ągi Kin Heetsʼózídi chidí naatʼaʼí ńdinibįįhígi,Internacia Flughaveno Pnompeno,Lapangan Terbang Antarabangsa Phnom Penh,Luchthaven Phnom-Penh,Maes Awyr Rhyngwladol Phnom Penh,Megunarodni aerodrom u Phnom Penhu,Međunarodni aerodrom u Phnom Penhu,PNH,Phnom Penh,Phnom Penh International Airport,Phnom Penh Uluslararasi Havalimani,Phnom Penh Uluslararası Havalimanı,Phnom Penh internasjonale lufthavn,Phnom Penh internationella flygplats,Phnom Penhi rahvusvaheline lennujaam,Phnom Penhin kansainvaelinen lentoasema,Phnom Penhin kansainvälinen lentoasema,Phnompen nemzetkoezi repueloter,Phnompen nemzetközi repülőtér,Pnom Penh International Airport,Pnompen',Pochentong International Airport,Port lotniczy Phnom Penh,San bay quoc te Phnom Penh,Sân bay quốc tế Phnôm Pênh,VDPP,aeroport international de Phnom Penh,aéroport international de Phnom Penh,jin bian guo ji ji chang,mtar bnwm bnh aldwly,peunompen gugjegonghang,punonpen guo ji kong gang,tha xakasyan nanachati phnmpey,Пномпень,Фурудгоҳи Байн‌алмиллалии Пном Пен,فرودگاه بین‌المللی پنوم‌پن,مطار بنوم بنه الدولي,ท่าอากาศยานนานาชาติพนมเปญ,ဖနွမ်းပင် အပြည်ပြည်ဆိုင်ရာ လေဆိပ်,អាកាសយានដ្ឋានអន្តរជាតិភ្នំពេញ,プノンペン国際空港,金边国际机场,金邊國際機場,프놈펜 국제공항</alternateNames>
+                <elevation>12</elevation>
+                <srtm3>19</srtm3>
+                <astergdem>19</astergdem>
+                <continentCode>AS</continentCode>
+                <adminCode2>1209</adminCode2>
+                <adminName2>Khan Chey Por Senchey</adminName2>
+                <adminCode3>120917</adminCode3>
+                <adminName3>Kakab</adminName3>
+                <alternateName lang="ar">مطار بنوم بنه الدولي</alternateName>
+                <alternateName lang="bcl">Pnom Penh International Airport</alternateName>
+                <alternateName lang="ceb">Phnom Penh International Airport</alternateName>
+                <alternateName lang="cy">Maes Awyr Rhyngwladol Phnom Penh</alternateName>
+                <alternateName lang="de">Flughafen Phnom Penh</alternateName>
+                <alternateName lang="en">Phnom Penh International Airport</alternateName>
+                <alternateName lang="eo">Internacia Flughaveno Pnompeno</alternateName>
+                <alternateName lang="es">Aeropuerto Internacional de Nom Pen</alternateName>
+                <alternateName lang="et">Phnom Penhi rahvusvaheline lennujaam</alternateName>
+                <alternateName lang="fa">فرودگاه بین‌المللی پنوم‌پن</alternateName>
+                <alternateName lang="fi">Phnom Penhin kansainvälinen lentoasema</alternateName>
+                <alternateName lang="fr">aéroport international de Phnom Penh</alternateName>
+                <alternateName lang="hbs">Međunarodni aerodrom u Phnom Penhu</alternateName>
+                <alternateName lang="hu">Phnompen nemzetközi repülőtér</alternateName>
+                <alternateName lang="iata">PNH</alternateName>
+                <alternateName lang="icao">VDPP</alternateName>
+                <alternateName lang="id">Bandar Udara Internasional Phnom Penh</alternateName>
+                <alternateName lang="it">Aeroporto Internazionale di Phnom Penh</alternateName>
+                <alternateName lang="ja">プノンペン国際空港</alternateName>
+                <alternateName lang="kk">Пномпень</alternateName>
+                <alternateName lang="km">អាកាសយានដ្ឋានអន្តរជាតិភ្នំពេញ</alternateName>
+                <alternateName lang="ko">프놈펜 국제공항</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Phnom_Penh_International_Airport</alternateName>
+                <alternateName lang="ms">Lapangan Terbang Antarabangsa Phnom Penh</alternateName>
+                <alternateName lang="my">ဖနွမ်းပင် အပြည်ပြည်ဆိုင်ရာ လေဆိပ်</alternateName>
+                <alternateName lang="nb">Phnom Penh internasjonale lufthavn</alternateName>
+                <alternateName lang="nl">Luchthaven Phnom-Penh</alternateName>
+                <alternateName lang="nv">Hókʼą́ągi Kin Heetsʼózídi chidí naatʼaʼí ńdinibįįhígi</alternateName>
+                <alternateName lang="pl">Port lotniczy Phnom Penh</alternateName>
+                <alternateName lang="pt">Aeroporto Internacional de Phnom Penh</alternateName>
+                <alternateName lang="ro">Aeroportul Internațional Phnom Penh</alternateName>
+                <alternateName lang="ru">Пномпень</alternateName>
+                <alternateName lang="sv">Phnom Penh internationella flygplats</alternateName>
+                <alternateName lang="tg">Фурудгоҳи Байн‌алмиллалии Пном Пен</alternateName>
+                <alternateName lang="th">ท่าอากาศยานนานาชาติพนมเปญ</alternateName>
+                <alternateName lang="tr">Phnom Penh Uluslararası Havalimanı</alternateName>
+                <alternateName lang="vi">Sân bay quốc tế Phnôm Pênh</alternateName>
+                <alternateName lang="wkdt">Q1054163</alternateName>
+                <alternateName lang="zh">金邊國際機場</alternateName>
+                <alternateName lang="zh-Hans">金边国际机场</alternateName>
+                <alternateName lang="zh-Hant">金邊國際機場</alternateName>
+                <timezone dstOffset="7.0" gmtOffset="7.0">Asia/Phnom_Penh</timezone>
+                <score>86.44511413574219</score>
+            </geoname>
+            <geoname>
+                <toponymName>Kandal</toponymName>
+                <name>Kandal Province</name>
+                <lat>11.41667</lat>
+                <lng>105</lng>
+                <geonameId>1831095</geonameId>
+                <countryCode>KH</countryCode>
+                <countryName>Cambodia</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM1</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>first-order administrative division</fcodeName>
+                <population>1352198</population>
+                <adminCode1 ISO3166-2="8">07</adminCode1>
+                <adminName1>Kandal</adminName1>
+                <asciiName>Kandal</asciiName>
+                <alternateNames>K'et de Kandal,KSACH,Kandal,Kandal Lalawigan,Kandal Province,Kandal Seng,Kandal Séng,Kandal',Kandalas province,Kandali provints,Kandalo provincija,Kandālas province,Kantal,Khet Kandal,Khett Kandal,Khétt Kândal,Khêt Kândal,Kândal,Kândali provints,Kˌandal,K’et de Kandal,Phnom Penh,Propinsi Kandal,Province de Kandal,Provincia de Kandal,Provincija Kandal',Provinsi Kandal,Prowincja Kandal,Residence de Kandal,Résidence de Kandal,Talaith Kandal,Wilayah Kandal,astan kndal,canghwad kandal,gan dan sheng,kadala,kandal,kandal prantya,kandal pravins,kandala pradesa,kandala pranta,kandalju,kandaru zhou,kanidaል,kantal makanam,mhafzt kndal,provincia di Kandal,Καντάλ,Кандал,Кандаль,Провінція Кандаль,Қандал,קנדאל,استان کندال,صوبہ کنڈال,محافظة كندال,کاندال,کاندال صوبہ,कंडल प्रांत,कांडल प्रांत,কান্দাল প্রদেশ,ਕੰਡਾਲ,કંદાલ પ્રાંત,கண்டால் மாகாணம்,కాండాల్ ప్రావిన్స్,ಕಂಡಲ್ ಪ್ರಾಂತ್ಯ,කන්දාල් පළාත,จังหวัดกันดาล,ካንዳል,កណតាល,កណ្តាល,ខេត្តកណ្ដាល,カンダル州,干丹省,甘丹省,칸달주</alternateNames>
+                <elevation/>
+                <srtm3>7</srtm3>
+                <astergdem>-1</astergdem>
+                <continentCode>AS</continentCode>
+                <adminTypeName>province</adminTypeName>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="ace">Propinsi Kandal</alternateName>
+                <alternateName lang="am">ካንዳል</alternateName>
+                <alternateName lang="ar">محافظة كندال</alternateName>
+                <alternateName lang="arz">محافظة كندال</alternateName>
+                <alternateName lang="az">Kandal</alternateName>
+                <alternateName lang="bg">Кандал</alternateName>
+                <alternateName lang="bn">কান্দাল প্রদেশ</alternateName>
+                <alternateName lang="ca">Kândal</alternateName>
+                <alternateName lang="ceb">Kandal</alternateName>
+                <alternateName lang="cy">Talaith Kandal</alternateName>
+                <alternateName lang="da">Kandal Province</alternateName>
+                <alternateName lang="de">Kandal</alternateName>
+                <alternateName lang="diq">Kandal</alternateName>
+                <alternateName lang="el">Καντάλ</alternateName>
+                <alternateName lang="en">Kandal Province</alternateName>
+                <alternateName lang="es">Provincia de Kandal</alternateName>
+                <alternateName lang="et">Kândali provints</alternateName>
+                <alternateName lang="fa">استان کندال</alternateName>
+                <alternateName lang="fi">Kândal</alternateName>
+                <alternateName lang="fr">Kandal</alternateName>
+                <alternateName lang="gu">કંદાલ પ્રાંત</alternateName>
+                <alternateName lang="ha">Kandal</alternateName>
+                <alternateName lang="he">קנדאל</alternateName>
+                <alternateName lang="hi">कंडल प्रांत</alternateName>
+                <alternateName lang="id">Provinsi Kandal</alternateName>
+                <alternateName lang="it">provincia di Kandal</alternateName>
+                <alternateName lang="ja">カンダル州</alternateName>
+                <alternateName lang="jv">Kandal</alternateName>
+                <alternateName lang="kk">Қандал</alternateName>
+                <alternateName lang="km">កណ្តាល</alternateName>
+                <alternateName lang="kn">ಕಂಡಲ್ ಪ್ರಾಂತ್ಯ</alternateName>
+                <alternateName lang="ko">칸달주</alternateName>
+                <alternateName lang="ky">Қандал</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Kandal_Province</alternateName>
+                <alternateName lang="lt">Kandalo provincija</alternateName>
+                <alternateName lang="lv">Kandālas province</alternateName>
+                <alternateName lang="mr">कांडल प्रांत</alternateName>
+                <alternateName lang="ms">Wilayah Kandal</alternateName>
+                <alternateName lang="nan">Kandal Séng</alternateName>
+                <alternateName lang="nb">Kandal</alternateName>
+                <alternateName lang="nl">Kandal</alternateName>
+                <alternateName lang="om">Kandal</alternateName>
+                <alternateName lang="pa">ਕੰਡਾਲ</alternateName>
+                <alternateName lang="pam">Kandal Lalawigan</alternateName>
+                <alternateName lang="pl">Prowincja Kandal</alternateName>
+                <alternateName lang="pnb">صوبہ کنڈال</alternateName>
+                <alternateName lang="ps">کاندال</alternateName>
+                <alternateName lang="pt">Kandal</alternateName>
+                <alternateName lang="ru">Кандаль</alternateName>
+                <alternateName lang="sco">Kandal Province</alternateName>
+                <alternateName lang="si">කන්දාල් පළාත</alternateName>
+                <alternateName lang="so">Kandal Province</alternateName>
+                <alternateName lang="sv">Kandal</alternateName>
+                <alternateName lang="sw">Kandal</alternateName>
+                <alternateName lang="ta">கண்டால் மாகாணம்</alternateName>
+                <alternateName lang="te">కాండాల్ ప్రావిన్స్</alternateName>
+                <alternateName lang="tg">Қандал</alternateName>
+                <alternateName lang="th">จังหวัดกันดาล</alternateName>
+                <alternateName lang="tr">Kandal Province</alternateName>
+                <alternateName lang="tt">Қандал</alternateName>
+                <alternateName lang="uk">Провінція Кандаль</alternateName>
+                <alternateName lang="ur">کاندال صوبہ</alternateName>
+                <alternateName lang="uz">Kandal</alternateName>
+                <alternateName lang="vi">Kandal</alternateName>
+                <alternateName lang="war">Kandal</alternateName>
+                <alternateName lang="wkdt">Q466031</alternateName>
+                <alternateName lang="yue">甘丹省</alternateName>
+                <alternateName lang="zh-HK">干丹省</alternateName>
+                <alternateName lang="zh-Hans">干丹省</alternateName>
+                <alternateName lang="zh-Hant">干丹省</alternateName>
+                <alternateName lang="zh-SG">干丹省</alternateName>
+                <alternateName lang="zh-Hant">干丹省</alternateName>
+                <timezone dstOffset="7.0" gmtOffset="7.0">Asia/Phnom_Penh</timezone>
+                <bbox>
+                    <west>104.65562</west>
+                    <north>11.89424</north>
+                    <east>105.29726</east>
+                    <south>10.89686</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>40.85133361816406</score>
+            </geoname>
+        </geonames>
+  recorded_at: Tue, 15 Dec 2026 16:18:43 GMT
 recorded_with: VCR 6.4.1

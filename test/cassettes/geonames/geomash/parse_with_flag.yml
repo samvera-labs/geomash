@@ -1210,4 +1210,395 @@ http_interactions:
             </geoname>
         </geonames>
   recorded_at: Mon, 14 Dec 2026 15:23:56 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=BG&lang=en&name_equals=Sofia&q=Sofia,%20Sofia,%20Bulgaria&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Tue, 15 Dec 2026 16:18:15 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>5</totalResultsCount>
+            <geoname>
+                <toponymName>Sofia</toponymName>
+                <name>Sofia</name>
+                <lat>42.69751</lat>
+                <lng>23.32415</lng>
+                <geonameId>727011</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>P</fcl>
+                <fcode>PPLC</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>capital of a political entity</fcodeName>
+                <population>1152556</population>
+                <adminCode1 ISO3166-2="22">42</adminCode1>
+                <adminName1>Sofia-Capital</adminName1>
+                <asciiName>Sofia</asciiName>
+                <alternateNames>SOF,Safija,Serdica,Sofi,Sofia,Sofiae,Sofie,Sofii,Sofij,Sofija,Sofija osh,Sofijo,Sofio,Sofiya,Sofiä,Sofiýa,Sofja,Sofya,Sofía,Soifia,Sophia,Sredets,Suofeje,Suofėjė,Szofia,Szófia,Sòfia,Sófia,Sófía,Sóifia,Ulpia Serdica,cohviya,saphiya,seaphiya,sofeiy,sofi'a,sofia,sophiya,sopia,suo fei ya,swfya,swfyh,swpyh,Σόφια,Сафія,Софи,Софий,София,София ош,Софија,Софія,Софїꙗ,Սոֆիա,סאפיע,סופיה,سوفىيە,سۆفیا,صوفيا,صوفیه,صوفیہ,صوٙفیە,सोफिया,সফিয়া,ਸੋਫ਼ੀਆ,சோஃவியா,സോഫിയ,โซเฟีย,སོ་ཧྥི་ཡ།,სოფია,ሶፊያ,ソフィア,索菲亞,소피아,&#66371;&#66377;&#66374;&#66361;&#66352;</alternateNames>
+                <elevation/>
+                <srtm3>562</srtm3>
+                <astergdem>569</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>SOF46</adminCode2>
+                <adminName2>Sofia</adminName2>
+                <alternateName lang="af">Sofia</alternateName>
+                <alternateName lang="am">ሶፊያ</alternateName>
+                <alternateName lang="an">Sofiya</alternateName>
+                <alternateName lang="ar">صوفيا</alternateName>
+                <alternateName lang="arz">صوفيا</alternateName>
+                <alternateName lang="ast">Sofía</alternateName>
+                <alternateName lang="az">Sofiya</alternateName>
+                <alternateName lang="be">Сафія</alternateName>
+                <alternateName lang="bg">София</alternateName>
+                <alternateName lang="bn">সফিয়া</alternateName>
+                <alternateName lang="bo">སོ་ཧྥི་ཡ།</alternateName>
+                <alternateName lang="br">Sofia</alternateName>
+                <alternateName lang="bs">Sofija</alternateName>
+                <alternateName lang="bxr">Софи</alternateName>
+                <alternateName lang="ca">Sòfia</alternateName>
+                <alternateName lang="ce">Софи</alternateName>
+                <alternateName lang="ckb">سۆفیا</alternateName>
+                <alternateName lang="crh">Sofiya</alternateName>
+                <alternateName lang="cs">Sofia</alternateName>
+                <alternateName lang="cu">Софїꙗ</alternateName>
+                <alternateName lang="cv">Софи</alternateName>
+                <alternateName lang="cy">Sofia</alternateName>
+                <alternateName lang="da">Sofia</alternateName>
+                <alternateName lang="de">Sofia</alternateName>
+                <alternateName lang="diq">Sofya</alternateName>
+                <alternateName lang="el">Σόφια</alternateName>
+                <alternateName lang="en">Sofia</alternateName>
+                <alternateName lang="eo">Sofio</alternateName>
+                <alternateName lang="es">Sofía</alternateName>
+                <alternateName lang="eu">Sofia</alternateName>
+                <alternateName lang="fa">صوفیه</alternateName>
+                <alternateName lang="fi">Sofia</alternateName>
+                <alternateName lang="fr">Sofia</alternateName>
+                <alternateName lang="frp">Sofia</alternateName>
+                <alternateName lang="ga">Sóifia</alternateName>
+                <alternateName lang="gag">Sofiya</alternateName>
+                <alternateName lang="gd">Sofia</alternateName>
+                <alternateName lang="gl">Sofía</alternateName>
+                <alternateName lang="got">&#66371;&#66377;&#66374;&#66361;&#66352;</alternateName>
+                <alternateName lang="hbs">Sofija</alternateName>
+                <alternateName lang="he">סופיה</alternateName>
+                <alternateName lang="hi">सोफिया</alternateName>
+                <alternateName lang="hr">Sofija</alternateName>
+                <alternateName lang="hu">Szófia</alternateName>
+                <alternateName lang="hy">Սոֆիա</alternateName>
+                <alternateName lang="ia">Sofia</alternateName>
+                <alternateName lang="iata">SOF</alternateName>
+                <alternateName lang="id">Sofia</alternateName>
+                <alternateName lang="io">Sofiya</alternateName>
+                <alternateName lang="is">Sófía</alternateName>
+                <alternateName lang="it">Sofia</alternateName>
+                <alternateName lang="ja">ソフィア</alternateName>
+                <alternateName lang="ka">სოფია</alternateName>
+                <alternateName lang="kaa">Sofiya</alternateName>
+                <alternateName lang="kk">София</alternateName>
+                <alternateName lang="ko">소피아</alternateName>
+                <alternateName lang="kv">София</alternateName>
+                <alternateName lang="ky">София</alternateName>
+                <alternateName lang="la">Ulpia Serdica</alternateName>
+                <alternateName lang="lez">София</alternateName>
+                <alternateName lang="lij">Sòfia</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Sofia</alternateName>
+                <alternateName lang="lrc">صوٙفیە</alternateName>
+                <alternateName lang="lt">Sofija</alternateName>
+                <alternateName lang="lv">Sofija</alternateName>
+                <alternateName lang="mhr">Софий</alternateName>
+                <alternateName lang="mk">Софија</alternateName>
+                <alternateName lang="ml">സോഫിയ</alternateName>
+                <alternateName lang="mn">Софи</alternateName>
+                <alternateName lang="mr">सोफिया</alternateName>
+                <alternateName lang="myv">София ош</alternateName>
+                <alternateName lang="nah">Sofiya</alternateName>
+                <alternateName lang="nl">Sofia</alternateName>
+                <alternateName lang="nn">Sofia</alternateName>
+                <alternateName lang="no">Sofia</alternateName>
+                <alternateName lang="oc">Sòfia</alternateName>
+                <alternateName lang="os">София</alternateName>
+                <alternateName lang="pa">ਸੋਫ਼ੀਆ</alternateName>
+                <alternateName lang="pl">Sofia</alternateName>
+                <alternateName lang="pms">Sòfia</alternateName>
+                <alternateName lang="pnb">صوفیہ</alternateName>
+                <alternateName lang="post">1000</alternateName>
+                <alternateName lang="pt">Sófia</alternateName>
+                <alternateName lang="qu">Sofiya</alternateName>
+                <alternateName lang="rmy">Sofiya</alternateName>
+                <alternateName isPreferredName="true" lang="ro">Sofia</alternateName>
+                <alternateName lang="ru">София</alternateName>
+                <alternateName lang="rw">Sofiya</alternateName>
+                <alternateName lang="sah">София</alternateName>
+                <alternateName lang="sgs">Suofėjė</alternateName>
+                <alternateName lang="sk">Sofia</alternateName>
+                <alternateName lang="sq">Sofja</alternateName>
+                <alternateName lang="sr">Софија</alternateName>
+                <alternateName lang="sv">Sofia</alternateName>
+                <alternateName lang="szl">Sofijo</alternateName>
+                <alternateName lang="ta">சோஃவியா</alternateName>
+                <alternateName lang="tg">София</alternateName>
+                <alternateName lang="th">โซเฟีย</alternateName>
+                <alternateName lang="tk">Sofiýa</alternateName>
+                <alternateName lang="tr">Sofya</alternateName>
+                <alternateName lang="tt">Sofiä</alternateName>
+                <alternateName lang="udm">София</alternateName>
+                <alternateName lang="ug">سوفىيە</alternateName>
+                <alternateName lang="uk">Софія</alternateName>
+                <alternateName lang="unlc">BGSOF</alternateName>
+                <alternateName lang="ur">صوفیہ</alternateName>
+                <alternateName lang="uz">Sofiya</alternateName>
+                <alternateName lang="vec">Sòfia</alternateName>
+                <alternateName lang="vep">Sofii</alternateName>
+                <alternateName lang="vo">Sofiya</alternateName>
+                <alternateName lang="wkdt">Q472</alternateName>
+                <alternateName lang="wo">Sofiya</alternateName>
+                <alternateName lang="yi">סאפיע</alternateName>
+                <alternateName lang="yue">索菲亞</alternateName>
+                <alternateName lang="zh">索菲亞</alternateName>
+                <alternateName lang="zh-TW">索菲亞</alternateName>
+                <alternateName lang="zh-Hant">索菲亞</alternateName>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <bbox>
+                    <west>23.13414</west>
+                    <north>42.83684</north>
+                    <east>23.51415</east>
+                    <south>42.55818</south>
+                    <accuracyLevel>2</accuracyLevel>
+                </bbox>
+                <score>384.05181884765625</score>
+            </geoname>
+            <geoname>
+                <toponymName>Sofia</toponymName>
+                <name>Sofia</name>
+                <lat>42.66667</lat>
+                <lng>23.8</lng>
+                <geonameId>727012</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM1</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>first-order administrative division</fcodeName>
+                <population>227610</population>
+                <adminCode1 ISO3166-2="23">58</adminCode1>
+                <adminName1>Sofia</adminName1>
+                <asciiName>Sofia</asciiName>
+                <alternateNames>BG412,Distretto di Sofia,Oblast Sofia,Oblast Sofija,Oblast Sofiya,Obwod sofijski,Obwód sofijski,Provincia de Sofia,Provincia de Sofía,Provinco Sofio,Província de Sofia,Regiunea Sofia,Sofi ajmag,Sofia,Sofia Chiu,Sofia Province,Sofia piirkond,Sofian alue,Sofiayi marz,Sofija,Sofijajy oblaest,Sofijos sritis,Sofijs'ka oblast',Sofijska oblast,Sofijskaja oblast',Sofijská oblast,Sofiska oblast,Sofiya,Sofiyska Oblast,Sofiyski Okrug,Sofiyski Okrŭg,Sofya,Sòfia,Sófia,Vilojati Sofija,astan swfyh,sofia zhou,sophi'a,sophiya,sopia ju,sopiis olki,soፊya,suo fei ya zhou,swfyh,swpyh,Вилояти София,Област София,Софи аймаг,Софийска област,Софийская область,Софиска област,София,Софияйы облæст,Софијска област,Софійська область,Սոֆիայի մարզ,סופיה,استان صوفیه,صوبہ صوفیہ,صوفيه,صوفیہ صوبہ,مقاطعة صوفيا,সোফিয়া,ਸੋਫਿਆ,სოფიის ოლქი,ሶፊያ,ソフィア州,索菲亞州,소피아 주</alternateNames>
+                <elevation/>
+                <srtm3>787</srtm3>
+                <astergdem>785</astergdem>
+                <continentCode>EU</continentCode>
+                <adminTypeName>province</adminTypeName>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="am">ሶፊያ</alternateName>
+                <alternateName lang="ar">مقاطعة صوفيا</alternateName>
+                <alternateName lang="az">Sofiya</alternateName>
+                <alternateName isPreferredName="true" lang="bg">Софийска област</alternateName>
+                <alternateName lang="bn">সোফিয়া</alternateName>
+                <alternateName lang="ca">Província de Sofia</alternateName>
+                <alternateName lang="cs">Sofijská oblast</alternateName>
+                <alternateName lang="de">Oblast Sofia</alternateName>
+                <alternateName isShortName="true" lang="en">Sofia</alternateName>
+                <alternateName lang="eo">Provinco Sofio</alternateName>
+                <alternateName lang="es">Provincia de Sofía</alternateName>
+                <alternateName lang="et">Sofia piirkond</alternateName>
+                <alternateName lang="fa">استان صوفیه</alternateName>
+                <alternateName lang="fi">Sofian alue</alternateName>
+                <alternateName lang="fr">Sofia</alternateName>
+                <alternateName lang="ha">Sofia</alternateName>
+                <alternateName lang="he">סופיה</alternateName>
+                <alternateName lang="hr">Sofijska oblast</alternateName>
+                <alternateName lang="hy">Սոֆիայի մարզ</alternateName>
+                <alternateName lang="id">Oblast Sofia</alternateName>
+                <alternateName lang="it">Distretto di Sofia</alternateName>
+                <alternateName lang="ja">ソフィア州</alternateName>
+                <alternateName lang="jv">Sofia</alternateName>
+                <alternateName lang="ka">სოფიის ოლქი</alternateName>
+                <alternateName lang="kk">София</alternateName>
+                <alternateName lang="ko">소피아 주</alternateName>
+                <alternateName lang="ky">София</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Sofia_Province</alternateName>
+                <alternateName lang="lt">Sofijos sritis</alternateName>
+                <alternateName lang="mk">Софиска област</alternateName>
+                <alternateName lang="mn">Софи аймаг</alternateName>
+                <alternateName lang="ms">Sofia</alternateName>
+                <alternateName lang="nan">Sofia Chiu</alternateName>
+                <alternateName lang="nuts">BG412</alternateName>
+                <alternateName lang="oc">Sòfia</alternateName>
+                <alternateName lang="om">Sofia</alternateName>
+                <alternateName lang="os">Софияйы облæст</alternateName>
+                <alternateName lang="pa">ਸੋਫਿਆ</alternateName>
+                <alternateName lang="pl">Obwód sofijski</alternateName>
+                <alternateName lang="pnb">صوبہ صوفیہ</alternateName>
+                <alternateName lang="ps">صوفيه</alternateName>
+                <alternateName lang="pt">Sófia</alternateName>
+                <alternateName lang="ro">Regiunea Sofia</alternateName>
+                <alternateName lang="ru">Софийская область</alternateName>
+                <alternateName lang="sco">Sofia Province</alternateName>
+                <alternateName lang="so">Sofia</alternateName>
+                <alternateName lang="sr">Софијска област</alternateName>
+                <alternateName lang="sv">Sofijska oblast</alternateName>
+                <alternateName lang="sw">Sofia</alternateName>
+                <alternateName lang="tg">Вилояти София</alternateName>
+                <alternateName lang="tr">Sofya</alternateName>
+                <alternateName lang="tt">София</alternateName>
+                <alternateName lang="uk">Софійська область</alternateName>
+                <alternateName lang="ur">صوفیہ صوبہ</alternateName>
+                <alternateName lang="uz">Sofiya</alternateName>
+                <alternateName lang="wkdt">Q202904</alternateName>
+                <alternateName lang="zh">索菲亞州</alternateName>
+                <alternateName lang="zh-Hant">索菲亞州</alternateName>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <bbox>
+                    <west>22.74846</west>
+                    <north>43.20098</north>
+                    <east>24.4831</east>
+                    <south>42.08147</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>82.65875244140625</score>
+            </geoname>
+            <geoname>
+                <toponymName>Stolichna Obshtina</toponymName>
+                <name>Sofia</name>
+                <lat>42.68647</lat>
+                <lng>23.30561</lng>
+                <geonameId>6458974</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM2</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>second-order administrative division</fcodeName>
+                <population>1328120</population>
+                <adminCode1 ISO3166-2="22">42</adminCode1>
+                <adminName1>Sofia-Capital</adminName1>
+                <asciiName>Stolichna Obshtina</asciiName>
+                <alternateNames>Ajuntament de la Capital,Ctolichna Obshhina,Cтолична Oбщина,Municipality of the Capital,Sofia,Stolichna,Stolichna Obshtina,Столична</alternateNames>
+                <elevation/>
+                <srtm3>573</srtm3>
+                <astergdem>582</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>SOF46</adminCode2>
+                <adminName2>Sofia</adminName2>
+                <alternateName isShortName="true" lang="bg">Столична</alternateName>
+                <alternateName lang="ca">Ajuntament de la Capital</alternateName>
+                <alternateName isShortName="true" lang="en">Sofia</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Sofia_Capital_Municipality</alternateName>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <bbox>
+                    <west>23.05193</west>
+                    <north>42.89653</north>
+                    <east>23.6803</east>
+                    <south>42.41221</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>55.44996643066406</score>
+            </geoname>
+            <geoname>
+                <toponymName>Sofia Central Station</toponymName>
+                <name>Sofia Central Station</name>
+                <lat>42.7132</lat>
+                <lng>23.3203</lng>
+                <geonameId>7909998</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>S</fcl>
+                <fcode>RSTN</fcode>
+                <fclName>spot, building, farm</fclName>
+                <fcodeName>railroad station</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="22">42</adminCode1>
+                <adminName1>Sofia-Capital</adminName1>
+                <asciiName>Sofia Central Station</asciiName>
+                <alternateNames>Centraal station van Sofia,Central'nyj vokzal,Centralna gara Sofija,Estacion Central de Sofia,Estación Central de Sofía,Sofia,Sofia Central Station,Sofia Centralna,Sofia Hauptbahnhof,Sofija-Central'na,Sofya Merkez Gari,Sofya Merkez Garı,Stazione di Sofia Centrale,Szofia koezponti palyaudvar,Szófia központi pályaudvar,aystgah mrkzy swfyh,gara Centrala din Sofia,gara Centrală din Sofia,gare centrale de Sofia,sofia zhong yang yi,suo fei ya zhong yang che zhan,Софія-Центральна,Централна гара София,Центральный вокзал,ایستگاه مرکزی صوفیه,ソフィア中央駅,索菲亚中央车站,索菲亞中央車站</alternateNames>
+                <elevation/>
+                <srtm3>543</srtm3>
+                <astergdem>540</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>SOF46</adminCode2>
+                <adminName2>Sofia</adminName2>
+                <alternateName lang="bg">Централна гара София</alternateName>
+                <alternateName lang="cs">Sofia</alternateName>
+                <alternateName lang="de">Sofia Hauptbahnhof</alternateName>
+                <alternateName lang="en">Sofia Central Station</alternateName>
+                <alternateName lang="es">Estación Central de Sofía</alternateName>
+                <alternateName lang="fa">ایستگاه مرکزی صوفیه</alternateName>
+                <alternateName lang="fr">gare centrale de Sofia</alternateName>
+                <alternateName lang="hu">Szófia központi pályaudvar</alternateName>
+                <alternateName lang="it">Stazione di Sofia Centrale</alternateName>
+                <alternateName lang="ja">ソフィア中央駅</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Sofia_Central_Station</alternateName>
+                <alternateName lang="nl">Centraal station van Sofia</alternateName>
+                <alternateName lang="pl">Sofia Centralna</alternateName>
+                <alternateName lang="ro">gara Centrală din Sofia</alternateName>
+                <alternateName lang="ru">Центральный вокзал</alternateName>
+                <alternateName lang="tr">Sofya Merkez Garı</alternateName>
+                <alternateName lang="uk">Софія-Центральна</alternateName>
+                <alternateName lang="wkdt">Q2095010</alternateName>
+                <alternateName lang="zh">索菲亚中央车站</alternateName>
+                <alternateName lang="zh-HK">索菲亞中央車站</alternateName>
+                <alternateName lang="zh-Hant">索菲亞中央車站</alternateName>
+                <alternateName lang="zh-Hant">索菲亞中央車站</alternateName>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <score>26.045822143554688</score>
+            </geoname>
+            <geoname>
+                <toponymName>Sofia</toponymName>
+                <name>Sofia</name>
+                <lat>43.27973</lat>
+                <lng>28.04091</lng>
+                <geonameId>10114222</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>S</fcl>
+                <fcode>HTL</fcode>
+                <fclName>spot, building, farm</fclName>
+                <fcodeName>hotel</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="03">61</adminCode1>
+                <adminName1>Varna</adminName1>
+                <asciiName>Sofia</asciiName>
+                <alternateNames/>
+                <elevation/>
+                <srtm3>23</srtm3>
+                <astergdem>43</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>VAR06</adminCode2>
+                <adminName2>Varna</adminName2>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <score>12.158157348632812</score>
+            </geoname>
+        </geonames>
+  recorded_at: Tue, 15 Dec 2026 16:18:15 GMT
 recorded_with: VCR 6.4.1

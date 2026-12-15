@@ -1194,4 +1194,181 @@ http_interactions:
       encoding: UTF-8
       string: '{"head":{"vars":["id"]},"results":{"bindings":[{"id":{"datatype":"http://www.w3.org/2001/XMLSchema#integer","type":"literal","value":"7032056"}}]}}'
   recorded_at: Tue, 08 Dec 2026 19:06:08 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20DISTINCT%20%3Fid%20WHERE%20%7B%0A%20%20%3Fplace%20rdfs%3Alabel%20%3Fl%20.%0A%20%20%3Fplace%20crm%3AP190_has_symbolic_content%20%3Fid%20%3B%0A%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20FILTER%28%3Ftype%20IN%20%28aat%3A300128207%29%29%0A%20%20FILTER%28LCASE%28STR%28%3Fl%29%29%20%3D%20%22cambodia%22%29%0A%7D%20LIMIT%205%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.6.0
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 15 Dec 2026 16:18:21 GMT
+      X-Amzn-Requestid:
+      - 8cd13d3f-b739-d100-c5a5-2bb72d7fd6e7
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '84'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '53'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["id"]},"results":{"bindings":[]}}'
+  recorded_at: Tue, 15 Dec 2026 16:18:21 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20DISTINCT%20%3Fid%20WHERE%20%7B%0A%20%20%3Fplace%20crm%3AP1_is_identified_by%20%3Fname%20.%20%3Fname%20crm%3AP190_has_symbolic_content%20%3Fl%20.%0A%20%20%3Fplace%20crm%3AP190_has_symbolic_content%20%3Fid%20%3B%0A%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20FILTER%28%3Ftype%20IN%20%28aat%3A300128207%29%29%0A%20%20FILTER%28LCASE%28STR%28%3Fl%29%29%20%3D%20%22cambodia%22%29%0A%7D%20LIMIT%205%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.6.0
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 15 Dec 2026 16:18:27 GMT
+      X-Amzn-Requestid:
+      - 1ad13d3f-c161-173d-198e-bc78b2894276
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '326'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '875'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["id"]},"results":{"bindings":[{"id":{"datatype":"http://www.w3.org/2001/XMLSchema#integer","type":"literal","value":"1000109"}},{"id":{"type":"literal","value":"Kampuchea"}}]}}'
+  recorded_at: Tue, 15 Dec 2026 16:18:27 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20DISTINCT%20%3Fid%20WHERE%20%7B%0A%20%20%3Fplace%20rdfs%3Alabel%20%3Fl%20.%0A%20%20%3Fplace%20crm%3AP190_has_symbolic_content%20%3Fid%20%3B%0A%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20%3Fplace%20%28crm%3AP89_falls_within%20%7C%20crm%3AP89_falls_within%2Fcrm%3AP89_falls_within%29%20tgn%3A1000109%20.%0A%20%20FILTER%28%3Ftype%20IN%20%28aat%3A300000774%2C%20aat%3A300000772%2C%20aat%3A300235093%2C%20aat%3A300135982%2C%20aat%3A300387176%2C%20aat%3A300387122%2C%20aat%3A300000776%2C%20aat%3A300236112%2C%20aat%3A300387506%2C%20aat%3A300265612%2C%20aat%3A300387081%29%29%0A%20%20FILTER%28LCASE%28STR%28%3Fl%29%29%20%3D%20%22phnom%20penh%22%29%0A%7D%20LIMIT%205%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.6.0
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 15 Dec 2026 16:18:32 GMT
+      X-Amzn-Requestid:
+      - dad13d3f-cd45-cfc5-ff49-f88dd88528cf
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '327'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '112'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["id"]},"results":{"bindings":[{"id":{"datatype":"http://www.w3.org/2001/XMLSchema#integer","type":"literal","value":"7018242"}},{"id":{"type":"literal","value":"Phnom
+        Penh"}}]}}'
+  recorded_at: Tue, 15 Dec 2026 16:18:32 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20DISTINCT%20%3Fid%20WHERE%20%7B%0A%20%20%3Fplace%20rdfs%3Alabel%20%3Fl%20.%0A%20%20%3Fplace%20crm%3AP190_has_symbolic_content%20%3Fid%20%3B%0A%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20%3Fplace%20crm%3AP89_falls_within%2B%20tgn%3A7018242%20.%0A%20%20FILTER%28%3Ftype%20IN%20%28aat%3A300008347%29%29%0A%20%20FILTER%28LCASE%28STR%28%3Fl%29%29%20%3D%20%22phnom%20penh%22%29%0A%7D%20LIMIT%205%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.6.0
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 15 Dec 2026 16:18:37 GMT
+      X-Amzn-Requestid:
+      - 12d13d3f-d78a-d53e-54f1-859184d7cc76
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '236'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '42'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["id"]},"results":{"bindings":[{"id":{"datatype":"http://www.w3.org/2001/XMLSchema#integer","type":"literal","value":"7004076"}}]}}'
+  recorded_at: Tue, 15 Dec 2026 16:18:38 GMT
 recorded_with: VCR 6.4.1

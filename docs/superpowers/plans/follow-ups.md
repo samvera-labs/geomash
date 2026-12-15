@@ -16,6 +16,15 @@ refactoring pass, not point fixes:
 
 Failing inputs so far: none recorded yet.
 
+## TGN lookup: a state name that matches several places
+
+`Getty::IdLookup#find_state` takes the first id the state search returns. When the name matches
+more than one first-level place, the city search then runs under the wrong one and finds nothing.
+Example: "Naroden Etnografski Muzeĭ (Sofia, Bulgaria)" parses with state "Sofia", which matches two
+provinces (TGN 7018763 and 7018759); the city (7009977) is under the second, so only the province
+7018763 resolves, and `test_parse_with_flag` records that. A fix would try the city search under each
+candidate state, at the cost of extra SPARQL requests when the first attempt finds nothing.
+
 ## Mapquest: deprecated, removal decision pending
 
 Mapquest support is now deprecated (`Geomash.deprecator` warns once per process when a

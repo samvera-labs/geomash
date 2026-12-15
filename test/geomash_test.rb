@@ -16,11 +16,17 @@ require 'test_helper'
 # is the pipeline: provider fall-through, the TGN retry with the entered names
 # and the Geonames attachment.
 #
-# Historical stuff like Jews--Soviet Union--History--Catalogs ?
-# Registers of births, etc.--Canada, Western totally borked
-
-# Synagogues--Germany--Baden-Württemberg--Directories  -> doesn't match as google returns Baden-Württemberg as
-# Baden-Wurttemberg . No matches http://vocab.getty.edu/tgn/7003692
+# Several expectations below record what Geomash returns today, not what would
+# be ideal. Each is marked where it occurs. The known gaps are:
+#
+# * Subjects about historical places are not handled, for example
+#   "Jews--Soviet Union--History--Catalogs" or "Registers of births, etc.--Canada, Western".
+# * "Synagogues--Germany--Baden-Württemberg--Directories": Google returns the
+#   state as "Baden-Wurttemberg" (no umlaut), so it only matches TGN 7003692
+#   through the retry with the names as entered.
+# * Cities in countries with no state level (Tokyo), and cities whose state
+#   name matches several TGN places (Sofia), resolve less deeply than they could.
+#   See docs/superpowers/plans/follow-ups.md.
 
 class GeomashTest < ActiveSupport::TestCase
   # Fixtures for the pipeline tests below.
@@ -134,7 +140,6 @@ class GeomashTest < ActiveSupport::TestCase
     assert_equal '2779138', result[:geonames][:id]
     assert_equal true, result[:geonames][:original_string_differs]
 
-    # FIXME: TGN doesn't get the state part
     result = parse('Synagogues--Germany--Baden-Württemberg--Directories', true)
     assert_nil result[:city_part]
     assert_equal 'Baden-Wurttemberg', result[:state_part] # assert_equal 'Baden-Wurttemberg', result[:state_part]
@@ -146,17 +151,19 @@ class GeomashTest < ActiveSupport::TestCase
     assert_equal '2953481', result[:geonames][:id]
     assert_equal true, result[:geonames][:original_string_differs]
 
-    # NOTE: This example isn't working and isn't really relevant to our use case at the momemt.
-    # result = parse('Naroden Etnografski Muzeĭ (Sofia, Bulgaria)--Catalogs', true)
-    # assert_equal 'Sofia', result[:city_part]
-    # assert_equal 'Sofia', result[:state_part]
-    # assert_equal 'Bulgaria', result[:country_part]
-    # assert_nil result[:neighborhood_part]
-    # assert_nil result[:street_part]
-    # assert_equal '7009977', result[:tgn][:id]
-    # assert_equal true, result[:tgn][:original_string_differs]
-    # assert_equal '727011', result[:geonames][:id]
-    # assert_equal true, result[:geonames][:original_string_differs]
+    # Known limitation: the best match is TGN 7009977 (the city). "Sofia" also
+    # names two provinces; the first one found is taken as the state, and the
+    # city is not under it, so only that province (7018763) resolves.
+    result = parse('Naroden Etnografski Muzeĭ (Sofia, Bulgaria)--Catalogs', true)
+    assert_equal 'Sofia', result[:city_part]
+    assert_equal 'Sofia', result[:state_part]
+    assert_equal 'Bulgaria', result[:country_part]
+    assert_nil result[:neighborhood_part]
+    assert_nil result[:street_part]
+    assert_equal '7018763', result[:tgn][:id]
+    assert_equal true, result[:tgn][:original_string_differs]
+    assert_equal '727011', result[:geonames][:id]
+    assert_equal true, result[:geonames][:original_string_differs]
 
     result = parse('Lettering--United States--History--19th century', true)
     assert_nil result[:city_part]
@@ -169,10 +176,9 @@ class GeomashTest < ActiveSupport::TestCase
     assert_equal '6252001', result[:geonames][:id]
     assert_equal false, result[:geonames][:original_string_differs]
 
-    # Google now returns Hauts-de-France for this place's state that doesn't match in TGN
     result = parse('Abbeville (France)--History--20th century.', true)
     assert_equal 'Abbeville', result[:city_part]
-    assert_equal 'Hauts-de-France', result[:state_part] #Picardy
+    assert_equal 'Hauts-de-France', result[:state_part]
     assert_equal 'France', result[:country_part]
     assert_nil result[:street_part]
     assert_equal '7010587', result[:tgn][:id]
@@ -220,7 +226,6 @@ class GeomashTest < ActiveSupport::TestCase
     assert_nil result[:street_part]
     assert_equal '7015002', result[:tgn][:id]
     assert_equal false, result[:tgn][:original_string_differs]
-    # FIXME?
     assert_equal '4949151', result[:geonames][:id]
     assert_equal false, result[:geonames][:original_string_differs]
 
@@ -232,7 +237,6 @@ class GeomashTest < ActiveSupport::TestCase
     assert_nil result[:street_part]
     assert_equal '7015002', result[:tgn][:id]
     assert_equal false, result[:tgn][:original_string_differs]
-    # FIXME?
     assert_equal '4949151', result[:geonames][:id]
     assert_equal false, result[:geonames][:original_string_differs]
 
@@ -265,9 +269,9 @@ class GeomashTest < ActiveSupport::TestCase
     assert_equal '4930956', result[:geonames][:id]
     assert_equal true, result[:geonames][:original_string_differs]
 
-    # Case of a country with no states
-    # Actual TGN is 7004472 and actual Geonames is 1850147. Only does the Country right now...
-    # FIXME: TGN still doesn't get Tokyo and why is original string differs true for geonames?
+    # Known limitation, a country with no state level: the best matches are
+    # TGN 7004472 and Geonames 1850147, but TGN only resolves the country, and
+    # the Geonames result is still flagged as differing from the original string.
     result = parse('Tokyo, Japan')
     assert_nil result[:city_part]
     assert_equal 'Tokyo', result[:state_part]
@@ -278,8 +282,6 @@ class GeomashTest < ActiveSupport::TestCase
     assert_equal '1850147', result[:geonames][:id]
     assert_equal true, result[:geonames][:original_string_differs]
 
-    # Should find the Michigan Atlanta over the Georgia Atlanta
-    # State part from an API giving me Atlanta????
     result = parse('Atlanta, MI')
     assert_equal 'Atlanta', result[:city_part]
     assert_equal 'Michigan', result[:state_part]
@@ -290,7 +292,8 @@ class GeomashTest < ActiveSupport::TestCase
     assert_equal '4984500', result[:geonames][:id]
     assert_equal false, result[:geonames][:original_string_differs]
 
-    # TODO: This should also likely parse as North Korea as well...
+    # Known limitation: "Korea" could mean either country. Google answers with
+    # South Korea, so that is what is parsed.
     result = parse('Korea')
     assert_nil result[:city_part]
     assert_nil result[:state_part]
@@ -311,23 +314,21 @@ class GeomashTest < ActiveSupport::TestCase
     assert_equal '2641364', result[:geonames][:id]
     assert_equal false, result[:geonames][:original_string_differs]
 
-    # UPDATE: Could not get this to work. There is something messed in the sparql query in the Geonames::TGN#tgn_id_from_geo_hash and after testing out a few different ones in the getty sparql ui...
-    # ...with no results and in the interest of time I'm going to comment this out for now until I can narrow it down.
-    # result = parse('Phnom Penh (Cambodia)')
-    # assert_equal '7004076', result[:tgn][:id]
-    # assert_equal false, result[:tgn][:original_string_differs]
-    # assert_equal '1821306', result[:geonames][:id]
-    # assert_equal false, result[:geonames][:original_string_differs]
+    result = parse('Phnom Penh (Cambodia)')
+    assert_equal '7004076', result[:tgn][:id]
+    assert_equal false, result[:tgn][:original_string_differs]
+    assert_equal '1821306', result[:geonames][:id]
+    assert_equal false, result[:geonames][:original_string_differs]
 
-    # Actual TGN is 1000145 but only can resolve Vietnam in TGN
+    # Known limitation: the best TGN match is 1000145 (the city), but only Vietnam resolves.
     result = parse('Ho Chi Minh City (Vietnam)')
     assert_equal '7001069', result[:tgn][:id]
     assert_equal false, result[:tgn][:original_string_differs]
     assert_equal '1566083', result[:geonames][:id]
     assert_equal false, result[:geonames][:original_string_differs]
 
-    # Ensure we get "Newton" instead of "Newtown" that has an altlabel of "Newton"
-    # Should this find Chestnut hill...?
+    # "Newton" must win over "Newtown", which has "Newton" as an alternate name.
+    # Open question: should the neighborhood Chestnut Hill resolve as well?
     result = parse('Chestnut Hill, Massachusetts')
     assert_equal 'Newton', result[:city_part]
     assert_equal 'Massachusetts', result[:state_part]

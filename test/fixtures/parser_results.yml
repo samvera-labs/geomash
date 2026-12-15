@@ -148,3 +148,18 @@
   state_part: "Massachusetts"
   neighborhood_part: "Chestnut Hill"
   country_part: "United States"
+
+# The next two entries are the normalized results of a real Parser run (2026-12-15).
+"Phnom Penh (Cambodia)":
+  original_term: "Phnom Penh (Cambodia)"
+  standardized_term: "Phnom Penh, Cambodia"
+  city_part: "Phnom Penh"
+  state_part: "Phnom Penh"
+  country_part: "Cambodia"
+
+"Naroden Etnografski Muzeĭ (Sofia, Bulgaria)--Catalogs":
+  original_term: "Naroden Etnografski Muzeĭ (Sofia, Bulgaria)--Catalogs"
+  standardized_term: "Naroden Etnografski Muzeĭ, Sofia, Bulgaria"
+  city_part: "Sofia"
+  state_part: "Sofia"
+  country_part: "Bulgaria"
