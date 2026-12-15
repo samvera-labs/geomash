@@ -1,72 +1,43 @@
+# Settings shared by every environment. Each environment below merges this
+# block with <<: *default and may override any value.
+default: &default
+  # false disables TGN lookups (they return nil without a request). Omitted means enabled.
+  tgn_enabled: true
+  geonames_username: <username>
+  # Mapquest is deprecated and may be removed in a future release.
+  # Leave the key out and set bing_key or google_key instead.
+  mapquest_key: <mapquest_key>
+  # Optional Bing key.
+  bing_key: <bing_key>
+  # Optional Google API key.
+  google_key: <google_key>
+  # Optional Google Maps for Work details.
+  google_premier:
+    - key
+    - client
+    - channel
+  timeout: 7
+  # See the README (Optional caching) before enabling this.
+  parser_cache_enabled: false
+
+  # Caching of Getty and Geonames responses and of the geocoder cache store.
+  # Uses Rails.cache when Rails is loaded, otherwise an in-process memory store.
+  # Only the literal false disables caching.
+  cache_enabled: true
+  # Seconds a response is cached (7 days).
+  cache_ttl: 604800
+  # Seconds an empty (no match) result is cached (1 hour).
+  cache_empty_ttl: 3600
+  # A store name: memory, null_store, redis_cache_store or mem_cache_store.
+  # Unset or rails uses Rails.cache when available. For connection options or a
+  # file store, set Geomash.cache_store in Ruby instead.
+  cache_store: rails
+
 development:
-  #NOTE: false really disables TGN lookups (get_tgn_data and tgn_id_from_geo_hash return nil without any request). Omitted means enabled.
-  tgn_enabled: true
-  geonames_username: <username>
-  #NOTE: Mapquest is super unreliable on its matches, and support for it is deprecated (it may be removed in a future
-  #release). Leave the key out and configure bing_key or google_key instead.
-  mapquest_key: <mapquest_key>
-  #NOTE: Bing also fairly unreliable but mostly works...
-  bing_key: <bing_key>
-  #NOTE: Optional Google API key
-  google_key: <google_key>
-  #NOTE: Optional Google Maps for Work Information
-  google_premier:
-    - key
-    - client
-    - channel
-  timeout: 7
-  parser_cache_enabled: false #see README (Optional caching) before enabling this
-  #NOTE: Caching of Getty responses and of the geocoder cache store (all optional). Uses Rails.cache when Rails is loaded, otherwise an in-process memory store.
-  #NOTE: cache_store only takes a store NAME: memory (same as memory_store), null_store (no caching), redis_cache_store or mem_cache_store (the last two need the host app's redis / dalli gems). Unset or 'rails' means Rails.cache when available. Connection options and file_store paths never come from this file; pass them in Ruby, e.g. Geomash.cache_store = [:redis_cache_store, { url: ENV['REDIS_URL'] }]
-  cache_enabled: true #only the literal false disables caching
-  cache_ttl: 604800 #seconds a Getty response or geocoder response is cached (7 days)
-  cache_empty_ttl: 3600 #seconds an empty (no match) result is cached (1 hour)
-  cache_store: rails #a store name (see above); rails (or unset) uses Rails.cache when available
-test: &TEST_
-  #NOTE: false disables TGN lookups; omitted means enabled.
-  tgn_enabled: true
-  geonames_username: <username>
-  #NOTE: Mapquest is super unreliable on its matches, and support for it is deprecated (it may be removed in a future
-  #release). Leave the key out and configure bing_key or google_key instead.
-  mapquest_key: <mapquest_key>
-  #NOTE: Bing also fairly unreliable but mostly works...
-  bing_key: <bing_key>
-  #NOTE: Optional Google API key
-  google_key: <google_key>
-  #NOTE: Optional Google Maps for Work Information
-  google_premier:
-    - key
-    - client
-    - channel
-  timeout: 7
-  parser_cache_enabled: false #see README (Optional caching) before enabling this
-  #NOTE: Caching of Getty responses and of the geocoder cache store (all optional). Uses Rails.cache when Rails is loaded, otherwise an in-process memory store.
-  #NOTE: cache_store only takes a store NAME: memory (same as memory_store), null_store (no caching), redis_cache_store or mem_cache_store (the last two need the host app's redis / dalli gems). Unset or 'rails' means Rails.cache when available. Connection options and file_store paths never come from this file; pass them in Ruby, e.g. Geomash.cache_store = [:redis_cache_store, { url: ENV['REDIS_URL'] }]
-  cache_enabled: true #only the literal false disables caching
-  cache_ttl: 604800 #seconds a Getty response or geocoder response is cached (7 days)
-  cache_empty_ttl: 3600 #seconds an empty (no match) result is cached (1 hour)
-  cache_store: rails #a store name (see above); rails (or unset) uses Rails.cache when available
+  <<: *default
+
+test:
+  <<: *default
+
 production:
-  #NOTE: false disables TGN lookups; omitted means enabled.
-  tgn_enabled: true
-  geonames_username: <username>
-  #NOTE: Mapquest is super unreliable on its matches, and support for it is deprecated (it may be removed in a future
-  #release). Leave the key out and configure bing_key or google_key instead.
-  mapquest_key: <mapquest_key>
-  #NOTE: Bing also fairly unreliable but mostly works...
-  bing_key: <bing_key>
-  #NOTE: Optional Google API key
-  google_key: <google_key>
-  #NOTE: Optional Google Maps for Work Information
-  google_premier:
-    - key
-    - client
-    - channel
-  timeout: 7
-  parser_cache_enabled: false #see README (Optional caching) before enabling this
-  #NOTE: Caching of Getty responses and of the geocoder cache store (all optional). Uses Rails.cache when Rails is loaded, otherwise an in-process memory store.
-  #NOTE: cache_store only takes a store NAME: memory (same as memory_store), null_store (no caching), redis_cache_store or mem_cache_store (the last two need the host app's redis / dalli gems). Unset or 'rails' means Rails.cache when available. Connection options and file_store paths never come from this file; pass them in Ruby, e.g. Geomash.cache_store = [:redis_cache_store, { url: ENV['REDIS_URL'] }]
-  cache_enabled: true #only the literal false disables caching
-  cache_ttl: 604800 #seconds a Getty response or geocoder response is cached (7 days)
-  cache_empty_ttl: 3600 #seconds an empty (no match) result is cached (1 hour)
-  cache_store: rails #a store name (see above); rails (or unset) uses Rails.cache when available
+  <<: *default

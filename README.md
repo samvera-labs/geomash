@@ -28,7 +28,8 @@ not used. TGN is the exception: it needs no key, so it stays enabled unless `tgn
     (NOTE: Only semi-reliable as a geographic source. Recommended to skip this as well).
 
 Copy `config/geomash.yml.sample` to `config/geomash.yml` in the application that uses this gem and fill in the values
-you have (the file is keyed by environment). The sample contains placeholders only; `config/geomash.yml` is gitignored,
+you have (the file is keyed by environment; shared settings sit in the `default` block, which each environment merges
+with `<<: *default`). The sample contains placeholders only; `config/geomash.yml` is gitignored,
 so keep real keys out of version control. If you have checked this repository out directly, run `rake` in the root to
 run the unit tests (see "Running the tests" below; the suite uses its own committed config in `test/internal/config`
 and needs no keys).
