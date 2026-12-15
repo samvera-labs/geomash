@@ -9,7 +9,7 @@
 #
 # Where the old live test only recorded a geocoder's opinion (Google's
 # "Hauts-de-France", the umlaut-less "Baden-Wurttemberg"), the value the old
-# assertion expected is used. See docs/superpowers/plans/value-changes.md.
+# assertion expected is used. See docs/agents/plans/value-changes.md.
 
 "Cranberry industry--Massachusetts--History":
   original_term: "Cranberry industry--Massachusetts--History"

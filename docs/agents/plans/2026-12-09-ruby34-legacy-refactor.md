@@ -8,7 +8,7 @@
 
 **Tech Stack:** Ruby 3.3/3.4, ActiveSupport 7.2–8.1, Minitest, WebMock, VCR, RuboCop, Appraisal.
 
-**Spec:** `docs/superpowers/specs/2026-12-09-ruby34-legacy-refactor-design.md` (and the still-binding `2026-12-08-tgn-linked-art-refactor-design.md`).
+**Spec:** `docs/agents/specs/2026-12-09-ruby34-legacy-refactor-design.md` (and the still-binding `2026-12-08-tgn-linked-art-refactor-design.md`).
 
 ## Global Constraints
 
@@ -165,7 +165,7 @@
 
 ### Task 7: Docs and final verification
 
-**Files:** Modify `README.md`, `CLAUDE.md` (the Architecture and Commands sections: `Getty::Vocab`, `Geomash::Text`, cache store options, Ruby 3.4 default/3.3 supported, no stringex), `docs/superpowers/plans/value-changes.md` (only if any value changed, which should be none), `CONTRIBUTING.md` (Ruby versions).
+**Files:** Modify `README.md`, `CLAUDE.md` (the Architecture and Commands sections: `Getty::Vocab`, `Geomash::Text`, cache store options, Ruby 3.4 default/3.3 supported, no stringex), `docs/agents/plans/value-changes.md` (only if any value changed, which should be none), `CONTRIBUTING.md` (Ruby versions).
 
 - [ ] **Step 1:** Update the docs to match the code.
 - [ ] **Step 2:** Final checks:

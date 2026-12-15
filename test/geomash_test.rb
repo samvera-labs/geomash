@@ -26,7 +26,7 @@ require 'test_helper'
 #   through the retry with the names as entered.
 # * Cities in countries with no state level (Tokyo), and cities whose state
 #   name matches several TGN places (Sofia), resolve less deeply than they could.
-#   See docs/superpowers/plans/follow-ups.md.
+#   See docs/agents/plans/follow-ups.md.
 
 class GeomashTest < ActiveSupport::TestCase
   # Fixtures for the pipeline tests below.

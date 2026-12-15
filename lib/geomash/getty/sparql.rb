@@ -6,7 +6,7 @@ module Geomash
     # module never makes a request (see Getty::Client for that).
     #
     # How Getty's data is shaped, and why the queries look as they do, is in
-    # docs/superpowers/notes/getty-sparql-data.md.
+    # docs/agents/notes/getty-sparql-data.md.
     #
     # Every value that is not a digit-validated id enters a query through
     # {.literal} (directly or via {.exact_label_filter}).

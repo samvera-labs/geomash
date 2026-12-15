@@ -72,7 +72,7 @@ must see **no change in the shape of what they get back**.
 - Credentials (Geocoder keys, Geonames username) never appear in logs,
   exception messages, logged URLs, cache keys, cassettes or returned hashes.
 - `.gitignore` already excludes `/.claude/`, `/.superpowers/` and
-  `/superpowers/`. `docs/superpowers/` may be committed and must stay free of
+  `/superpowers/`. `docs/agents/` may be committed and must stay free of
   credentials.
 
 ## 5. Approaches considered

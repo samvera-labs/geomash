@@ -8,7 +8,7 @@
 
 **Tech Stack:** Ruby >= 3.3, ActiveSupport 7.2 to 8.1 (Rails optional), Typhoeus, Minitest (5.27 on Rails 7.2, 6.x elsewhere), Combustion, Appraisal, WebMock, VCR, RuboCop.
 
-**Spec:** `docs/superpowers/specs/2026-12-08-tgn-linked-art-refactor-design.md` (read it first; section 9 holds the owner's decisions).
+**Spec:** `docs/agents/specs/2026-12-08-tgn-linked-art-refactor-design.md` (read it first; section 9 holds the owner's decisions).
 
 ## Global Constraints
 
@@ -18,7 +18,7 @@
 - Getty place documents: `GET https://data.getty.edu/vocab/tgn/<id>`, JSON-LD, GET only. SPARQL: `POST https://data.getty.edu/vocab/sparql` only, `Accept: application/sparql-results+json`. No SKOS predicates, prefixes or `Accept-Profile` headers anywhere.
 - Output of `get_tgn_data`: top-level keys `:coords` (`:latitude`, `:longitude`, `:combined`, all strings), `:hier_geo`, `:non_hier_geo` (`:value`, `:qualifier`); `nil` where `nil` today. Values may change to Getty's current data (list each changed assertion for the owner). Only `:hier_geo` keys may vary, and only from: `city city_section continent country province region state territory county island area`.
 - `tgn_id_from_geo_hash` keeps returning `:id`, `:rdf`, `:parse_depth`, `:original_string_differs` and targets the same TGN IDs the tests expect today; unmatched cases are reported, not dropped.
-- No credentials in tests, cassettes, fixtures, logs, exception messages, cache keys, docs or CI. Test config uses obvious dummy values only. Keep `docs/superpowers/` free of credentials.
+- No credentials in tests, cassettes, fixtures, logs, exception messages, cache keys, docs or CI. Test config uses obvious dummy values only. Keep `docs/agents/` free of credentials.
 - No mutable class-level state in new code; retry state is local to each call.
 - Be gentle with Getty: only the recording task makes real requests, one at a time with a pause (default 5 s), never in a loop without a pause.
 - Tests must pass on Minitest 5.27 and 6.x: do not use `minitest/mock` (`stub`); use `ActiveSupport::Testing::MethodCallAssertions` or plain singleton-method swaps via `test/support/helpers.rb`.
@@ -195,7 +195,7 @@ Failure modes the spec implies that no single task's happy path covers (each has
 - [ ] **Step 2:** Run `bundle exec ruby -Ilib -Itest test/getty/ancestor_resolver_test.rb test/getty/hierarchy_builder_test.rb`. Expected: FAIL.
 - [ ] **Step 3:** Implement the two classes and the facade.
 - [ ] **Step 4:** Rewrite `test/tgn_test.rb` to wrap each ID in `with_getty_cassette("tgn/<id>")`, keeping every existing ID and assertion (including the Harbin pinyin case, Atlanta/Montmorency, Cape Canaveral, Blue Hills `reserve`, Tiburtino `quartiere`, Morro Ayutla `cove`, `invalid_identifier` nil). Add a Piacenza case from the owner's example (`45.016667`, `9.666667`, hier keys `city province continent region country`; find its TGN id with a throttled SPARQL probe).
-- [ ] **Step 5: Record cassettes**: `GEOMASH_RECORD_DELAY=5 bundle exec rake getty:record` (about two requests per id; roughly 5 minutes). Then `bundle exec ruby -Ilib -Itest test/tgn_test.rb`. For every assertion that fails because Getty's data changed, update the assertion and append a line to `docs/superpowers/plans/value-changes.md` (`id | field | old | new`). Failures from our own derivation (formatting, singularizing, label precedence) are fixed in code instead.
+- [ ] **Step 5: Record cassettes**: `GEOMASH_RECORD_DELAY=5 bundle exec rake getty:record` (about two requests per id; roughly 5 minutes). Then `bundle exec ruby -Ilib -Itest test/tgn_test.rb`. For every assertion that fails because Getty's data changed, update the assertion and append a line to `docs/agents/plans/value-changes.md` (`id | field | old | new`). Failures from our own derivation (formatting, singularizing, label precedence) are fixed in code instead.
 - [ ] **Step 6:** Re-run the whole TGN test set offline (`GEOMASH_VCR_RECORD` unset). Expected: PASS with zero real requests.
 - [ ] **Step 7: Checkpoint.**
 
@@ -216,7 +216,7 @@ Failure modes the spec implies that no single task's happy path covers (each has
 - [ ] **Step 2:** Run `bundle exec ruby -Ilib -Itest test/getty/id_lookup_test.rb`. Expected: FAIL.
 - [ ] **Step 3:** Implement `IdLookup` as one private method per level (`country`, `state`, `city`, `neighborhood`) each returning an id or nil.
 - [ ] **Step 4:** Update `test/geomash_test.rb` TGN assertions to run inside `with_getty_cassette('tgn_lookup/<test_name>')` (parser and Geonames stubbing is Task 10, so for now only `tgn_id_from_geo_hash` calls with hand-built geo hashes are cassette-backed). Add `test/tgn_lookup_test.rb` containing one hash-in/id-out case per ID the old `geomash_test.rb` asserted (`7007517 2049596 7003321 7003692 7012149 7010587 7013445 7007567 7013962 7015002 1000145 1000120 2051159 7000299 7002448 7001069 7032056`).
-- [ ] **Step 5: Record cassettes**: `GEOMASH_RECORD_DELAY=5 bundle exec rake getty:record` for the new tests only (pass the file via `TEST=test/tgn_lookup_test.rb`). Each unmatched ID goes into `docs/superpowers/plans/value-changes.md` under "unmatched" with the reason; do not weaken the assertion.
+- [ ] **Step 5: Record cassettes**: `GEOMASH_RECORD_DELAY=5 bundle exec rake getty:record` for the new tests only (pass the file via `TEST=test/tgn_lookup_test.rb`). Each unmatched ID goes into `docs/agents/plans/value-changes.md` under "unmatched" with the reason; do not weaken the assertion.
 - [ ] **Step 6:** Delete everything left over in `tgn.rb` so it contains only the facade; confirm `grep -in "blazegraph\|skos\|vocab.getty.edu/sparql" lib` returns nothing. Run `bundle exec ruby -Ilib -Itest test/tgn_lookup_test.rb test/tgn_test.rb`. Expected: PASS offline.
 - [ ] **Step 7: Checkpoint.**
 

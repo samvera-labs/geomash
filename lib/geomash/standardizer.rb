@@ -15,7 +15,7 @@ module Geomash
       # the path Geomash.parse takes with parse_term = true, and the behaviour
       # dates from before 0.6.0). It can keep or drop more of a subject than a
       # person would. Do not tune it case by case: collect failing inputs in
-      # docs/superpowers/plans/follow-ups.md, then debug and refactor it with
+      # docs/agents/plans/follow-ups.md, then debug and refactor it with
       # characterization tests built from those inputs.
       def parse_for_geographic_term(term)
         # Likely too long to be an address... some fields have junk with an address string...

@@ -73,7 +73,7 @@ Gemfile.lock
 /test/dummy/log/*
 /pkg/*
 
-# Local AI tooling workspaces (docs/superpowers is committable but must never #
+# Local AI tooling workspaces (docs/agents is committable but must never #
 # contain credentials)                                                        #
 /.claude/
 /.superpowers/
