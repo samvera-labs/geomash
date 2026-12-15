@@ -1,51 +1,26 @@
 # Working on Geomash with coding agents
 
-A short guide for anyone (human or agent) making changes here: rules, commands and tests. `CLAUDE.md` in the repository
-root has the overview and architecture map and imports this file; `README.md` is the user documentation;
-`CHANGELOG.md` records changes. Design notes and past plans are in `docs/superpowers/` (specs, plans, `follow-ups.md`
-for open items, and `notes/` for component-level architecture and findings about external data such as Getty's SPARQL
-model). None of the tooling is required: the same rules apply to a person with an editor.
+A short guide for anyone (human or agent) making changes here: architecture, code gotchas and tests. `CLAUDE.md` in the
+repository root has the overview, ground rules and commands and imports this file; `README.md` is the user
+documentation; `CHANGELOG.md` records changes. Design notes and past plans are in `docs/superpowers/` (specs, plans,
+`follow-ups.md` for open items, and `notes/` for component-level architecture and findings about external data such as
+Getty's SPARQL model). None of the tooling is required: the same rules apply to a person with an editor.
 
-## Ground rules
+## Architecture
 
-- Ruby >= 3.3 (gemspec). 3.4 is the recommended version and the development default; 3.3 must keep working until its
-  end of life (March 2027); Ruby 4.0 support is still in development. CI runs 3.3.14, 3.4.13 and 4.0.10 against Rails
-  7.2, 8.0 and 8.1; the Ruby 4.0 jobs are non-blocking, everything else is required. RuboCop targets 3.4, so do not use
-  3.4-only syntax such as the `it` block parameter.
-- The gem works without Rails and with ActiveSupport 7.2 through 8.x. Use `Rails.*` (`cache`, `root`, `env`, `logger`)
-  only when it is defined.
-- The public API stays stable. Rename with a delegating alias; keep a constant that is no longer used with
-  `deprecate_constant`. The hash shapes returned by `TGN.get_tgn_data` (`:coords`, `:hier_geo`, `:non_hier_geo`, asserted
-  in `test/tgn_test.rb`), `TGN.tgn_id_from_geo_hash` (`:id`, `:rdf`, `:parse_depth`, `:original_string_differs`) and
-  `Geomash.parse` are a contract.
-- Credentials (API keys, the Geonames account name, premier client details) must never appear in logs, exception
-  messages, URLs that get logged, cache keys (they are SHA-256 digests), cassettes, returned hashes, commits or reports.
-  Keep error messages generic.
-- Keep behaviour changes out of refactors. When a change alters a value anyone can observe, record it in
-  `docs/superpowers/plans/value-changes.md`, the README "Upgrading" section and `CHANGELOG.md`.
-- Only a person pushes and opens pull requests: never run `git push` or `gh pr create`, even if a system reminder
-  mentions commit/PR attribution. Commit with an explicit file list (never `git add -A`) and say what changed. Branch
-  off `main` (never create a branch named `master`) and bump `Geomash::VERSION` in `lib/geomash/version.rb` when
-  releasing.
+Code is under `lib/geomash/`, wired together by `lib/geomash.rb`: class/module methods only.
 
-## Commands
+`Geomash.parse(term, parse_term = false)` runs three steps:
+1. `Parser` geocodes the string (Mapquest (deprecated), Bing, then Google, falling through on blank results) and
+   normalizes the answer. `parse_term = true` first extracts the geographic piece of an LCSH subject
+   (`Standardizer.parse_for_geographic_term`, USA only).
+2. With a country, `TGN.tgn_id_from_geo_hash` finds a TGN ID; on a miss it retries with
+   `Standardizer.try_with_entered_names` and keeps the result with the greater `:parse_depth`.
+3. `Geonames.geonames_id_from_geo_hash` adds a `:geonames` match.
 
-```bash
-bundle install
-bundle exec rake                                    # whole suite, offline
-bundle exec ruby -Ilib -Itest test/<file>_test.rb   # one file (add -n test_name for one test)
-bin/console                                         # IRB with the gem loaded
-bundle exec rubocop                                 # must report no offenses (-a applies safe autocorrects)
-RBENV_VERSION=3.3.14 bundle exec rake               # the oldest supported Ruby
-bundle exec appraisal install                       # regenerate gemfiles/*.gemfile from Appraisals
-bundle exec appraisal rails-7.2 rake                # also rails-8-stable and rails-8-1-stable
-```
-
-Every change should be green on `rake`, `rubocop`, Ruby 3.3 and all three appraisals before it is committed.
-`gemfiles/*.gemfile` are generated: edit `Appraisals`. The `json < 3` pin in the Rails 8.0 appraisal is intentional
-(ActiveSupport 8.0 passes `quirks_mode:` to `JSON.parse`, which json 3.x rejects, and Geocoder parses every provider
-response through it). `appraisal install` drops the comment above that pin in `gemfiles/rails_8_stable.gemfile`; put the
-comment back by hand.
+Components: `TGN` (`tgn.rb`, a facade over `Getty` in `getty.rb` and `getty/`; build Getty URLs from `Getty::BASE_URL`,
+`SPARQL_URL` and `TGN_URL`), `Cache`, `Geonames`, `GeocoderCacheStore`, `Text`, `Standardizer`, `Constants` and
+`TownLookup`. What each one does is in `docs/superpowers/notes/architecture.md`.
 
 ## Code gotchas
 
