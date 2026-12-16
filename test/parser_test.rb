@@ -6,6 +6,7 @@ require 'test_helper'
 # stubs on the provider hosts, bodies in test/fixtures/geocoder). No network.
 class ParserTest < ActiveSupport::TestCase
   BOYLSTON = '700 Boylston St, Boston, MA 02116'
+  DOWMAN_ATL = '201 Dowman Dr., Atlanta, GA 30322'
   FakeResult = Struct.new(:data)
   GEOCODER_SETTINGS = %i[lookup api_key timeout use_https always_raise].freeze
   COUNTRY_NAMES = { 'US' => 'United States', 'JP' => 'Japan', 'CA' => 'Canada' }.freeze
@@ -25,6 +26,7 @@ class ParserTest < ActiveSupport::TestCase
     stub_geocoder(:google, BOYLSTON, 'google_boylston.json')
     stub_geocoder(:google, 'Roxbury, Boston, Mass.', 'google_roxbury.json')
     stub_geocoder(:google, 'Macedonia', 'google_macedonia.json')
+    stub_geocoder(:google, DOWMAN_ATL, 'google_atlanta.json')
 
     result = Geomash::Parser.parse_google_api('Boston, MA')
 
@@ -33,7 +35,7 @@ class ParserTest < ActiveSupport::TestCase
     assert_equal 'United States', result[:country_part]
     assert_nil result[:street_part]
 
-    result = Geomash::Parser.parse_google_api('700 Boylston St, Boston, MA 02116')
+    result = Geomash::Parser.parse_google_api(BOYLSTON)
 
     assert_equal 'Boston', result[:city_part]
     assert_equal 'Massachusetts', result[:state_part]
@@ -56,12 +58,12 @@ class ParserTest < ActiveSupport::TestCase
     assert_nil result[:neighborhood_part]
     assert_nil result[:street_part]
 
-    # FIXME!!!  Is this alright?
-    # result = Bplgeo::Parser.parse_google_api('201 Dowman Dr., Atlanta, GA 30322')
-    # assert_equal 'Atlanta', result[:city_part]
-    # assert_equal 'Georgia', result[:state_part]
-    # assert_equal 'United States', result[:country_part]
-    # assert_equal 'true', result[:term_differs_from_tgn]
+    result = Geomash::Parser.parse_google_api(DOWMAN_ATL)
+
+    assert_equal 'Atlanta', result[:city_part]
+    assert_equal 'Georgia', result[:state_part]
+    assert_equal 'United States', result[:country_part]
+    assert_equal '33.7901431,-84.32552319999999', result[:coords][:combined]
   end
 
   # Parser.parse_mapquest_api compares ISO3166::Country#iso_short_name with
