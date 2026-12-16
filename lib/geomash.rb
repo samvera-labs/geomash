@@ -44,8 +44,6 @@ module Geomash
       @app_root = (Rails.root if rails_responds_to?(:root)) || (APP_ROOT if defined?(APP_ROOT)) || '.'
     end
 
-    # Rails.env rather than ENV['RAILS_ENV']: forcing the variable made a
-    # production Rails console report "test".
     def env
       return @env if defined?(@env)
 

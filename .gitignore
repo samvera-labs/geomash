@@ -59,7 +59,7 @@ ehthumbs.db
 /gemfiles/*.gemfile.lock
 .ruby-version
 Gemfile.lock
-/config/*.bak
+*.bak
 
 # Directories to ignore #
 #########################
