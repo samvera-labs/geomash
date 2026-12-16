@@ -1,0 +1,36 @@
+{
+  "authenticationResultCode": "ValidCredentials",
+  "brandLogoUri": "http://dev.virtualearth.net/Branding/logo_powered_by.png",
+  "copyright": "test fixture",
+  "resourceSets": [
+    {
+      "estimatedTotal": 1,
+      "resources": [
+        {
+          "__type": "Location:http://schemas.microsoft.com/search/local/ws/rest/v1",
+          "bbox": [42.3457, -71.0866, 42.3529, -71.0722],
+          "name": "700 Boylston St, Boston, MA 02116",
+          "point": { "type": "Point", "coordinates": [42.3493, -71.0794] },
+          "address": {
+            "addressLine": "700 Boylston St",
+            "adminDistrict": "MA",
+            "adminDistrict2": "Suffolk",
+            "countryRegion": "United States",
+            "formattedAddress": "700 Boylston St, Boston, MA 02116",
+            "locality": "Boston",
+            "postalCode": "02116"
+          },
+          "confidence": "High",
+          "entityType": "Address",
+          "geocodePoints": [
+            { "type": "Point", "coordinates": [42.3493, -71.0794], "calculationMethod": "Rooftop", "usageTypes": ["Display"] }
+          ],
+          "matchCodes": ["Good"]
+        }
+      ]
+    }
+  ],
+  "statusCode": 200,
+  "statusDescription": "OK",
+  "traceId": "test-trace"
+}

@@ -1,0 +1,34 @@
+{
+  "authenticationResultCode": "ValidCredentials",
+  "brandLogoUri": "http://dev.virtualearth.net/Branding/logo_powered_by.png",
+  "copyright": "test fixture",
+  "resourceSets": [
+    {
+      "estimatedTotal": 1,
+      "resources": [
+        {
+          "__type": "Location:http://schemas.microsoft.com/search/local/ws/rest/v1",
+          "bbox": [48.8155, 2.2241, 48.9021, 2.4699],
+          "name": "Paris, Paris, France",
+          "point": { "type": "Point", "coordinates": [48.8566, 2.3522] },
+          "address": {
+            "adminDistrict": "Ile-de-France",
+            "adminDistrict2": "Paris",
+            "countryRegion": "France",
+            "formattedAddress": "Paris, Paris, France",
+            "locality": "Paris"
+          },
+          "confidence": "High",
+          "entityType": "PopulatedPlace",
+          "geocodePoints": [
+            { "type": "Point", "coordinates": [48.8566, 2.3522], "calculationMethod": "Rooftop", "usageTypes": ["Display"] }
+          ],
+          "matchCodes": ["Good"]
+        }
+      ]
+    }
+  ],
+  "statusCode": 200,
+  "statusDescription": "OK",
+  "traceId": "test-trace"
+}

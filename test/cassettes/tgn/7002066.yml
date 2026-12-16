@@ -1,0 +1,464 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/7002066
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:23:56 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '25717'
+      Last-Modified:
+      - '2026-11-29T19:10:23'
+      Etag:
+      - '"e465100c685e8927f2c6a4c6b3b5140c27b30e6b65b46de5cda3269687ccf6c3"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/7002066>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/7002066>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/7002066>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/7002066?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '99'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Harbin","attributed_by":[],"classified_as":[{"_label":"administrative
+        entities","id":"http://vocab.getty.edu/aat/300261086","type":"Type"},{"_label":"villages","attributed_by":[{"assigned":[{"_label":"historic","id":"http://vocab.getty.edu/aat/300456595","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300008372","type":"Type"},{"_label":"cities","classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300008389","type":"Type"},{"_label":"regional
+        capitals","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387220","type":"Type"},{"_label":"provincial
+        capitals","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387223","type":"Type"},{"_label":"administrative
+        centres","attributed_by":[{"assigned":[{"_label":"historic","id":"http://vocab.getty.edu/aat/300456595","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387264","type":"Type"},{"_label":"industrial
+        centers (inhabited places)","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387302","type":"Type"},{"_label":"inhabited
+        places","attributed_by":[{"assigned":[{"_label":"preferred place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300008347","type":"Type"}],"defined_by":"POINT(126.65
+        45.75)","id":"https://data.getty.edu/vocab/tgn/7002066","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":7002066,"id":"http://vocab.getty.edu/tgn/7002066","type":"Identifier"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7002066#preferred-term-assignment","influenced_by":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Type"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"}],"type":"AttributeAssignment"},"content":"Harbin","id":"http://vocab.getty.edu/tgn/term/1010069260-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Harbin","id":"http://vocab.getty.edu/tgn/term/1007292508","type":"Name"},{"content":"Harbin
+        Shi","id":"http://vocab.getty.edu/tgn/term/1005611522-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Pin-chiang-hsien","id":"http://vocab.getty.edu/tgn/term/1005611524-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Pin-chiang","id":"http://vocab.getty.edu/tgn/term/1005611525-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Ha-erh-pin-shih","id":"http://vocab.getty.edu/tgn/term/1005611527-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Charbin","id":"http://vocab.getty.edu/tgn/term/1005611529-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Ha''erbin","id":"http://vocab.getty.edu/tgn/term/1005611530-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"哈尔滨","id":"http://vocab.getty.edu/tgn/term/1005611531-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"חרבין","id":"http://vocab.getty.edu/tgn/term/1005693852-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"classified_as":[{"_label":"historical
+        terms","id":"http://vocab.getty.edu/aat/300449151","type":"Type"}],"content":"Pinkiang","id":"http://vocab.getty.edu/tgn/term/1010140639-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Ha-erh-pin","id":"http://vocab.getty.edu/tgn/term/1010173064-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Kharbin","id":"http://vocab.getty.edu/tgn/term/1010184070-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"classified_as":[{"_label":"historical
+        terms","id":"http://vocab.getty.edu/aat/300449151","type":"Type"}],"content":"Pingkiang","id":"http://vocab.getty.edu/tgn/term/1010184071","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7002066#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"}],"type":"AttributeAssignment"},"content":"Harbin","id":"http://vocab.getty.edu/tgn/term/1007292509-zh-Latn-pinyin-x-notone","language":[{"_label":"Chinese
+        (transliterated Pinyin without tones)","id":"http://vocab.getty.edu/aat/300388118","type":"Language"}],"type":"Name"},{"content":"Kharbine","id":"http://vocab.getty.edu/tgn/term/1010140230","type":"Name"}],"part_of":[{"_label":"Heilongjiang","classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/1001290","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Formerly
+        a small village which grew rapidly with completion of railroad to Port Arthur
+        1898; administered by Russians 1898-1905; held by Chinese 1905-1932 under
+        warlords; occupied by Japanese 1932; was taken by Soviet Union in 1945.","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:23:56 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/1001290
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:24:08 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '21484'
+      Last-Modified:
+      - '2026-11-05T12:07:43'
+      Etag:
+      - '"58eccfb515545183b0c9d02ae48f7f898542140be90572f08b3c5e41d6b5d34c"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/1001290>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/1001290>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/1001290>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/1001290?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '64'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Heilongjiang","classified_as":[{"_label":"first
+        level subdivision","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387064","type":"Type"},{"_label":"province","attributed_by":[{"assigned":[{"_label":"preferred
+        place types","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300000774","type":"Type"}],"defined_by":"POINT(128.0
+        47.75)","id":"https://data.getty.edu/vocab/tgn/1001290","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":1001290,"id":"http://vocab.getty.edu/tgn/1001290","type":"Identifier"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1001290#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/tgn/10000000","type":"Group"}],"type":"AttributeAssignment"},"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Heilongjiang","id":"http://vocab.getty.edu/tgn/term/1005610716-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1001290#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/tgn/10000000","type":"Group"}],"type":"AttributeAssignment"},"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Heilongjiang","id":"http://vocab.getty.edu/tgn/term/1005610716-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1001290#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/tgn/10000000","type":"Group"}],"type":"AttributeAssignment"},"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Heilongjiang","id":"http://vocab.getty.edu/tgn/term/1005610716-zh-Latn-pinyin-x-notone","language":[{"_label":"Chinese
+        (transliterated Pinyin without tones)","id":"http://vocab.getty.edu/aat/300388118","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1001290#preferred-term-assignment","influenced_by":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Type"}],"type":"AttributeAssignment"},"content":"Heilongjiang
+        Sheng","id":"http://vocab.getty.edu/tgn/term/1422-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1001290#preferred-term-assignment","influenced_by":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Type"}],"type":"AttributeAssignment"},"content":"Heilongjiang
+        Sheng","id":"http://vocab.getty.edu/tgn/term/1422-zh-Latn-pinyin-x-notone","language":[{"_label":"Chinese
+        (transliterated Pinyin without tones)","id":"http://vocab.getty.edu/aat/300388118","type":"Language"}],"type":"Name"},{"content":"Heilungkiang","id":"http://vocab.getty.edu/tgn/term/1423-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"CH08","id":"http://vocab.getty.edu/tgn/term/1005610717-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Hei-lung-chiang","id":"http://vocab.getty.edu/tgn/term/1005610723-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Hei-lung-chiang
+        Sheng","id":"http://vocab.getty.edu/tgn/term/1005610722-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Heilungkiang
+        Province","id":"http://vocab.getty.edu/tgn/term/1005610720-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"黑龙江","id":"http://vocab.getty.edu/tgn/term/1005610724-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"黑龙江省","id":"http://vocab.getty.edu/tgn/term/1005610725-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"Province
+        de Heilongjiang","id":"http://vocab.getty.edu/tgn/term/1005747262-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"}],"part_of":[{"content":"Manchow","id":"http://vocab.getty.edu/tgn/7016767","type":"Place"},{"classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"content":"Zhongguo","id":"http://vocab.getty.edu/tgn/1000111","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Produces
+        wheat, sugar, beets, flax, timber, coal, and gold; was under Japanese control
+        from 1932-1945.","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:24:08 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/1000111
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:24:15 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '320681'
+      Last-Modified:
+      - '2026-12-02T03:42:32'
+      Etag:
+      - '"c60233a0631744e3661e19e79c36a83f18ec695ff10e5b03afaedf9937e7087b"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/1000111>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/1000111>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/1000111>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/1000111?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '58'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Zhongguo","attributed_by":[{"assigned":[{"_label":"Beijing
+        (Beijing Shi)","id":"http://vocab.getty.edu/tgn/7001758","type":"Place"}],"assigned_property":"gvp:tgn3202_capital_is","type":"AttributeAssignment"},{"assigned":[{"_label":"China
+        (historical)","id":"http://vocab.getty.edu/tgn/8697460","type":"Place"}],"assigned_property":"gvp:tgn3411_successor_of","type":"AttributeAssignment"},{"assigned":[{"_label":"Imperial
+        China","id":"http://vocab.getty.edu/tgn/8697462","type":"Place"}],"assigned_property":"gvp:tgn3411_successor_of","type":"AttributeAssignment"},{"assigned":[{"_label":"Ancient
+        China","id":"http://vocab.getty.edu/tgn/8697463","type":"Place"}],"assigned_property":"gvp:tgn3411_successor_of","type":"AttributeAssignment"},{"assigned":[{"_label":"United
+        Nations","id":"http://vocab.getty.edu/tgn/7029605","type":"Place"}],"assigned_property":"gvp:tgn3317_member_of","timespan":{"begin_of_the_begin":"1945-01-01T00:00:00","end_of_the_end":"9999-12-31T23:59:59","identified_by":[{"content":"joined
+        organization in 1945","type":"Name"}],"type":"TimeSpan"},"type":"AttributeAssignment"}],"classified_as":[{"_label":"administrative
+        entities","id":"http://vocab.getty.edu/aat/300261086","type":"Type"},{"_label":"empires
+        (sovereign states)","attributed_by":[{"assigned":[{"_label":"historic","id":"http://vocab.getty.edu/aat/300456595","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300128214","type":"Type"},{"_label":"republics","classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300179493","type":"Type"},{"_label":"independent
+        political entities","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387053","type":"Type"},{"_label":"primary
+        political entities","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387054","type":"Type"},{"_label":"former
+        primary political entities","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387356","type":"Type"},{"_label":"nations","attributed_by":[{"assigned":[{"_label":"preferred
+        place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300128207","type":"Type"}],"defined_by":"POINT(105
+        35)","id":"https://data.getty.edu/vocab/tgn/1000111","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":1000111,"id":"http://vocab.getty.edu/tgn/1000111","type":"Identifier"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Chinese
+        (transliterated Wade-Giles)","id":"http://vocab.getty.edu/aat/300388121","type":"Type"}],"type":"AttributeAssignment"},"content":"Chung-hua","id":"http://vocab.getty.edu/tgn/term/1010143328-zh-Latn-wadegile","language":[{"_label":"Chinese
+        (transliterated Wade-Giles)","id":"http://vocab.getty.edu/aat/300388121","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Type"}],"type":"AttributeAssignment"},"content":"اصًين","id":"http://vocab.getty.edu/tgn/term/1002193466-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Zhongguo","id":"http://vocab.getty.edu/tgn/term/1007260177","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Type"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1010000158-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Type"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260176-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Type"}],"type":"AttributeAssignment"},"content":"Chine","id":"http://vocab.getty.edu/tgn/term/1010143325-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Type"}],"type":"AttributeAssignment"},"content":"Китай","id":"http://vocab.getty.edu/tgn/term/1002193464-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Type"}],"type":"AttributeAssignment"},"content":"中国","id":"http://vocab.getty.edu/tgn/term/1002193462-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"Çîn","id":"http://vocab.getty.edu/tgn/term/1005741552-ku","language":[{"_label":"Kurdish","id":"http://vocab.getty.edu/aat/300388656","type":"Language"}],"type":"Name"},{"content":"Ķīna","id":"http://vocab.getty.edu/tgn/term/1005741600-lv","language":[{"_label":"Latvian","id":"http://vocab.getty.edu/aat/300388696","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260191-nah","language":[{"_label":"Nahuatl","id":"http://vocab.getty.edu/aat/300388932","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260197-ia","language":[{"_label":"Interlingua
+        (International Auxiliary Language Association)","id":"http://vocab.getty.edu/aat/300443816","type":"Language"}],"type":"Name"},{"content":"Zhonghua
+        Renmin Gongheguo","id":"http://vocab.getty.edu/tgn/term/1010184460-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Republik
+        Pobl Sina","id":"http://vocab.getty.edu/tgn/term/1005741570-br","language":[{"_label":"Breton","id":"http://vocab.getty.edu/aat/300388025","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260190-aa","language":[{"_label":"Afar","id":"http://vocab.getty.edu/aat/300387779","type":"Language"}],"type":"Name"},{"content":"Chiny","id":"http://vocab.getty.edu/tgn/term/1005741577-pl","language":[{"_label":"Polish","id":"http://vocab.getty.edu/aat/300389109","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260183-kw","language":[{"_label":"Cornish","id":"http://vocab.getty.edu/aat/300388179","type":"Language"}],"type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1007260207-nb","language":[{"_label":"Norwegian
+        (Bokmål)","id":"http://vocab.getty.edu/aat/300391418","type":"Language"}],"type":"Name"},{"content":"Қытай
+        Халық Республикасы","id":"http://vocab.getty.edu/tgn/term/1005741572-kk","language":[{"_label":"Kazakh","id":"http://vocab.getty.edu/aat/300388568","type":"Language"}],"type":"Name"},{"content":"ചൈന","id":"http://vocab.getty.edu/tgn/term/1005741630-ml","language":[{"_label":"Malayalam","id":"http://vocab.getty.edu/aat/300388787","type":"Language"}],"type":"Name"},{"content":"Chińska
+        Republika Ludowa","id":"http://vocab.getty.edu/tgn/term/1005741517-pl","language":[{"_label":"Polish","id":"http://vocab.getty.edu/aat/300389109","type":"Language"}],"type":"Name"},{"content":"Siaina","id":"http://vocab.getty.edu/tgn/term/1005741645-to","language":[{"_label":"Tonga
+        (Tonga Islands)","id":"http://vocab.getty.edu/aat/300443748","type":"Language"}],"type":"Name"},{"content":"جُهور
+        ةً اصًين اضًعب ةَ","id":"http://vocab.getty.edu/tgn/term/1002193467-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260193-ms","language":[{"_label":"Malay
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443701","type":"Language"}],"type":"Name"},{"content":"China,
+        People''s Republic of","id":"http://vocab.getty.edu/tgn/term/1005646732-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Zhong
+        Guo","id":"http://vocab.getty.edu/tgn/term/1010334610","type":"Name"},{"content":"Cộng
+        hòa Nhân dân Trung Hoa","id":"http://vocab.getty.edu/tgn/term/1005741480-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"content":"An
+        tSín","id":"http://vocab.getty.edu/tgn/term/1005741475-ga","language":[{"_label":"Irish","id":"http://vocab.getty.edu/aat/300388467","type":"Language"}],"type":"Name"},{"content":"Cina","id":"http://vocab.getty.edu/tgn/term/1007260198-id","language":[{"_label":"Indonesian","id":"http://vocab.getty.edu/aat/300388460","type":"Language"}],"type":"Name"},{"content":"چین","id":"http://vocab.getty.edu/tgn/term/1007260222-ps","language":[{"_label":"Pashto","id":"http://vocab.getty.edu/aat/300389070","type":"Language"}],"type":"Name"},{"content":"中华人民共和国","id":"http://vocab.getty.edu/tgn/term/1007260178-wuu","language":[{"_label":"Chinese,
+        Wu","id":"http://vocab.getty.edu/aat/300388133","type":"Language"}],"type":"Name"},{"content":"جمهورية
+        الصين الشعبية","id":"http://vocab.getty.edu/tgn/term/1005741567-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Trung
+        Hoa","id":"http://vocab.getty.edu/tgn/term/1005741632-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"content":"Кітай","id":"http://vocab.getty.edu/tgn/term/1005741580-be","language":[{"_label":"Belarusian","id":"http://vocab.getty.edu/aat/300387967","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260192-om","language":[{"_label":"Oromo","id":"http://vocab.getty.edu/aat/300389033","type":"Language"}],"type":"Name"},{"content":"Shine","id":"http://vocab.getty.edu/tgn/term/1005741631-lu","language":[{"_label":"Luba-Katanga","id":"http://vocab.getty.edu/aat/300443690","type":"Language"}],"type":"Name"},{"content":"Ĉinio","id":"http://vocab.getty.edu/tgn/term/1005741565-eo","language":[{"_label":"Esperanto","id":"http://vocab.getty.edu/aat/300388282","type":"Language"}],"type":"Name"},{"content":"Chung-hua
+        Jen-min Kung-ho-kuo","id":"http://vocab.getty.edu/tgn/term/1010143322","type":"Name"},{"content":"Sina","id":"http://vocab.getty.edu/tgn/term/1007260215-kg","language":[{"_label":"Kongo
+        (Congo)","id":"http://vocab.getty.edu/aat/300388623","type":"Language"}],"type":"Name"},{"content":"Cunghvaz
+        Yinzminz Gunghozgoz","id":"http://vocab.getty.edu/tgn/term/1005741595-za","language":[{"_label":"Zhuang","id":"http://vocab.getty.edu/aat/300443762","type":"Language"}],"type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1007260206-bs","language":[{"_label":"Bosnian","id":"http://vocab.getty.edu/aat/300388023","type":"Language"}],"type":"Name"},{"content":"כינע","id":"http://vocab.getty.edu/tgn/term/1005741541-yi","language":[{"_label":"Yiddish","id":"http://vocab.getty.edu/aat/300389602","type":"Language"}],"type":"Name"},{"content":"中国","id":"http://vocab.getty.edu/tgn/term/1007260201-ja","language":[{"_label":"Japanese","id":"http://vocab.getty.edu/aat/300388486","type":"Language"}],"type":"Name"},{"content":"චීනය","id":"http://vocab.getty.edu/tgn/term/1005741612-si","language":[{"_label":"Sinhala","id":"http://vocab.getty.edu/aat/300389279","type":"Language"}],"type":"Name"},{"content":"Volksrepubliek
+        van Sjina","id":"http://vocab.getty.edu/tgn/term/1005741510-af","language":[{"_label":"Afrikaans","id":"http://vocab.getty.edu/aat/300387782","type":"Language"}],"type":"Name"},{"content":"Sina","id":"http://vocab.getty.edu/tgn/term/1007260216-mg","language":[{"_label":"Malagasy","id":"http://vocab.getty.edu/aat/300388783","type":"Language"}],"type":"Name"},{"content":"Republikang
+        Popular sa Tsina","id":"http://vocab.getty.edu/tgn/term/1005741493-ceb","language":[{"_label":"Cebuano","id":"http://vocab.getty.edu/aat/300388076","type":"Language"}],"type":"Name"},{"content":"Китайска
+        народна република","id":"http://vocab.getty.edu/tgn/term/1005741529-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"Siin","id":"http://vocab.getty.edu/tgn/term/1005741621-ff","language":[{"_label":"Fulah","id":"http://vocab.getty.edu/aat/300443647","type":"Language"}],"type":"Name"},{"content":"Китай","id":"http://vocab.getty.edu/tgn/term/1007260180-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"Republica
+        Populara de China","id":"http://vocab.getty.edu/tgn/term/1005741547","type":"Name"},{"content":"Repubblica
+        Popolare Cinese","id":"http://vocab.getty.edu/tgn/term/1005741534-it","language":[{"_label":"Italian","id":"http://vocab.getty.edu/aat/300388474","type":"Language"}],"type":"Name"},{"content":"Hiina","id":"http://vocab.getty.edu/tgn/term/1005741500-et","language":[{"_label":"Estonian","id":"http://vocab.getty.edu/aat/300388283","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260182-de","language":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Language"}],"type":"Name"},{"content":"중국","id":"http://vocab.getty.edu/tgn/term/1005741469-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Кина","id":"http://vocab.getty.edu/tgn/term/1005741488-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"content":"People''s
+        Republic of China","id":"http://vocab.getty.edu/tgn/term/1010143323-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Kína","id":"http://vocab.getty.edu/tgn/term/1005741505-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"content":"Xina","id":"http://vocab.getty.edu/tgn/term/1005741498-ca","language":[{"_label":"Catalan","id":"http://vocab.getty.edu/aat/300388072","type":"Language"}],"type":"Name"},{"content":"Trung
+        Quốc","id":"http://vocab.getty.edu/tgn/term/1005741554-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"content":"Xina","id":"http://vocab.getty.edu/tgn/term/1007260220-nah","language":[{"_label":"Nahuatl","id":"http://vocab.getty.edu/aat/300388932","type":"Language"}],"type":"Name"},{"content":"ຈີນ","id":"http://vocab.getty.edu/tgn/term/1005741487-lo","language":[{"_label":"Lao","id":"http://vocab.getty.edu/aat/300388688","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260184-nl","language":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Language"}],"type":"Name"},{"content":"صين","id":"http://vocab.getty.edu/tgn/term/1005741544-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Kitai","id":"http://vocab.getty.edu/tgn/term/1005741511","type":"Name"},{"content":"Hiina
+        Rahvavabariik","id":"http://vocab.getty.edu/tgn/term/1005741589-et","language":[{"_label":"Estonian","id":"http://vocab.getty.edu/aat/300388283","type":"Language"}],"type":"Name"},{"content":"Alþýðulýðveldið
+        Kína","id":"http://vocab.getty.edu/tgn/term/1005741564-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"content":"Kína","id":"http://vocab.getty.edu/tgn/term/1007260213-hu","language":[{"_label":"Magyar
+        (Hungarian)","id":"http://vocab.getty.edu/aat/300388770","type":"Language"}],"type":"Name"},{"content":"République
+        populaire de Chine","id":"http://vocab.getty.edu/tgn/term/1010143326-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"content":"Zhongguo","id":"http://vocab.getty.edu/tgn/term/1010000159-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"চীন","id":"http://vocab.getty.edu/tgn/term/1005741522-as","language":[{"_label":"Assamese","id":"http://vocab.getty.edu/aat/300387878","type":"Language"}],"type":"Name"},{"content":"Gweriniaeth
+        Pobl Tsieina","id":"http://vocab.getty.edu/tgn/term/1005741601-cy","language":[{"_label":"Welsh","id":"http://vocab.getty.edu/aat/300389555","type":"Language"}],"type":"Name"},{"content":"ISO156","id":"http://vocab.getty.edu/tgn/term/1011156532","type":"Name"},{"content":"Народна
+        Република Кина","id":"http://vocab.getty.edu/tgn/term/1005741536-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260194-nd","language":[{"_label":"North
+        Ndebele","id":"http://vocab.getty.edu/aat/300443703","type":"Language"}],"type":"Name"},{"content":"Čínska
+        ľudová republika","id":"http://vocab.getty.edu/tgn/term/1005741563-sk","language":[{"_label":"Slovak","id":"http://vocab.getty.edu/aat/300389290","type":"Language"}],"type":"Name"},{"content":"چین","id":"http://vocab.getty.edu/tgn/term/1007260223-ur","language":[{"_label":"Urdu","id":"http://vocab.getty.edu/aat/300389502","type":"Language"}],"type":"Name"},{"content":"Zhonghua","id":"http://vocab.getty.edu/tgn/term/1010184459-zh-Latn-pinyin","language":[{"_label":"Chinese
+        (transliterated Pinyin)","id":"http://vocab.getty.edu/aat/300388119","type":"Language"}],"type":"Name"},{"content":"Хятад
+        улс","id":"http://vocab.getty.edu/tgn/term/1005741520-mn","language":[{"_label":"Mongolian","id":"http://vocab.getty.edu/aat/300388900","type":"Language"}],"type":"Name"},{"content":"Čína","id":"http://vocab.getty.edu/tgn/term/1007260203-sk","language":[{"_label":"Slovak","id":"http://vocab.getty.edu/aat/300389290","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260188-ro","language":[{"_label":"Romanian","id":"http://vocab.getty.edu/aat/300389157","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260187-pt","language":[{"_label":"Portuguese","id":"http://vocab.getty.edu/aat/300389115","type":"Language"}],"type":"Name"},{"content":"中華人民共和国","id":"http://vocab.getty.edu/tgn/term/1005741602-ja","language":[{"_label":"Japanese","id":"http://vocab.getty.edu/aat/300388486","type":"Language"}],"type":"Name"},{"content":"རྒྱ་མི","id":"http://vocab.getty.edu/tgn/term/1005741559-dz","language":[{"_label":"Dzongkha","id":"http://vocab.getty.edu/aat/300388260","type":"Language"}],"type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1007260209-nn","language":[{"_label":"Norwegian
+        (Nynorsk)","id":"http://vocab.getty.edu/aat/300388992","type":"Language"}],"type":"Name"},{"content":"República
+        Popular da China","id":"http://vocab.getty.edu/tgn/term/1007260214-pt","language":[{"_label":"Portuguese","id":"http://vocab.getty.edu/aat/300389115","type":"Language"}],"type":"Name"},{"content":"Tsina","id":"http://vocab.getty.edu/tgn/term/1005741560-ilo","language":[{"_label":"Ilocano","id":"http://vocab.getty.edu/aat/300388456","type":"Language"}],"type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1007260212-no","language":[{"_label":"Norwegian","id":"http://vocab.getty.edu/aat/300443706","type":"Language"}],"type":"Name"},{"content":"الصين","id":"http://vocab.getty.edu/tgn/term/1005741499-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"中華人民共和國","id":"http://vocab.getty.edu/tgn/term/1005741548-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"சீன
+        மக்கள் குடியரசு","id":"http://vocab.getty.edu/tgn/term/1005741506-ta","language":[{"_label":"Tamil","id":"http://vocab.getty.edu/aat/300389365","type":"Language"}],"type":"Name"},{"content":"CHN","id":"http://vocab.getty.edu/tgn/term/1010143324","type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1007260208-da","language":[{"_label":"Danish","id":"http://vocab.getty.edu/aat/300388204","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260196-sw","language":[{"_label":"Swahili
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443741","type":"Language"}],"type":"Name"},{"content":"CH","id":"http://vocab.getty.edu/tgn/term/1011158064","type":"Name"},{"content":"Китайська
+        Народна Республіка","id":"http://vocab.getty.edu/tgn/term/1005741550-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"చైనా","id":"http://vocab.getty.edu/tgn/term/1005741573-te","language":[{"_label":"Telugu","id":"http://vocab.getty.edu/aat/300389389","type":"Language"}],"type":"Name"},{"content":"Republica
+        Popular de China","id":"http://vocab.getty.edu/tgn/term/1005741492-ia","language":[{"_label":"Interlingua
+        (International Auxiliary Language Association)","id":"http://vocab.getty.edu/aat/300443816","type":"Language"}],"type":"Name"},{"content":"चीन","id":"http://vocab.getty.edu/tgn/term/1007260224-mr","language":[{"_label":"Marathi","id":"http://vocab.getty.edu/aat/300388821","type":"Language"}],"type":"Name"},{"content":"Кина","id":"http://vocab.getty.edu/tgn/term/1007260226-mk","language":[{"_label":"Macedonian","id":"http://vocab.getty.edu/aat/300388760","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260185-gl","language":[{"_label":"Galician","id":"http://vocab.getty.edu/aat/300388327","type":"Language"}],"type":"Name"},{"content":"People’s
+        Republic of China","id":"http://vocab.getty.edu/tgn/term/1005741509-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Zhonghua
+        Renmin Gongheguo","id":"http://vocab.getty.edu/tgn/term/1007260199-zh-Latn-pinyin-x-notone","language":[{"_label":"Chinese
+        (transliterated Pinyin without tones)","id":"http://vocab.getty.edu/aat/300388118","type":"Language"}],"type":"Name"},{"content":"Ċina","id":"http://vocab.getty.edu/tgn/term/1005741551-mt","language":[{"_label":"Maltese","id":"http://vocab.getty.edu/aat/300388796","type":"Language"}],"type":"Name"},{"content":"Populala
+        Republiko di Chinia","id":"http://vocab.getty.edu/tgn/term/1005741578-io","language":[{"_label":"Ido","id":"http://vocab.getty.edu/aat/300443815","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260186","type":"Name"},{"content":"Folkerepublikken
+        Kina","id":"http://vocab.getty.edu/tgn/term/1005741538-da","language":[{"_label":"Danish","id":"http://vocab.getty.edu/aat/300388204","type":"Language"}],"type":"Name"},{"content":"ಚೀನ","id":"http://vocab.getty.edu/tgn/term/1005741585-kn","language":[{"_label":"Kannada","id":"http://vocab.getty.edu/aat/300388538","type":"Language"}],"type":"Name"},{"content":"Volleksrepublik
+        China","id":"http://vocab.getty.edu/tgn/term/1005741516-lb","language":[{"_label":"Luxembourgeois","id":"http://vocab.getty.edu/aat/300388709","type":"Language"}],"type":"Name"},{"content":"Txinako
+        Herri Errepublika","id":"http://vocab.getty.edu/tgn/term/1005741542-eu","language":[{"_label":"Basque","id":"http://vocab.getty.edu/aat/300387955","type":"Language"}],"type":"Name"},{"content":"Sinɛ","id":"http://vocab.getty.edu/tgn/term/1005741626-ln","language":[{"_label":"Lingala","id":"http://vocab.getty.edu/aat/300388719","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260195-sn","language":[{"_label":"Shona","id":"http://vocab.getty.edu/aat/300443735","type":"Language"}],"type":"Name"},{"content":"Zhonghua
+        Renmin Gonghe Guo","id":"http://vocab.getty.edu/tgn/term/1010184458","type":"Name"},{"content":"Volksrepubliek
+        China","id":"http://vocab.getty.edu/tgn/term/1007260219-nl","language":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Language"}],"type":"Name"},{"content":"Sina","id":"http://vocab.getty.edu/tgn/term/1007260217-fy","language":[{"_label":"Western
+        Frisian","id":"http://vocab.getty.edu/aat/300443644","type":"Language"}],"type":"Name"},{"content":"Kiina","id":"http://vocab.getty.edu/tgn/term/1005741497-fi","language":[{"_label":"Finnish","id":"http://vocab.getty.edu/aat/300388299","type":"Language"}],"type":"Name"},{"content":"中华人民共和国","id":"http://vocab.getty.edu/tgn/term/1002193463-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"Caina","id":"http://vocab.getty.edu/tgn/term/1005741613-ki","language":[{"_label":"Kikuyu","id":"http://vocab.getty.edu/aat/300443672","type":"Language"}],"type":"Name"},{"content":"ಚೀನಾ","id":"http://vocab.getty.edu/tgn/term/1005741599-kn","language":[{"_label":"Kannada","id":"http://vocab.getty.edu/aat/300388538","type":"Language"}],"type":"Name"},{"content":"ჩინეთი","id":"http://vocab.getty.edu/tgn/term/1005741479-ka","language":[{"_label":"Georgian","id":"http://vocab.getty.edu/aat/300388343","type":"Language"}],"type":"Name"},{"content":"Ĉinujo","id":"http://vocab.getty.edu/tgn/term/1005741518-eo","language":[{"_label":"Esperanto","id":"http://vocab.getty.edu/aat/300388282","type":"Language"}],"type":"Name"},{"content":"चीन","id":"http://vocab.getty.edu/tgn/term/1007260225-ne","language":[{"_label":"Nepali","id":"http://vocab.getty.edu/aat/300443704","type":"Language"}],"type":"Name"},{"content":"Ĉina
+        Popola Respubliko","id":"http://vocab.getty.edu/tgn/term/1005741496-eo","language":[{"_label":"Esperanto","id":"http://vocab.getty.edu/aat/300388282","type":"Language"}],"type":"Name"},{"content":"Haina","id":"http://vocab.getty.edu/tgn/term/1005741474-mi","language":[{"_label":"Maori","id":"http://vocab.getty.edu/aat/300388818","type":"Language"}],"type":"Name"},{"content":"Cina","id":"http://vocab.getty.edu/tgn/term/1010143327-it","language":[{"_label":"Italian","id":"http://vocab.getty.edu/aat/300388474","type":"Language"}],"type":"Name"},{"content":"Chinese","id":"http://vocab.getty.edu/tgn/term/1011159329-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Txina","id":"http://vocab.getty.edu/tgn/term/1005741549-eu","language":[{"_label":"Basque","id":"http://vocab.getty.edu/aat/300387955","type":"Language"}],"type":"Name"},{"content":"Shîna","id":"http://vocab.getty.edu/tgn/term/1005741644-sg","language":[{"_label":"Sangho","id":"http://vocab.getty.edu/aat/300389203","type":"Language"}],"type":"Name"},{"content":"Китай","id":"http://vocab.getty.edu/tgn/term/1007260179-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"Kinë","id":"http://vocab.getty.edu/tgn/term/1005741594-sq","language":[{"_label":"Albanian","id":"http://vocab.getty.edu/aat/300387803","type":"Language"}],"type":"Name"},{"content":"Ubushinwa","id":"http://vocab.getty.edu/tgn/term/1005741643-rn","language":[{"_label":"Rundi","id":"http://vocab.getty.edu/aat/300389166","type":"Language"}],"type":"Name"},{"content":"Maldang
+        Republika ning Tsina","id":"http://vocab.getty.edu/tgn/term/1005741566-pam","language":[{"_label":"Pampanga","id":"http://vocab.getty.edu/aat/300443714","type":"Language"}],"type":"Name"},{"content":"Republik
+        Rakyat China","id":"http://vocab.getty.edu/tgn/term/1005741530-ms","language":[{"_label":"Malay
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443701","type":"Language"}],"type":"Name"},{"content":"Volksrepublik
+        China","id":"http://vocab.getty.edu/tgn/term/1005741507-de","language":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Language"}],"type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1005741504-fo","language":[{"_label":"Faroese","id":"http://vocab.getty.edu/aat/300388293","type":"Language"}],"type":"Name"},{"content":"Chaina","id":"http://vocab.getty.edu/tgn/term/1005741618-ig","language":[{"_label":"Igbo","id":"http://vocab.getty.edu/aat/300388453","type":"Language"}],"type":"Name"},{"content":"중화인민공화국","id":"http://vocab.getty.edu/tgn/term/1005741546-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Tseina","id":"http://vocab.getty.edu/tgn/term/1005741468-cy","language":[{"_label":"Welsh","id":"http://vocab.getty.edu/aat/300389555","type":"Language"}],"type":"Name"},{"content":"Tsaina
+        nutome","id":"http://vocab.getty.edu/tgn/term/1005741616-ee","language":[{"_label":"Ewe","id":"http://vocab.getty.edu/aat/300388287","type":"Language"}],"type":"Name"},{"content":"Cīna","id":"http://vocab.getty.edu/tgn/term/1005741556-ang","language":[{"_label":"Old
+        English","id":"http://vocab.getty.edu/aat/300387838","type":"Language"}],"type":"Name"},{"content":"Republica
+        Populară Chineză","id":"http://vocab.getty.edu/tgn/term/1005741571-ro","language":[{"_label":"Romanian","id":"http://vocab.getty.edu/aat/300389157","type":"Language"}],"type":"Name"},{"content":"चीन","id":"http://vocab.getty.edu/tgn/term/1005741471-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"Китай
+        Халăх Республики","id":"http://vocab.getty.edu/tgn/term/1005741537-cv","language":[{"_label":"Chuvash","id":"http://vocab.getty.edu/aat/300388162","type":"Language"}],"type":"Name"},{"content":"Čínská
+        lidová republika","id":"http://vocab.getty.edu/tgn/term/1005741476-cs","language":[{"_label":"Czech","id":"http://vocab.getty.edu/aat/300388191","type":"Language"}],"type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1007260211-kl","language":[{"_label":"Greenlandic","id":"http://vocab.getty.edu/aat/300388363","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000111#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"China","id":"http://vocab.getty.edu/tgn/term/1007260189-rm","language":[{"_label":"Romansch","id":"http://vocab.getty.edu/aat/300389162","type":"Language"}],"type":"Name"},{"content":"جۇڭخۇا
+        خەلق جۇمھۇرىيىتى","id":"http://vocab.getty.edu/tgn/term/1005741598-ug","language":[{"_label":"Uyghur","id":"http://vocab.getty.edu/aat/300389509","type":"Language"}],"type":"Name"},{"content":"တရုတ်","id":"http://vocab.getty.edu/tgn/term/1005741647-my","language":[{"_label":"Burmese","id":"http://vocab.getty.edu/aat/300388042","type":"Language"}],"type":"Name"},{"content":"סין","id":"http://vocab.getty.edu/tgn/term/1005697698-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"Volksrepubliek
+        China","id":"http://vocab.getty.edu/tgn/term/1005741584-nds","language":[{"_label":"Low
+        German","id":"http://vocab.getty.edu/aat/300388737","type":"Language"}],"type":"Name"},{"content":"Ol
+        Manmeri Ripablik bilong Saina","id":"http://vocab.getty.edu/tgn/term/1005741526-tpi","language":[{"_label":"Tok
+        Pisin (Neomelanesian)","id":"http://vocab.getty.edu/aat/300389425","type":"Language"}],"type":"Name"},{"content":"Hytaý
+        Halk Respublikasy","id":"http://vocab.getty.edu/tgn/term/1005741562-tk","language":[{"_label":"Turkmen","id":"http://vocab.getty.edu/aat/300389473","type":"Language"}],"type":"Name"},{"content":"Kyaena","id":"http://vocab.getty.edu/tgn/term/1005741623-ak","language":[{"_label":"Akan","id":"http://vocab.getty.edu/aat/300387794","type":"Language"}],"type":"Name"},{"content":"República
+        Popular da China","id":"http://vocab.getty.edu/tgn/term/1005741528-gl","language":[{"_label":"Galician","id":"http://vocab.getty.edu/aat/300388327","type":"Language"}],"type":"Name"},{"content":"Chunwa","id":"http://vocab.getty.edu/tgn/term/1005741557-qu","language":[{"_label":"Quechuan","id":"http://vocab.getty.edu/aat/300443719","type":"Language"}],"type":"Name"},{"content":"Narodna
+        Republika Kina","id":"http://vocab.getty.edu/tgn/term/1005741494-bs","language":[{"_label":"Bosnian","id":"http://vocab.getty.edu/aat/300388023","type":"Language"}],"type":"Name"},{"content":"Λαϊκή
+        Δημοκρατία της Κίνας","id":"http://vocab.getty.edu/tgn/term/1005741533-el","language":[{"_label":"Greek","id":"http://vocab.getty.edu/aat/300388361","type":"Language"}],"type":"Name"},{"content":"Народна
+        република Кина","id":"http://vocab.getty.edu/tgn/term/1005741561-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"content":"Caina,
+        Sin","id":"http://vocab.getty.edu/tgn/term/1005741635-ha","language":[{"_label":"Hausa","id":"http://vocab.getty.edu/aat/300388399","type":"Language"}],"type":"Name"},{"content":"চীন","id":"http://vocab.getty.edu/tgn/term/1007260227-bn","language":[{"_label":"Bengali","id":"http://vocab.getty.edu/aat/300387971","type":"Language"}],"type":"Name"},{"content":"Republik
+        Rakyat Tiongkok","id":"http://vocab.getty.edu/tgn/term/1005741519-id","language":[{"_label":"Indonesian","id":"http://vocab.getty.edu/aat/300388460","type":"Language"}],"type":"Name"},{"content":"Siniwajamana","id":"http://vocab.getty.edu/tgn/term/1005741634-bm","language":[{"_label":"Bambara","id":"http://vocab.getty.edu/aat/300387937","type":"Language"}],"type":"Name"},{"content":"República
+        Popular China","id":"http://vocab.getty.edu/tgn/term/1007260200-ast","language":[{"_label":"Asturian","id":"http://vocab.getty.edu/aat/300387882","type":"Language"}],"type":"Name"},{"content":"ቻይና","id":"http://vocab.getty.edu/tgn/term/1005741603-am","language":[{"_label":"Amharic","id":"http://vocab.getty.edu/aat/300387824","type":"Language"}],"type":"Name"},{"content":"Shiinaha","id":"http://vocab.getty.edu/tgn/term/1005741467-so","language":[{"_label":"Somali","id":"http://vocab.getty.edu/aat/300389295","type":"Language"}],"type":"Name"},{"content":"Kiinan
+        kansantasavalta","id":"http://vocab.getty.edu/tgn/term/1005741482-fi","language":[{"_label":"Finnish","id":"http://vocab.getty.edu/aat/300388299","type":"Language"}],"type":"Name"},{"content":"Cayina","id":"http://vocab.getty.edu/tgn/term/1005741625-lg","language":[{"_label":"Ganda","id":"http://vocab.getty.edu/aat/300388333","type":"Language"}],"type":"Name"},{"content":"ଚିନ୍","id":"http://vocab.getty.edu/tgn/term/1005741642-or","language":[{"_label":"Odia","id":"http://vocab.getty.edu/aat/300389030","type":"Language"}],"type":"Name"},{"content":"Sjina","id":"http://vocab.getty.edu/tgn/term/1005741503-af","language":[{"_label":"Afrikaans","id":"http://vocab.getty.edu/aat/300387782","type":"Language"}],"type":"Name"},{"content":"Kinija","id":"http://vocab.getty.edu/tgn/term/1005741501-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"ประเทศจีน","id":"http://vocab.getty.edu/tgn/term/1005741590-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"content":"Κίνα","id":"http://vocab.getty.edu/tgn/term/1005741513-el","language":[{"_label":"Greek","id":"http://vocab.getty.edu/aat/300388361","type":"Language"}],"type":"Name"},{"content":"རྒྱ་ནག","id":"http://vocab.getty.edu/tgn/term/1005741617-bo","language":[{"_label":"Tibetan","id":"http://vocab.getty.edu/aat/300389410","type":"Language"}],"type":"Name"},{"content":"Китай","id":"http://vocab.getty.edu/tgn/term/1007260181-os","language":[{"_label":"Ossetian/Ossetic","id":"http://vocab.getty.edu/aat/300443712","type":"Language"}],"type":"Name"},{"content":"ᏓᎶᏂᎨᏍᏛ","id":"http://vocab.getty.edu/tgn/term/1005741583-chr","language":[{"_label":"Cherokee","id":"http://vocab.getty.edu/aat/300388097","type":"Language"}],"type":"Name"},{"content":"ចិន","id":"http://vocab.getty.edu/tgn/term/1005741472-km","language":[{"_label":"Khmer","id":"http://vocab.getty.edu/aat/300388591","type":"Language"}],"type":"Name"},{"content":"Res
+        publica popularis Sinarum","id":"http://vocab.getty.edu/tgn/term/1005741569-la","language":[{"_label":"Latin","id":"http://vocab.getty.edu/aat/300388693","type":"Language"}],"type":"Name"},{"content":"Չինաստան","id":"http://vocab.getty.edu/tgn/term/1005741588-hy","language":[{"_label":"Armenian","id":"http://vocab.getty.edu/aat/300387870","type":"Language"}],"type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1007260210-sv","language":[{"_label":"Swedish","id":"http://vocab.getty.edu/aat/300389336","type":"Language"}],"type":"Name"},{"content":"ચીન","id":"http://vocab.getty.edu/tgn/term/1005741524-gu","language":[{"_label":"Gujarati","id":"http://vocab.getty.edu/aat/300388371","type":"Language"}],"type":"Name"},{"content":"Sina","id":"http://vocab.getty.edu/tgn/term/1005741502-br","language":[{"_label":"Breton","id":"http://vocab.getty.edu/aat/300388025","type":"Language"}],"type":"Name"},{"content":"Čína","id":"http://vocab.getty.edu/tgn/term/1005741553-cs","language":[{"_label":"Czech","id":"http://vocab.getty.edu/aat/300388191","type":"Language"}],"type":"Name"},{"content":"Китайская
+        Народная Республика","id":"http://vocab.getty.edu/tgn/term/1002193465-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"content":"Çin
+        Halk Cumhuriyeti","id":"http://vocab.getty.edu/tgn/term/1005741574-tr","language":[{"_label":"Turkish","id":"http://vocab.getty.edu/aat/300389470","type":"Language"}],"type":"Name"},{"content":"Хитой","id":"http://vocab.getty.edu/tgn/term/1005741591-uz","language":[{"_label":"Uzbek","id":"http://vocab.getty.edu/aat/300389510","type":"Language"}],"type":"Name"},{"content":"چین","id":"http://vocab.getty.edu/tgn/term/1007260221-ku","language":[{"_label":"Kurdish","id":"http://vocab.getty.edu/aat/300388656","type":"Language"}],"type":"Name"},{"content":"Orílẹ́ède
+        ṣáínà","id":"http://vocab.getty.edu/tgn/term/1005741606-yo","language":[{"_label":"Yoruba","id":"http://vocab.getty.edu/aat/300389608","type":"Language"}],"type":"Name"},{"content":"Chyna","id":"http://vocab.getty.edu/tgn/term/1005741579-nl","language":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Language"}],"type":"Name"},{"content":"Folkerepublikken
+        Kina","id":"http://vocab.getty.edu/tgn/term/1007260204-nn","language":[{"_label":"Norwegian
+        (Nynorsk)","id":"http://vocab.getty.edu/aat/300388992","type":"Language"}],"type":"Name"},{"content":"jugygue","id":"http://vocab.getty.edu/tgn/term/1005741490","type":"Name"},{"content":"República
+        Popular China","id":"http://vocab.getty.edu/tgn/term/1002193468-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"content":"Kitajska","id":"http://vocab.getty.edu/tgn/term/1005741512-sl","language":[{"_label":"Slovene","id":"http://vocab.getty.edu/aat/300389291","type":"Language"}],"type":"Name"},{"content":"Kina","id":"http://vocab.getty.edu/tgn/term/1007260205-hr","language":[{"_label":"Croatian","id":"http://vocab.getty.edu/aat/300388185","type":"Language"}],"type":"Name"},{"content":"ꍏꇩ","id":"http://vocab.getty.edu/tgn/term/1005741611","type":"Name"},{"content":"Çin","id":"http://vocab.getty.edu/tgn/term/1007260202-tr","language":[{"_label":"Turkish","id":"http://vocab.getty.edu/aat/300389470","type":"Language"}],"type":"Name"},{"content":"הרפובליקה
+        העממית של סין","id":"http://vocab.getty.edu/tgn/term/1005741582-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"i-China","id":"http://vocab.getty.edu/tgn/term/1005741641-zu","language":[{"_label":"Zulu","id":"http://vocab.getty.edu/aat/300389637","type":"Language"}],"type":"Name"},{"content":"Kiinná","id":"http://vocab.getty.edu/tgn/term/1005741608","type":"Name"},{"content":"சீனா","id":"http://vocab.getty.edu/tgn/term/1005741605-ta","language":[{"_label":"Tamil","id":"http://vocab.getty.edu/aat/300389365","type":"Language"}],"type":"Name"},{"content":"Chung-hua
+        Jen-min-kung-ho-kuo","id":"http://vocab.getty.edu/tgn/term/1005646736-zh-Latn","language":[{"_label":"Chinese
+        (transliterated)","id":"http://vocab.getty.edu/aat/300388122","type":"Language"}],"type":"Name"},{"content":"Çin","id":"http://vocab.getty.edu/tgn/term/1005741486-az","language":[{"_label":"Azerbaijani","id":"http://vocab.getty.edu/aat/300387903","type":"Language"}],"type":"Name"},{"content":"ቻይና","id":"http://vocab.getty.edu/tgn/term/1007260228-ti","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"content":"CN","id":"http://vocab.getty.edu/tgn/term/1011156531","type":"Name"},{"content":"República
+        Popular de la Xina","id":"http://vocab.getty.edu/tgn/term/1005741484-ca","language":[{"_label":"Catalan","id":"http://vocab.getty.edu/aat/300388072","type":"Language"}],"type":"Name"},{"content":"จีน","id":"http://vocab.getty.edu/tgn/term/1005741473-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"content":"چین","id":"http://vocab.getty.edu/tgn/term/1005741465-fa","language":[{"_label":"Persian-Farsi","id":"http://vocab.getty.edu/aat/300389087","type":"Language"}],"type":"Name"},{"content":"Tsina","id":"http://vocab.getty.edu/tgn/term/1007260218-tl","language":[{"_label":"Tagalog","id":"http://vocab.getty.edu/aat/300389344","type":"Language"}],"type":"Name"},{"content":"Chinne","id":"http://vocab.getty.edu/tgn/term/1005741483","type":"Name"}],"part_of":[{"_label":"Asia","classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/1000004","type":"Place"},{"_label":"East
+        Asia","id":"http://vocab.getty.edu/tgn/7031110","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Modern
+        single-party people’s republic with one legislative house. It is the largest
+        of all Asian countries and has the largest population of any country in the
+        world. Occupying nearly the entire East Asian landmass, it occupies approximately
+        one-fourteenth of the land area of Earth. Official language is Mandarin Chinese,
+        though standard Chinese, Yue, Wu, Minbei, Minnan, Xiang, Gan, Hakka and minority
+        languages are also spoken; Pinyin is official romanized form of writing.","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:24:15 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20%3Fancestor%20%3Flabel%20%3Flabel_en%20%3Ftype%20%3Fparent%20WHERE%20%7B%0A%20%20tgn%3A7002066%20crm%3AP89_falls_within%2B%20%3Fancestor%20.%0A%20%20%3Fancestor%20rdfs%3Alabel%20%3Flabel%20%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20%3Ftype%20crm%3AP2_has_type%20aat%3A300435109%20.%0A%20%20OPTIONAL%20%7B%20%3Fancestor%20crm%3AP89_falls_within%20%3Fparent%20%7D%0A%20%20OPTIONAL%20%7B%0A%20%20%20%20%3Fancestor%20crm%3AP1_is_identified_by%20%3Fname%20.%0A%20%20%20%20%3Fname%20crm%3AP72_has_language%20aat%3A300388277%20%3B%0A%20%20%20%20%20%20%20%20%20%20crm%3AP140i_was_attributed_by%20%3Fassignment%20%3B%0A%20%20%20%20%20%20%20%20%20%20crm%3AP190_has_symbolic_content%20%3Flabel_en%0A%20%20%7D%0A%7D%20LIMIT%20500%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:33:36 GMT
+      X-Amzn-Requestid:
+      - 44d12b77-5f50-344e-df3a-f5cba479ca9e
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '12796'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '85'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["ancestor","label","label_en","type","parent"]},"results":{"bindings":[{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label":{"type":"literal","value":"World"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387575"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label_en":{"type":"literal","value":"World"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label":{"type":"literal","value":"World"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386699"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label_en":{"type":"literal","value":"World"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7031110"},"label":{"type":"literal","value":"East
+        Asia"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300182722"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label_en":{"type":"literal","value":"East
+        Asia"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7031110"},"label":{"type":"literal","value":"East
+        Asia"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387346"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label_en":{"type":"literal","value":"East
+        Asia"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label":{"type":"literal","value":"Top
+        of the TGN hierarchy"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386699"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label":{"type":"literal","value":"Top
+        of the TGN hierarchy"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387516"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1001290"},"label":{"type":"literal","value":"Heilongjiang"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387064"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label_en":{"type":"literal","value":"Heilongjiang"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1001290"},"label":{"type":"literal","value":"Heilongjiang"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300000774"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label_en":{"type":"literal","value":"Heilongjiang"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1001290"},"label":{"type":"literal","value":"Heilongjiang"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387064"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7016767"},"label_en":{"type":"literal","value":"Heilongjiang"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1001290"},"label":{"type":"literal","value":"Heilongjiang"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300000774"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7016767"},"label_en":{"type":"literal","value":"Heilongjiang"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128214"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387356"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387053"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300179493"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128207"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128214"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7031110"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387356"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7031110"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7031110"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387053"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7031110"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300179493"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7031110"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label":{"type":"literal","value":"Zhongguo"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128207"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7031110"},"label_en":{"type":"literal","value":"China"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label":{"type":"literal","value":"Asia"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128176"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Asia"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000004"},"label":{"type":"literal","value":"Asia"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387105"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Asia"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7016767"},"label":{"type":"literal","value":"Manchow"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300182722"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label_en":{"type":"literal","value":"Manchuria"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7016767"},"label":{"type":"literal","value":"Manchow"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387346"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000111"},"label_en":{"type":"literal","value":"Manchuria"}}]}}'
+  recorded_at: Tue, 08 Dec 2026 18:33:36 GMT
+recorded_with: VCR 6.4.1

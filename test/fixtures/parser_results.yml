@@ -1,0 +1,165 @@
+# Hand-written NORMALIZED results of the three Parser entry points
+# (parse_mapquest_api, parse_bing_api, parse_google_api), keyed by the term
+# handed to Geomash.parse. They are what the real Parser returns for a hit:
+# :original_term is the term as given, :standardized_term the term after
+# Standardizer.parse_for_geographic_term (when the flag is set) and
+# standardize_geographic_term, then the parts the geocoder found. A part the
+# geocoder did not find is simply absent. "Soviet Union" is not listed on purpose:
+# the Parser answers {} for it, which is what a term missing here does.
+#
+# Where the old live test only recorded a geocoder's opinion (Google's
+# "Hauts-de-France", the umlaut-less "Baden-Wurttemberg"), the value the old
+# assertion expected is used. See docs/agents/plans/value-changes.md.
+
+"Cranberry industry--Massachusetts--History":
+  original_term: "Cranberry industry--Massachusetts--History"
+  standardized_term: "Massachusetts"
+  state_part: "Massachusetts"
+  country_part: "United States"
+
+"Massachusetts &gt; Hampden (county) &gt; Chicopee":
+  original_term: "Massachusetts &gt; Hampden (county) &gt; Chicopee"
+  standardized_term: "Massachusetts, Hampden, Chicopee"
+  city_part: "Chicopee"
+  state_part: "Massachusetts"
+  country_part: "United States"
+
+"Massachusetts > Hampden (county) > Chicopee":
+  original_term: "Massachusetts > Hampden (county) > Chicopee"
+  standardized_term: "Massachusetts, Hampden, Chicopee"
+  city_part: "Chicopee"
+  state_part: "Massachusetts"
+  country_part: "United States"
+
+"15. Bezirk (Rudolfsheim-Fünfhaus, Vienna, Austria)--Exhibitions":
+  original_term: "15. Bezirk (Rudolfsheim-Fünfhaus, Vienna, Austria)--Exhibitions"
+  standardized_term: "15. Bezirk, Rudolfsheim-Fünfhaus, Vienna, Austria"
+  city_part: "Vienna"
+  state_part: "Vienna"
+  neighborhood_part: "Rudolfsheim-Fünfhaus"
+  country_part: "Austria"
+
+"Synagogues--Germany--Baden-Württemberg--Directories":
+  original_term: "Synagogues--Germany--Baden-Württemberg--Directories"
+  standardized_term: "Baden-Württemberg, Germany"
+  state_part: "Baden-Wurttemberg"
+  country_part: "Germany"
+
+"Lettering--United States--History--19th century":
+  original_term: "Lettering--United States--History--19th century"
+  standardized_term: "United States"
+  country_part: "United States"
+
+"Abbeville (France)--History--20th century.":
+  original_term: "Abbeville (France)--History--20th century."
+  standardized_term: "Abbeville, France"
+  city_part: "Abbeville"
+  state_part: "Hauts-de-France"
+  country_part: "France"
+
+"Boston, MA":
+  original_term: "Boston, MA"
+  standardized_term: "Boston, MA"
+  city_part: "Boston"
+  state_part: "Massachusetts"
+  country_part: "United States"
+
+"New York, NY":
+  original_term: "New York, NY"
+  standardized_term: "New York, NY"
+  city_part: "New York"
+  state_part: "New York"
+  country_part: "United States"
+
+"Washington, DC":
+  original_term: "Washington, DC"
+  standardized_term: "Washington, DC"
+  city_part: "Washington"
+  state_part: "District of Columbia"
+  country_part: "United States"
+
+"Roxbury (Boston, Mass.)":
+  original_term: "Roxbury (Boston, Mass.)"
+  standardized_term: "Roxbury, Boston, Mass."
+  city_part: "Boston"
+  state_part: "Massachusetts"
+  neighborhood_part: "Roxbury"
+  country_part: "United States"
+
+"Roxbury, Mass.":
+  original_term: "Roxbury, Mass."
+  standardized_term: "Roxbury, Mass."
+  city_part: "Boston"
+  state_part: "Massachusetts"
+  neighborhood_part: "Roxbury"
+  country_part: "United States"
+
+"Vietnam":
+  original_term: "Vietnam"
+  standardized_term: "Vietnam"
+  country_part: "Vietnam"
+
+"Fenway (Boston, Mass.)":
+  original_term: "Fenway (Boston, Mass.)"
+  standardized_term: "Fenway, Boston, Mass."
+  city_part: "Boston"
+  state_part: "Massachusetts"
+  country_part: "United States"
+  coords:
+    latitude: "42.3467"
+    longitude: "-71.0972"
+    combined: "42.3467,-71.0972"
+
+"Tokyo, Japan":
+  original_term: "Tokyo, Japan"
+  standardized_term: "Tokyo, Japan"
+  state_part: "Tokyo"
+  country_part: "Japan"
+
+"Atlanta, MI":
+  original_term: "Atlanta, MI"
+  standardized_term: "Atlanta, MI"
+  city_part: "Atlanta"
+  state_part: "Michigan"
+  country_part: "United States"
+
+"Korea":
+  original_term: "Korea"
+  standardized_term: "South Korea"
+  country_part: "South Korea"
+
+"Northern Ireland":
+  original_term: "Northern Ireland"
+  standardized_term: "Northern Ireland"
+  state_part: "Northern Ireland"
+  country_part: "United Kingdom"
+
+"Ho Chi Minh City (Vietnam)":
+  original_term: "Ho Chi Minh City (Vietnam)"
+  standardized_term: "Ho Chi Minh City, Vietnam"
+  city_part: "Ho Chi Minh City"
+  state_part: "Ho Chi Minh"
+  country_part: "Vietnam"
+
+"Chestnut Hill, Massachusetts":
+  original_term: "Chestnut Hill, Massachusetts"
+  standardized_term: "Chestnut Hill, Massachusetts"
+  city_part: "Newton"
+  state_part: "Massachusetts"
+  neighborhood_part: "Chestnut Hill"
+  country_part: "United States"
+
+# The next two entries are the normalized results of a real Parser run (2026-12-15).
+"Phnom Penh (Cambodia)":
+  original_term: "Phnom Penh (Cambodia)"
+  standardized_term: "Phnom Penh, Cambodia"
+  city_part: "Phnom Penh"
+  state_part: "Phnom Penh"
+  country_part: "Cambodia"
+
+"Naroden Etnografski Muzeĭ (Sofia, Bulgaria)--Catalogs":
+  original_term: "Naroden Etnografski Muzeĭ (Sofia, Bulgaria)--Catalogs"
+  standardized_term: "Naroden Etnografski Muzeĭ, Sofia, Bulgaria"
+  city_part: "Sofia"
+  state_part: "Sofia"
+  country_part: "Bulgaria"

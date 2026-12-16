@@ -1,0 +1,83 @@
+inherit_from: .rubocop_todo.yml
+
+# Per-cop Exclude lists here add to those in the todo instead of replacing them.
+inherit_mode:
+  merge:
+    - Exclude
+
+plugins:
+  - rubocop-performance
+  - rubocop-minitest
+  - rubocop-rake
+
+AllCops:
+  TargetRubyVersion: 3.4
+  NewCops: enable
+  Exclude:
+    - gemfiles/**/*
+    - test/internal/**/*
+    - vendor/**/*
+
+# Tests favour a few readable assertions per scenario over one assertion per test.
+Minitest/MultipleAssertions:
+  Enabled: false
+
+# Slightly relaxed size limits for lib code; tests (fixtures, stubs, scenarios) are exempt.
+Metrics/MethodLength:
+  Max: 15
+  Exclude:
+    - test/**/*
+Metrics/AbcSize:
+  Max: 21
+  Exclude:
+    - test/**/*
+Metrics/ClassLength:
+  Max: 130
+  Exclude:
+    - test/**/*
+Metrics/BlockLength:
+  Exclude:
+    - test/**/*
+    - '*.gemspec'
+Metrics/CyclomaticComplexity:
+  Max: 8
+  Exclude:
+    - test/**/*
+Metrics/PerceivedComplexity:
+  Exclude:
+    - test/**/*
+Metrics/ModuleLength:
+  Exclude:
+    - test/**/*
+Metrics/ParameterLists:
+  Max: 6
+  Exclude:
+    - test/**/*
+
+# Geomash::Cache.fetch(*parts) takes cache-key parts, not a Hash-style default value.
+Lint/UselessDefaultValueArgument:
+  AllowedReceivers:
+    - Cache
+    - Geomash::Cache
+
+# Tests assert exact booleans (assert_equal true/false); assert/refute would accept any truthy/falsey value.
+Minitest/AssertTruthy:
+  Enabled: false
+Minitest/RefuteFalse:
+  Enabled: false
+
+# Test names such as test_us_state_returns_depth_2 read better with the underscore.
+Naming/VariableNumber:
+  EnforcedStyle: snake_case
+
+# Development dependencies live in the gemspec (the Gemfile only has the gemspec line and debug).
+Gemspec/DevelopmentDependencies:
+  EnforcedStyle: gemspec
+
+# 3.3 is still supported; the `it` block parameter is Ruby 3.4+ syntax.
+Style/ItBlockParameter:
+  Enabled: false
+
+# TargetRubyVersion tracks the development Ruby (3.4); the gem still supports 3.3.
+Gemspec/RequiredRubyVersion:
+  Enabled: false

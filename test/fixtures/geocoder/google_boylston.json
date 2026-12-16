@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "address_components": [
+        { "long_name": "700", "short_name": "700", "types": ["street_number"] },
+        { "long_name": "Boylston Street", "short_name": "Boylston St", "types": ["route"] },
+        { "long_name": "Back Bay", "short_name": "Back Bay", "types": ["neighborhood", "political"] },
+        { "long_name": "Boston", "short_name": "Boston", "types": ["locality", "political"] },
+        { "long_name": "Suffolk County", "short_name": "Suffolk County", "types": ["administrative_area_level_2", "political"] },
+        { "long_name": "Massachusetts", "short_name": "MA", "types": ["administrative_area_level_1", "political"] },
+        { "long_name": "United States", "short_name": "US", "types": ["country", "political"] },
+        { "long_name": "02116", "short_name": "02116", "types": ["postal_code"] }
+      ],
+      "formatted_address": "700 Boylston St, Boston, MA 02116, USA",
+      "geometry": {
+        "location": { "lat": 42.3493722, "lng": -71.0780937 },
+        "location_type": "ROOFTOP",
+        "viewport": {
+          "northeast": { "lat": 42.3507211802915, "lng": -71.0767447197085 },
+          "southwest": { "lat": 42.3480232197085, "lng": -71.0794426802915 }
+        }
+      },
+      "place_id": "test-place-boylston",
+      "types": ["establishment", "library", "point_of_interest"]
+    }
+  ],
+  "status": "OK"
+}

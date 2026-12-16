@@ -1,301 +1,163 @@
 # frozen_string_literal: true
 
+require 'geomash/parser/coordinates'
+require 'geomash/parser/terms'
+require 'geomash/parser/bing'
+require 'geomash/parser/mapquest'
+require 'geomash/parser/google'
+
 module Geomash
+  # Geocodes a free-text place with Mapquest, Bing or Google and returns it as a
+  # normalized hash (:city_part, :state_part, :country_part, :street_part, :coords, ...).
   class Parser
-    def self.cache_enabled
-      return Geomash.config[:parser_cache_enabled] || false
-    end
+    UNSET_MAPQUEST_KEY = '<mapquest_key>'
+    UNSET_BING_KEY = '<bing_key>'
+    UNSET_GOOGLE_KEY = '<google_key>'
+    UNSET_GOOGLE_PREMIER = %w[key client channel].freeze
+    # A request that failed on the network is tried this often before giving up.
+    MAX_ATTEMPTS = 3
+    private_constant :UNSET_MAPQUEST_KEY, :UNSET_BING_KEY, :UNSET_GOOGLE_KEY, :UNSET_GOOGLE_PREMIER, :MAX_ATTEMPTS
 
-    def self.mapquest_key
-      Geomash.config[:mapquest_key] || '<mapquest_key>'
-    end
-
-    def self.bing_key
-      Geomash.config[:bing_key] || '<bing_key>'
-    end
-
-    def self.google_key
-      Geomash.config[:google_key] || '<google_key>'
-    end
-
-    def self.google_premier
-      Geomash.config[:google_premier] || ['key', 'client', 'channel']
-    end
-
-    def self.timeout
-      Geomash.config[:timeout]
-    end
-
-    # NOTE: Limited to only looking at United States places...
-    def self.parse_bing_api(term, parse_term_flag=false)
-      return_hash = {}
-      retry_count = 3
-
-      # Skip if no bing_key... possibly move this elsewhere?
-      return return_hash if self.bing_key == '<bing_key>'
-
-      return_hash[:original_term] = term
-
-      term = Geomash::Standardizer.parse_for_geographic_term(term) if parse_term_flag
-      term = Geomash::Standardizer.standardize_geographic_term(term)
-
-      return {} if term.blank?
-
-      return_hash[:standardized_term] = term
-
-      # Bing API does badly with parentheses...
-      return {} if term.match(/[\(\)]+/)
-
-      #Sometimes with building, city, state, bing is dumb and will only return state. Example: Boston Harbor, Boston, Mass.
-      #So if not a street address, pass to have google handle it for better results...
-      #Example of another bad record: South Street bridge, West Bridgewater, Mass. would give a place in Holyoke
-      return {} if term.split(',').length >= 3 && term.match(/\d/).blank? && term.downcase.match(/ave\.*,/).blank? && term.downcase.match(/avenue\.*,/).blank? && term.downcase.match(/street\.*,/).blank? && term.downcase.match(/st\.*,/).blank? && term.downcase.match(/road\.*,/).blank? && term.downcase.match(/rd\.*,/).blank?
-
-      ::Geocoder.configure(:lookup => :bing,:api_key => self.bing_key,:timeout => self.timeout, :always_raise => :all)
-
-      begin
-        bing_api_result = Geocoder.search(term)
-      rescue SocketError => e
-        Geocoder::Lookup.get(:bing).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        retry unless (retry_count -= 1).zero?
-      rescue Geocoder::OverQueryLimitError => e
-        Geocoder::Lookup.get(:bing).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        raise e
-      rescue Exception => e
-        Geocoder::Lookup.get(:bing).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        raise e
+    class << self
+      def cache_enabled
+        Geomash.config[:parser_cache_enabled] || false
       end
 
+      def mapquest_key
+        Geomash.config[:mapquest_key] || UNSET_MAPQUEST_KEY
+      end
 
-      #Use only for United States results... international results are inaccurate.
-      if bing_api_result.present? && bing_api_result.first.data["address"]["countryRegion"] == 'United States'
+      def bing_key
+        Geomash.config[:bing_key] || UNSET_BING_KEY
+      end
 
-        return {} if bing_api_result.first.data["entityType"] == 'Neighborhood'
-          #Doesn't return a city... Google handles this better.
+      def google_key
+        Geomash.config[:google_key] || UNSET_GOOGLE_KEY
+      end
 
-        if bing_api_result.first.data["address"]["addressLine"].present?
-          return_hash[:term_differs_from_tgn] = true
-          return_hash[:street_part] = bing_api_result.first.data["address"]["addressLine"]
-          return_hash[:coords] = {:latitude=>bing_api_result.first.data["geocodePoints"].first["coordinates"].first.to_s,
-                                       :longitude=>bing_api_result.first.data["geocodePoints"].first["coordinates"].last.to_s,
-                                       :combined=>bing_api_result.first.data["geocodePoints"].first["coordinates"].first.to_s + ',' + bing_api_result.first.data["geocodePoints"].first["coordinates"].last.to_s}
-        end
+      def google_premier
+        Geomash.config[:google_premier] || UNSET_GOOGLE_PREMIER
+      end
 
-        return_hash[:country_part] = bing_api_result.first.data["address"]["countryRegion"]
+      def timeout
+        Geomash.config[:timeout]
+      end
 
-        if return_hash[:country_part] == 'United States'
-          return_hash[:state_part] = Geomash::Constants::STATE_ABBR[bing_api_result.first.data["address"]["adminDistrict"]]
+      # The Geocoder lookup parse_google_api configures (see there).
+      def google_lookup_name
+        google_premier == UNSET_GOOGLE_PREMIER ? :google : :google_premier
+      end
+
+      # NOTE: Limited to only looking at United States places...
+      def parse_bing_api(term, parse_term_flag = false)
+        # Skip if no bing_key... possibly move this elsewhere?
+        return {} if bing_key == UNSET_BING_KEY
+
+        searched = Terms.prepare(term, parse_term_flag)
+        # Bing API does badly with parentheses...
+        return {} if searched.blank? || searched.match?(/[()]/) || Terms.google_only?(searched)
+
+        configure_geocoder(:bing, api_key: bing_key)
+        found = Bing.parts(geocode(:bing, searched))
+        found.empty? ? {} : { original_term: term, standardized_term: searched }.merge(found)
+      end
+
+      # Mapquest allows unlimited requests - start here?
+      # Deprecated: warns once per process, when a request is about to be made.
+      def parse_mapquest_api(term, parse_term_flag = false)
+        return {} if mapquest_key == UNSET_MAPQUEST_KEY
+
+        searched = Terms.prepare(term, parse_term_flag)
+        # Mapquest returns bad data for: Manchester, Mass.
+        return {} if searched.blank? || searched.include?('Manchester') || searched.include?('Atlanta, MI')
+        # Messed up with just neighborhoods. Example: Hyde Park (Boston, Mass.)
+        return {} if Terms.google_only?(searched)
+
+        Deprecation.warn_once(:mapquest, Deprecation::MAPQUEST)
+        configure_geocoder(:mapquest, api_key: mapquest_key)
+        found = Mapquest.parts(geocode(:mapquest, searched), searched)
+        found.empty? ? {} : { original_term: term, standardized_term: searched }.merge(found)
+      end
+
+      # Final fallback is google API. The best but we are limited to 2500 requests per day unless we pay the $10k a year premium account...
+      def parse_google_api(term, parse_term_flag = false)
+        searched = Terms.prepare(term, parse_term_flag)
+        # Soviet Union returns back a place in Kazakhstan
+        return {} if searched.blank? || searched == 'Soviet Union'
+
+        # FIXME: Handle just a plain 'Korea' better...
+        searched = searched.gsub('Korea', 'South Korea') if plain_korea?(searched)
+        configure_google
+        results = geocode(google_lookup_name, searched)
+        narrowed = Google.narrowed_term(results, searched)
+        results = ::Geocoder.search(narrowed) if narrowed
+
+        # FIXME: Google free API rate limit is 5 requests / 1 second now (used to be 10). Need a better way to handle this.
+        sleep(0.1)
+        { original_term: term, standardized_term: searched }.merge(Google.parts(results, searched))
+      end
+
+      private
+
+      def plain_korea?(term)
+        term.include?('Korea') && !term.include?('South') && !term.include?('North')
+      end
+
+      def configure_geocoder(lookup, **settings)
+        ::Geocoder.configure(lookup: lookup, timeout: timeout, always_raise: :all, **settings)
+      end
+
+      def configure_google
+        if google_premier != UNSET_GOOGLE_PREMIER
+          configure_geocoder(:google_premier, api_key: google_premier, use_https: true)
+        elsif google_key != UNSET_GOOGLE_KEY
+          configure_geocoder(:google, api_key: google_key, use_https: true)
         else
-          return_hash[:state_part] = bing_api_result.first.data["address"]["adminDistrict"]
+          configure_geocoder(:google, api_key: nil)
         end
-
-        return_hash[:city_part] = bing_api_result.first.data["address"]["locality"]
-      else
-        return {}
       end
 
-      #Only return if USA for now. International results often awful.
-      return_hash[:country_part] == 'United States' ? return_hash : {}
-    end
-
-    #Mapquest allows unlimited requests - start here?
-    def self.parse_mapquest_api(term, parse_term_flag=false)
-      return_hash = {}
-      retry_count = 3
-
-      #Skip if no bing_key... possibly move this elsewhere?
-      return return_hash if self.mapquest_key == '<mapquest_key>'
-
-      return_hash[:original_term] = term
-
-      term = Geomash::Standardizer.parse_for_geographic_term(term) if parse_term_flag
-      term = Geomash::Standardizer.standardize_geographic_term(term)
-
-      return {} if term.blank?
-
-      return_hash[:standardized_term] = term
-
-      #Mapquest returns bad data for: Manchester, Mass.
-      return {} if term.include?('Manchester') || term.include?('Atlanta, MI')
-
-      #Messed up with just neighborhoods. Example: Hyde Park (Boston, Mass.) or Hyde Park (Boston, Mass.)
-      #So if not a street address, pass to have google handle it for better results...
-      return {} if term.split(',').length >= 3 && term.match(/\d/).blank? && term.downcase.match(/ave\.*,/).blank? && term.downcase.match(/avenue\.*,/).blank? && term.downcase.match(/street\.*,/).blank? && term.downcase.match(/st\.*,/).blank? && term.downcase.match(/road\.*,/).blank? && term.downcase.match(/rd\.*,/).blank?
-
-      ::Geocoder.configure(:lookup => :mapquest,:api_key => self.mapquest_key,:timeout => self.timeout, :always_raise => :all)
-
-      begin
-        mapquest_api_result = Geocoder.search(term)
-      rescue SocketError => e
-        Geocoder::Lookup.get(:mapquest).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        retry unless (retry_count -= 1).zero?
-      rescue Geocoder::OverQueryLimitError => e
-        Geocoder::Lookup.get(:mapquest).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        raise e
-      rescue Exception => e
-        Geocoder::Lookup.get(:mapquest).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        raise e
-      end
-
-      #If this call returned a result...
-      if mapquest_api_result.present?
-
-        if mapquest_api_result.first.data["street"].present?
-          #return_hash[:term_differs_from_tgn] = true
-          return_hash[:street_part] = mapquest_api_result.first.data["street"]
-          return_hash[:coords] = {:latitude=>mapquest_api_result.first.data['latLng']['lat'].to_s,
-                                       :longitude=>mapquest_api_result.first.data['latLng']['lng'].to_s,
-                                       :combined=>mapquest_api_result.first.data['latLng']['lat'].to_s + ',' + mapquest_api_result.first.data['latLng']['lng'].to_s}
+      # Geocoder.search for +term+, tried MAX_ATTEMPTS times on a network error (then nil).
+      def geocode(lookup_name, term)
+        attempts = 0
+        begin
+          attempts += 1
+          search_or_expire(lookup_name, term)
+        rescue SocketError
+          retry if attempts < MAX_ATTEMPTS
         end
-
-        return_hash[:country_part] = ISO3166::Country.new(mapquest_api_result.first.data["adminArea1"]).iso_short_name
-
-        if return_hash[:country_part] == 'United States'
-          return_hash[:state_part] = Geomash::Constants::STATE_ABBR[mapquest_api_result.first.data["adminArea3"]] || mapquest_api_result.first.data["adminArea4"]
-        else
-          return_hash[:state_part] = mapquest_api_result.first.data["adminArea3"].gsub(' province', '')
-        end
-
-        return_hash[:city_part] = mapquest_api_result.first.data["adminArea5"]
-
-        return_hash[:city_part] = return_hash[:city_part].gsub(' City', '') #Return New York as New York City...
       end
 
-      #Only return if USA for now. Google is better with stuff like: 'Long Binh, Vietnam'
-      #Also only return if there is a city if there were more than two terms passed in. Fixes: Roxbury, MA
-      return {} unless return_hash[:country_part] == 'United States'
-      return {} if term.split(',').length >= 2 && return_hash[:city_part].blank?
-
-      return_hash
-    end
-
-    #Final fallback is google API. The best but we are limited to 2500 requests per day unless we pay the $10k a year premium account...
-    #Note: If google cannot find street, it will return just city/state, like for "Salem Street and Paradise Road, Swampscott, MA, 01907"
-    #Seems like it sets a partial_match=>true in the data section...
-    def self.parse_google_api(term, parse_term_flag=false)
-      return_hash = {}
-      retry_count = 3
-
-      return_hash[:original_term] = term
-
-      term = Geomash::Standardizer.parse_for_geographic_term(term) if parse_term_flag
-      term = Geomash::Standardizer.standardize_geographic_term(term)
-
-      #Soviet Union returns back a place in Kazakhstan
-      return {} if term.blank? || term == 'Soviet Union'
-
-      #FIXME: Handle just a plain 'Korea' better...
-      if term.match(/Korea/) and !term.match(/South/) and !term.match(/North/)
-        term.gsub!('Korea', 'South Korea')
+      # A failed request leaves nothing cached: the entry is expired whatever the error was.
+      def search_or_expire(lookup_name, term)
+        completed = false
+        results = ::Geocoder.search(term)
+        completed = true
+        results
+      ensure
+        expire_cached(lookup_name, term) unless completed
       end
 
-      return_hash[:standardized_term] = term
+      # Removes the cached response for +term+ from the Geocoder cache of lookup
+      # +lookup_name+. A no-op unless parser_cache_enabled is set or when the
+      # host app configured no Geocoder cache.
+      #
+      # Geocoder stores a response under the lookup's own cache key (the request
+      # URL without api key / token params), not under Query#url, so that exact
+      # key is asked of the lookup. #cache_key is private API of geocoder 1.8.x
+      # (a lookup subclass may override it, e.g. google_premier), hence #send.
+      #
+      # Runs inside rescue blocks, so a failure here is logged generically and
+      # never replaces the error being handled.
+      def expire_cached(lookup_name, term)
+        return unless cache_enabled
 
-      if self.google_premier != ['key', 'client', 'channel']
-        ::Geocoder.configure(:lookup => :google_premier,:api_key => self.google_premier,:timeout => self.timeout, :use_https => true, :always_raise => :all)
-      elsif self.google_key != '<google_key>'
-        ::Geocoder.configure(:lookup => :google,:api_key => self.google_key,:timeout => self.timeout, :use_https => true, :always_raise => :all)
-      else
-        ::Geocoder.configure(:lookup => :google,:api_key => nil,:timeout => self.timeout, :always_raise => :all)
+        lookup = ::Geocoder::Lookup.get(lookup_name)
+        lookup.cache&.expire(lookup.send(:cache_key, ::Geocoder::Query.new(term)))
+      rescue StandardError
+        Geomash.logger&.warn('Geocoder cache entry could not be expired')
+        nil
       end
-
-      begin
-        google_api_result = ::Geocoder.search(term)
-      rescue SocketError => e
-        Geocoder::Lookup.get(:google).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        retry unless (retry_count -= 1).zero?
-      rescue Geocoder::OverQueryLimitError => e
-        Geocoder::Lookup.get(:google).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        raise e
-      rescue Exception => e
-        Geocoder::Lookup.get(:google).cache.expire(Geocoder::Query.new(term).url) if self.cache_enabled #Expire this url
-        raise e
-      end
-
-
-      #Check if only a partial match. To avoid errors, strip out the first part and try again...
-      #Need better way to check for street endings. See: http://pe.usps.gov/text/pub28/28apc_002.htm
-      #Fixme: This breaks Washington DC (Airport)
-      if google_api_result.present?
-        if google_api_result.first.data['partial_match'] && term.split(',').length > 1 && !term.downcase.include?('street') && !term.downcase.include?('st.') && !term.downcase.include?('avenue') && !term.downcase.include?('ave.') && !term.downcase.include?('court') && !term.downcase.include?('dr.') && !term.downcase.include?('airport')  && !term.downcase.include?('building')
-          term = term.split(',')[1..term.split(',').length-1].join(',').strip
-          google_api_result = Geocoder.search(term)
-        end
-      elsif google_api_result.blank? and term.split(",").length >= 3
-        term = term.split(',')[1..term.split(',').length-1].join(',').strip
-        google_api_result = Geocoder.search(term)
-      end
-
-
-      if google_api_result.present?
-        #Find the best match index... case of Ho Chi Minh City (Vietnam) resolving to an airport...
-        best_match_index = 0
-        best_city_match = -1
-        best_state_match = -1
-
-        google_api_result.each_with_index do |single_google_api_result, index|
-          single_google_api_result.data["address_components"].each do |result|
-            if (result['types'] & ['locality']).present?
-              if return_hash[:standardized_term].to_ascii.include?(result['long_name'].to_ascii)
-                best_city_match = index if best_city_match == -1
-              end
-            elsif (result['types'] & ['administrative_area_level_1']).present?
-              if return_hash[:standardized_term].to_ascii.include?(result['long_name'].to_ascii.gsub('-city', ''))
-                best_state_match = index if best_state_match == -1
-              end
-            end
-          end
-        end
-
-        if best_city_match != -1
-          best_match_index = best_city_match
-        elsif best_state_match != -1
-          best_match_index = best_state_match
-        end
-
-
-        #Types: street number, route, neighborhood, establishment, transit_station, bus_station
-        google_api_result[best_match_index].data["address_components"].each do |result|
-          if (result['types'] & ['street number', 'route', 'establishment', 'transit_station', 'bus_station']).present? || (result['types'].include?('neighborhood') && !result['types'].include?('political'))
-            #return_hash[:term_differs_from_tgn] = true
-            #TODO: Not implemented for Google results right now.
-            #return_hash[:street_part] = 'TODO: Not Implemented for Google Results'
-            return_hash[:coords] = {:latitude=>google_api_result[best_match_index].data['geometry']['location']['lat'].to_s,
-                                         :longitude=>google_api_result[best_match_index].data['geometry']['location']['lng'].to_s,
-                                         :combined=>google_api_result[best_match_index].data['geometry']['location']['lat'].to_s + ',' + google_api_result[best_match_index].data['geometry']['location']['lng'].to_s}
-          end
-          if (result['types'] & ['country']).present?
-            #gsub to fix a case of "Macedonia" returning "Macedonia (FYROM)"
-            return_hash[:country_part] = result['long_name'].gsub(/ \(.+\)$/, '')
-          elsif (result['types'] & ['administrative_area_level_1']).present?
-            return_hash[:state_part] = result['long_name'].to_ascii.gsub('-city', '').gsub(' City Province', '') #second gsub fix Sofia, Bulgaria test example
-          elsif (result['types'] & ['locality']).present?
-            return_hash[:city_part] = result['long_name']
-          elsif (result['types'] & ['sublocality', 'political']).length == 2
-              return_hash[:neighborhood_part] ||= result['long_name'] #See term 'Roxbury (Boston, Mass.)' for why neighborhood should take precedence
-          elsif result['types'].include?('neighborhood')
-            return_hash[:neighborhood_part] = result['long_name']
-          end
-        end
-
-        return_hash[:term_differs_from_tgn] ||= google_api_result[best_match_index].data['partial_match'] unless google_api_result[best_match_index].data['partial_match'].blank?
-      end
-
-      #This changed in Google... twice now actually... need a better way to handle this
-      if return_hash[:state_part] == 'Nord-Pas-de-Calais Picardie' || return_hash[:state_part] == 'Nord-Pas-de-Calais-Picardie'
-        return_hash[:state_part] = 'Picardy'
-      end
-
-      if return_hash[:city_part] == 'Washington, D.C.'
-        return_hash[:city_part] = 'Washington'
-      end
-
-      # if result_hash[]
-
-      #FIXME: Google free API rate limit is 5 requests / 1 second now (used to be 10). Need a better way to handle this.
-      sleep(0.1)
-
-      return_hash
     end
   end
 end

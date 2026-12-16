@@ -1,0 +1,27 @@
+{
+  "info": { "statuscode": 0, "copyright": { "text": "test fixture" }, "messages": [] },
+  "options": { "maxResults": -1, "thumbMaps": true, "ignoreLatLngInput": false },
+  "results": [
+    {
+      "providedLocation": { "location": "Tokyo, Japan" },
+      "locations": [
+        {
+          "street": "",
+          "adminArea6": "",
+          "adminArea5": "Tokyo",
+          "adminArea5Type": "City",
+          "adminArea4": "",
+          "adminArea3": "Tokyo",
+          "adminArea3Type": "State",
+          "adminArea1": "JP",
+          "adminArea1Type": "Country",
+          "postalCode": "",
+          "geocodeQualityCode": "A5XAX",
+          "geocodeQuality": "CITY",
+          "latLng": { "lat": 35.689487, "lng": 139.691706 },
+          "displayLatLng": { "lat": 35.689487, "lng": 139.691706 }
+        }
+      ]
+    }
+  ]
+}

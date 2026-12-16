@@ -1,0 +1,10 @@
+# Committed configuration for the test suite only. All values are dummy
+# placeholders; the suite never contacts a real service with them.
+test:
+  tgn_enabled: true
+  geonames_username: test-user
+  mapquest_key: test-key
+  bing_key: test-key
+  google_key: test-key
+  timeout: 10
+  parser_cache_enabled: false

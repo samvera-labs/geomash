@@ -1,0 +1,1604 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=US&lang=en&name_equals=Massachusetts&q=Massachusetts,%20United%20States&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:23:29 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>2</totalResultsCount>
+            <geoname>
+                <toponymName>Massachusetts</toponymName>
+                <name>Massachusetts</name>
+                <lat>42.36565</lat>
+                <lng>-71.10832</lng>
+                <geonameId>6254926</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM1</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>first-order administrative division</fcodeName>
+                <population>7136171</population>
+                <adminCode1 ISO3166-2="MA">MA</adminCode1>
+                <adminName1>Massachusetts</adminName1>
+                <asciiName>Massachusetts</asciiName>
+                <alternateNames>Bay State,Commonwealth of Massachusetts,IMasetshusethi,MA,Makakukeka,Masachoset,Masachosèt,Masachouseti,Masachousetsu,Masachusets,Masachuusic,Masachuzets,Masacuseco,Masacusetsa,Masacusetsas,Masacusetsos,Masacusɛtɩsɩ,Masaĉuseco,Masačusetsas,Masačusetsos,Masačūsetsa,Massachusets,Massachusets Shitati,Massachusetta,Massachusetts,Massachusetts suyu,Massachuséts Shitati,Massachuzets,Massacusets,Massaçusets,Meesichooshish Hahoodzo,Másáchusẹts,Méésíchóoshish Hahoodzo,ma sa zhu sai,ma sa zhu sai zhou,ma sheng,macaccucets,maesachusecheuju,maisacusatasa,maisacusitsa,masachusetsi,masachusettsu zhou,masachwst,masachwst ayalty,masachwsyt,masacyuserrs,masashwsyts,masatshwsts,masecusets,mass,massachyusejjeuju,mesecyusetsa,msz'wsts,myasacusetasa,myasacusets,myasecusetsa,myasecyusetsa,Μασαχουσέτη,Масачоусєтсъ,Масачузетс,Масачусетс,Масачуусиц,Массачузетс,Массачусетс,Массачусеттс,Մասաչուսեթս,Մասսաչուսէթս,מאסאטשוסעטס,מסצ'וסטס,مئسچوسٽس,ماساتشوستس,ماساشوسيتس,ماساچوسئت,ماساچوست,ماساچوست ایالتی,ماساچووسێتس,میساچوسٹس,میساچیوسٹس,ܡܐܣܐܬܫܘܣܬܣ,मासचुसेट्‍स,मॅसेच्युसेट्स,मैसाचूसिट्स,म्यासेचुसेट्स,म्यासेच्युसेट्स,म्यासेच्युसेत्स,ম্যাসাচুসেটস,ম্যাসাচুসেট্‌স,ਮੈਸਾਚੂਸਟਸ,મેસેચ્યુસેટ્સ,மாசச்சூசெட்ஸ்,మాసెచూసెట్స్,ಮ್ಯಾಸಚೂಸೆಟ್ಸ್,മസാച്യുസെറ്റ്സ്,මැසචුසෙට්ස්,รัฐแมสซาชูเซตส์,ລັດແມສຊາຊູເຊຕສ໌,မက်ဆာချူးဆက်ပြည်နယ်,მასაჩუსეთსი,მასაჩუსეტსი,ማሣቹሰትስ,ᎺᏌᏧᏎᏗ,ᒫᓵᓲᓰᑦᔅ,マサチューセッツ州,馬薩諸塞州,马萨诸塞,马萨诸塞州,麻省,麻薩諸塞州,ꯃꯥꯁꯁꯥꯆꯨꯁꯦꯠꯠ꯭ꯁ,마싸츄세쯔주,매사추세츠주,&#66364;&#66352;&#66361;&#66371;&#66352;&#66361;&#66372;&#66371;&#66361;&#66367;&#66371;&#66352;&#66361;&#66372;&#66371;</alternateNames>
+                <elevation/>
+                <srtm3>6</srtm3>
+                <astergdem>13</astergdem>
+                <continentCode>NA</continentCode>
+                <adminTypeName>state</adminTypeName>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="abbr">MA</alternateName>
+                <alternateName lang="af">Massachusetts</alternateName>
+                <alternateName lang="am">ማሣቹሰትስ</alternateName>
+                <alternateName lang="an">Massachusetts</alternateName>
+                <alternateName lang="ang">Massachusetts</alternateName>
+                <alternateName lang="ar">ماساتشوستس</alternateName>
+                <alternateName lang="arc">ܡܐܣܐܬܫܘܣܬܣ</alternateName>
+                <alternateName lang="ary">ماساشوسيتس</alternateName>
+                <alternateName lang="arz">ماساتشوستس</alternateName>
+                <alternateName lang="ast">Massachusetts</alternateName>
+                <alternateName lang="ay">Massachusetts suyu</alternateName>
+                <alternateName lang="az">Massaçusets</alternateName>
+                <alternateName lang="azb">ماساچوست ایالتی</alternateName>
+                <alternateName lang="ba">Массачусетс</alternateName>
+                <alternateName lang="ban">Massachusetts</alternateName>
+                <alternateName lang="bar">Massachusetts</alternateName>
+                <alternateName lang="bcl">Massachusetts</alternateName>
+                <alternateName lang="be">Масачусетс</alternateName>
+                <alternateName lang="bg">Масачузетс</alternateName>
+                <alternateName lang="bho">म्यासेच्युसेट्स</alternateName>
+                <alternateName lang="bi">Massachusetts</alternateName>
+                <alternateName lang="bn">ম্যাসাচুসেটস</alternateName>
+                <alternateName lang="bpy">ম্যাসাচুসেট্‌স</alternateName>
+                <alternateName lang="br">Massachusetts</alternateName>
+                <alternateName lang="bs">Massachusetts</alternateName>
+                <alternateName lang="bxr">Массачусетс</alternateName>
+                <alternateName lang="ca">Massachusetts</alternateName>
+                <alternateName lang="cdo">Massachusetts</alternateName>
+                <alternateName lang="ce">Массачусетс</alternateName>
+                <alternateName lang="ceb">Massachusetts</alternateName>
+                <alternateName lang="chr">ᎺᏌᏧᏎᏗ</alternateName>
+                <alternateName lang="ckb">ماساچووسێتس</alternateName>
+                <alternateName lang="co">Massachusetts</alternateName>
+                <alternateName lang="crh">Massaçusets</alternateName>
+                <alternateName lang="cs">Massachusetts</alternateName>
+                <alternateName lang="cu">Масачоусєтсъ</alternateName>
+                <alternateName lang="cv">Массачусетс</alternateName>
+                <alternateName lang="cy">Massachusetts</alternateName>
+                <alternateName lang="da">Massachusetts</alternateName>
+                <alternateName lang="dag">Massachusetts</alternateName>
+                <alternateName lang="de">Massachusetts</alternateName>
+                <alternateName lang="diq">Massachusetts</alternateName>
+                <alternateName lang="el">Μασαχουσέτη</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="en">Massachusetts</alternateName>
+                <alternateName lang="eo">Masaĉuseco</alternateName>
+                <alternateName lang="es">Massachusetts</alternateName>
+                <alternateName lang="et">Massachusetts</alternateName>
+                <alternateName lang="eu">Massachusetts</alternateName>
+                <alternateName lang="fa">ماساچوست</alternateName>
+                <alternateName lang="fi">Massachusetts</alternateName>
+                <alternateName lang="fj">Massachusetts</alternateName>
+                <alternateName lang="fo">Massachusetts</alternateName>
+                <alternateName lang="fr">Massachusetts</alternateName>
+                <alternateName lang="frp">Massachusetts</alternateName>
+                <alternateName lang="frr">Massachusetts</alternateName>
+                <alternateName lang="fy">Massachusetts</alternateName>
+                <alternateName lang="ga">Massachusetts</alternateName>
+                <alternateName lang="gag">Massachusetts</alternateName>
+                <alternateName lang="gd">Massachusetts</alternateName>
+                <alternateName lang="gl">Massachusetts</alternateName>
+                <alternateName lang="gn">Massachusetts</alternateName>
+                <alternateName lang="got">&#66364;&#66352;&#66361;&#66371;&#66352;&#66361;&#66372;&#66371;&#66361;&#66367;&#66371;&#66352;&#66361;&#66372;&#66371;</alternateName>
+                <alternateName lang="gu">મેસેચ્યુસેટ્સ</alternateName>
+                <alternateName lang="gv">Massachusetts</alternateName>
+                <alternateName lang="ha">Massachusetts</alternateName>
+                <alternateName lang="hak">Massachusetts</alternateName>
+                <alternateName lang="haw">Makakukeka</alternateName>
+                <alternateName lang="hbs">Massachusetts</alternateName>
+                <alternateName lang="he">מסצ'וסטס</alternateName>
+                <alternateName lang="hi">मैसाचूसिट्स</alternateName>
+                <alternateName lang="hif">Massachusetts</alternateName>
+                <alternateName lang="hr">Massachusetts</alternateName>
+                <alternateName lang="ht">Masachosèt</alternateName>
+                <alternateName lang="hu">Massachusetts</alternateName>
+                <alternateName lang="hy">Մասաչուսեթս</alternateName>
+                <alternateName lang="hyw">Մասսաչուսէթս</alternateName>
+                <alternateName lang="ia">Massachusetts</alternateName>
+                <alternateName lang="id">Massachusetts</alternateName>
+                <alternateName lang="ie">Massachusetts</alternateName>
+                <alternateName lang="ig">Másáchusẹts</alternateName>
+                <alternateName lang="ik">Massachusetts</alternateName>
+                <alternateName lang="ilo">Massachusetts</alternateName>
+                <alternateName lang="io">Massachusetts</alternateName>
+                <alternateName lang="is">Massachusetts</alternateName>
+                <alternateName lang="it">Massachusetts</alternateName>
+                <alternateName lang="iu">ᒫᓵᓲᓰᑦᔅ</alternateName>
+                <alternateName lang="ja">マサチューセッツ州</alternateName>
+                <alternateName lang="jv">Massachusetts</alternateName>
+                <alternateName lang="ka">მასაჩუსეტსი</alternateName>
+                <alternateName lang="kbp">Masacusɛtɩsɩ</alternateName>
+                <alternateName lang="kk">Массачусетс</alternateName>
+                <alternateName lang="kn">ಮ್ಯಾಸಚೂಸೆಟ್ಸ್</alternateName>
+                <alternateName lang="ko">매사추세츠주</alternateName>
+                <alternateName lang="ko-KP">마싸츄세쯔주</alternateName>
+                <alternateName lang="ku">Massachusetts</alternateName>
+                <alternateName lang="kw">Massachusetts</alternateName>
+                <alternateName lang="ky">Массачусетс</alternateName>
+                <alternateName lang="la">Massachusetta</alternateName>
+                <alternateName lang="lad">Massachusetts</alternateName>
+                <alternateName lang="lb">Massachusetts</alternateName>
+                <alternateName lang="lfn">Massachusetts</alternateName>
+                <alternateName lang="li">Massachusetts</alternateName>
+                <alternateName lang="lij">Massachusetts</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Massachusetts</alternateName>
+                <alternateName lang="lld">Massachusetts</alternateName>
+                <alternateName lang="lmo">Massachusetts</alternateName>
+                <alternateName lang="lo">ລັດແມສຊາຊູເຊຕສ໌</alternateName>
+                <alternateName lang="lrc">ماساچوسئت</alternateName>
+                <alternateName lang="lt">Masačusetsas</alternateName>
+                <alternateName lang="lv">Masačūsetsa</alternateName>
+                <alternateName lang="lzh">馬薩諸塞州</alternateName>
+                <alternateName lang="mai">म्यासेचुसेट्स</alternateName>
+                <alternateName lang="mg">Massachusetts</alternateName>
+                <alternateName lang="mhr">Массачусетс</alternateName>
+                <alternateName lang="mi">Massachusetts</alternateName>
+                <alternateName lang="mk">Масачусетс</alternateName>
+                <alternateName lang="ml">മസാച്യുസെറ്റ്സ്</alternateName>
+                <alternateName lang="mn">Массачусеттс</alternateName>
+                <alternateName lang="mni">ꯃꯥꯁꯁꯥꯆꯨꯁꯦꯠꯠ꯭ꯁ</alternateName>
+                <alternateName lang="mr">मॅसेच्युसेट्स</alternateName>
+                <alternateName lang="mrj">Массачусетс</alternateName>
+                <alternateName lang="ms">Massachusetts</alternateName>
+                <alternateName lang="my">မက်ဆာချူးဆက်ပြည်နယ်</alternateName>
+                <alternateName lang="mzn">ماساچوست</alternateName>
+                <alternateName lang="na">Massachusetts</alternateName>
+                <alternateName lang="nah">Massachusetts</alternateName>
+                <alternateName lang="nan">Massachusetts</alternateName>
+                <alternateName lang="nb">Massachusetts</alternateName>
+                <alternateName lang="nds">Massachusetts</alternateName>
+                <alternateName lang="ne">म्यासेचुसेट्स</alternateName>
+                <alternateName lang="new">म्यासेच्युसेत्स</alternateName>
+                <alternateName lang="nl">Massachusetts</alternateName>
+                <alternateName lang="nn">Massachusetts</alternateName>
+                <alternateName lang="nv">Méésíchóoshish Hahoodzo</alternateName>
+                <alternateName lang="oc">Massachusetts</alternateName>
+                <alternateName lang="om">Massachusetts</alternateName>
+                <alternateName lang="os">Массачусетс</alternateName>
+                <alternateName lang="pa">ਮੈਸਾਚੂਸਟਸ</alternateName>
+                <alternateName lang="pam">Massachusetts</alternateName>
+                <alternateName lang="pap">Massachusetts</alternateName>
+                <alternateName lang="pcd">Massachusetts</alternateName>
+                <alternateName lang="pi">म्यासेच्युसेट्स</alternateName>
+                <alternateName lang="pih">Massachusetts</alternateName>
+                <alternateName lang="pl">Massachusetts</alternateName>
+                <alternateName lang="pms">Massachusetts</alternateName>
+                <alternateName lang="pnb">میساچیوسٹس</alternateName>
+                <alternateName lang="ps">ماساچوست</alternateName>
+                <alternateName lang="pt">Massachusetts</alternateName>
+                <alternateName lang="qu">Massachusetts suyu</alternateName>
+                <alternateName lang="rm">Massachusetts</alternateName>
+                <alternateName lang="rmy">Massachusetts</alternateName>
+                <alternateName lang="ro">Massachusetts</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="ru">Массачусетс</alternateName>
+                <alternateName lang="rue">Массачузетс</alternateName>
+                <alternateName lang="sa">मासचुसेट्‍स</alternateName>
+                <alternateName lang="sah">Массачусеттс</alternateName>
+                <alternateName lang="sc">Massachusetts</alternateName>
+                <alternateName lang="scn">Massachusetts</alternateName>
+                <alternateName lang="sco">Massachusetts</alternateName>
+                <alternateName lang="sd">مئسچوسٽس</alternateName>
+                <alternateName lang="se">Massachusetts</alternateName>
+                <alternateName lang="sgs">Masačusetsos</alternateName>
+                <alternateName lang="si">මැසචුසෙට්ස්</alternateName>
+                <alternateName lang="sk">Massachusetts</alternateName>
+                <alternateName lang="sl">Massachusetts</alternateName>
+                <alternateName lang="smn">Massachusetts</alternateName>
+                <alternateName lang="so">Massachusetts</alternateName>
+                <alternateName lang="sq">Massachusetts</alternateName>
+                <alternateName lang="sr">Масачусетс</alternateName>
+                <alternateName lang="stq">Massachusetts</alternateName>
+                <alternateName lang="sv">Massachusetts</alternateName>
+                <alternateName lang="sw">Massachusetts</alternateName>
+                <alternateName lang="szl">Massachusetts</alternateName>
+                <alternateName lang="ta">மாசச்சூசெட்ஸ்</alternateName>
+                <alternateName lang="te">మాసెచూసెట్స్</alternateName>
+                <alternateName lang="tg">Массачусетс</alternateName>
+                <alternateName lang="th">รัฐแมสซาชูเซตส์</alternateName>
+                <alternateName lang="tl">Massachusetts</alternateName>
+                <alternateName lang="tr">Massachusetts</alternateName>
+                <alternateName lang="tt">Массачусетс</alternateName>
+                <alternateName lang="ug">Massachuséts Shitati</alternateName>
+                <alternateName lang="uk">Массачусетс</alternateName>
+                <alternateName lang="ur">میساچوسٹس</alternateName>
+                <alternateName lang="uz">Massachusetts</alternateName>
+                <alternateName lang="vec">Massachusetts</alternateName>
+                <alternateName lang="vi">Massachusetts</alternateName>
+                <alternateName lang="vo">Massachusetts</alternateName>
+                <alternateName lang="war">Massachusetts</alternateName>
+                <alternateName lang="wkdt">Q771</alternateName>
+                <alternateName lang="wuu">马萨诸塞</alternateName>
+                <alternateName lang="xal">Масачуусиц</alternateName>
+                <alternateName lang="xh">IMasetshusethi</alternateName>
+                <alternateName lang="xmf">მასაჩუსეთსი</alternateName>
+                <alternateName lang="yi">מאסאטשוסעטס</alternateName>
+                <alternateName lang="yo">Massachusetts</alternateName>
+                <alternateName lang="yue">麻省</alternateName>
+                <alternateName lang="za">Massachusetts</alternateName>
+                <alternateName lang="zea">Massachusetts</alternateName>
+                <alternateName lang="zh">麻薩諸塞州</alternateName>
+                <alternateName lang="zh-HK">麻省</alternateName>
+                <alternateName lang="zh-Hans">马萨诸塞州</alternateName>
+                <alternateName lang="zh-MO">麻省</alternateName>
+                <alternateName lang="zh-MY">马萨诸塞州</alternateName>
+                <alternateName lang="zh-SG">马萨诸塞州</alternateName>
+                <alternateName lang="zu">Massachusetts</alternateName>
+                <alternateName lang="zh-Hant">麻省</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/New_York</timezone>
+                <bbox>
+                    <west>-73.50821</west>
+                    <north>42.88678</north>
+                    <east>-69.92798</east>
+                    <south>41.23904</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>115.22248840332031</score>
+            </geoname>
+            <geoname>
+                <toponymName>Massachusetts Bay</toponymName>
+                <name>Massachusetts Bay</name>
+                <lat>42.3751</lat>
+                <lng>-70.74949</lng>
+                <geonameId>4832278</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>H</fcl>
+                <fcode>BAY</fcode>
+                <fclName>stream, lake, ...</fclName>
+                <fcodeName>bay</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="MA">MA</adminCode1>
+                <adminName1>Massachusetts</adminName1>
+                <asciiName>Massachusetts Bay</asciiName>
+                <alternateNames>Bahia de Massachusetts,Bahía de Massachusetts,Baia de Massachusetts,Baia del Massachusetts,Baie du Massachusetts,Baía de Massachusetts,Golfo de Masacuseco,Golfo de Masaĉuseco,Masachuzetski zaliv,Massachusets,Massachusets Bay,Massachusetts,Massachusetts Bay,Massachusettsfloi,Massachusettsflói,Noord Zee,Zaliu Masachusets,maesachusecheu man,masachusettsu wan,myasacusetasa upasagara,Заліў Масачусетс,Масачузетски залив,Массачусетс,ম্যাসাচুসেটস উপসাগর,マサチューセッツ湾,매사추세츠 만</alternateNames>
+                <elevation>0</elevation>
+                <srtm3>-32768</srtm3>
+                <astergdem>0</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>025</adminCode2>
+                <adminName2>Suffolk</adminName2>
+                <alternateName lang="be">Заліў Масачусетс</alternateName>
+                <alternateName lang="bg">Масачузетски залив</alternateName>
+                <alternateName lang="bn">ম্যাসাচুসেটস উপসাগর</alternateName>
+                <alternateName isPreferredName="true" lang="en">Massachusetts Bay</alternateName>
+                <alternateName lang="eo">Golfo de Masaĉuseco</alternateName>
+                <alternateName lang="es">Bahía de Massachusetts</alternateName>
+                <alternateName lang="fr">Baie du Massachusetts</alternateName>
+                <alternateName lang="hbs">Massachusetts</alternateName>
+                <alternateName lang="hr">Massachusetts</alternateName>
+                <alternateName lang="is">Massachusettsflói</alternateName>
+                <alternateName lang="it">Baia del Massachusetts</alternateName>
+                <alternateName lang="ja">マサチューセッツ湾</alternateName>
+                <alternateName lang="ko">매사추세츠 만</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Massachusetts_Bay</alternateName>
+                <alternateName lang="pl">Massachusetts</alternateName>
+                <alternateName lang="pt">Baía de Massachusetts</alternateName>
+                <alternateName lang="ru">Массачусетс</alternateName>
+                <alternateName lang="uk">Массачусетс</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/New_York</timezone>
+                <score>31.50078773498535</score>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:23:29 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=US&lang=en&name_equals=Chicopee&q=Chicopee,%20Massachusetts,%20United%20States&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:23:34 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>1</totalResultsCount>
+            <geoname>
+                <toponymName>Chicopee</toponymName>
+                <name>Chicopee</name>
+                <lat>42.1487</lat>
+                <lng>-72.60787</lng>
+                <geonameId>4933002</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>P</fcl>
+                <fcode>PPL</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>populated place</fcodeName>
+                <population>56741</population>
+                <adminCode1 ISO3166-2="MA">MA</adminCode1>
+                <adminName1>Massachusetts</adminName1>
+                <asciiName>Chicopee</asciiName>
+                <alternateNames>CEF,Chicopee,Chikopi,chikopi,qi ke pi,shykwby,shykwpy  masachwst,z'yqwpy,Чикопи,Чикопі,צ'יקופי,شيكوبى,شيكوبي,شیکوپی، ماساچوست,چیکوپی، میساچوسٹس,チコピー,奇科皮</alternateNames>
+                <elevation>26</elevation>
+                <srtm3>31</srtm3>
+                <astergdem>31</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>013</adminCode2>
+                <adminName2>Hampden</adminName2>
+                <adminCode3>13660</adminCode3>
+                <adminName3>City of Chicopee</adminName3>
+                <alternateName lang="ar">شيكوبي</alternateName>
+                <alternateName lang="arz">شيكوبى</alternateName>
+                <alternateName lang="azb">شیکوپی، ماساچوست</alternateName>
+                <alternateName lang="bg">Чикопи</alternateName>
+                <alternateName lang="ca">Chicopee</alternateName>
+                <alternateName lang="ce">Чикопи</alternateName>
+                <alternateName lang="ceb">Chicopee</alternateName>
+                <alternateName lang="cy">Chicopee</alternateName>
+                <alternateName lang="da">Chicopee</alternateName>
+                <alternateName lang="dag">Chicopee</alternateName>
+                <alternateName lang="de">Chicopee</alternateName>
+                <alternateName lang="en">Chicopee</alternateName>
+                <alternateName lang="es">Chicopee</alternateName>
+                <alternateName lang="eu">Chicopee</alternateName>
+                <alternateName lang="fa">شیکوپی، ماساچوست</alternateName>
+                <alternateName lang="fi">Chicopee</alternateName>
+                <alternateName lang="fr">Chicopee</alternateName>
+                <alternateName lang="ga">Chicopee</alternateName>
+                <alternateName lang="hbs">Chicopee</alternateName>
+                <alternateName lang="he">צ'יקופי</alternateName>
+                <alternateName lang="ht">Chicopee</alternateName>
+                <alternateName lang="iata">CEF</alternateName>
+                <alternateName lang="id">Chicopee</alternateName>
+                <alternateName lang="it">Chicopee</alternateName>
+                <alternateName lang="ja">チコピー</alternateName>
+                <alternateName lang="kk">Чикопи</alternateName>
+                <alternateName lang="ky">Чикопи</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Chicopee%2C_Massachusetts</alternateName>
+                <alternateName lang="lld">Chicopee</alternateName>
+                <alternateName lang="mg">Chicopee</alternateName>
+                <alternateName lang="nan">Chicopee</alternateName>
+                <alternateName lang="nb">Chicopee</alternateName>
+                <alternateName lang="nl">Chicopee</alternateName>
+                <alternateName lang="pl">Chicopee</alternateName>
+                <alternateName lang="post">01014</alternateName>
+                <alternateName lang="pt">Chicopee</alternateName>
+                <alternateName lang="ru">Чикопи</alternateName>
+                <alternateName lang="sr">Чикопи</alternateName>
+                <alternateName lang="sv">Chicopee</alternateName>
+                <alternateName lang="tr">Chicopee</alternateName>
+                <alternateName lang="tt">Чикопи</alternateName>
+                <alternateName lang="uk">Чикопі</alternateName>
+                <alternateName lang="unlc">USCEF</alternateName>
+                <alternateName lang="ur">چیکوپی، میساچوسٹس</alternateName>
+                <alternateName lang="uz">Chicopee</alternateName>
+                <alternateName lang="vi">Chicopee</alternateName>
+                <alternateName lang="vo">Chicopee</alternateName>
+                <alternateName lang="war">Chicopee</alternateName>
+                <alternateName lang="wkdt">Q1650454</alternateName>
+                <alternateName lang="zh">奇科皮</alternateName>
+                <alternateName lang="zh-Hant">奇科皮</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/New_York</timezone>
+                <bbox>
+                    <west>-72.62861</west>
+                    <north>42.21873</north>
+                    <east>-72.51391</east>
+                    <south>42.12379</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>177.8992156982422</score>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:23:35 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=AT&lang=en&name_equals=Rudolfsheim-F%C3%BCnfhaus&q=Rudolfsheim-F%C3%BCnfhaus,%20Vienna,%20Austria&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:23:40 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>1</totalResultsCount>
+            <geoname>
+                <toponymName>Gemeindebezirk Rudolfsheim-Fünfhaus</toponymName>
+                <name>Gemeindebezirk Rudolfsheim-Fünfhaus</name>
+                <lat>48.19625</lat>
+                <lng>16.32749</lng>
+                <geonameId>2779138</geonameId>
+                <countryCode>AT</countryCode>
+                <countryName>Austria</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM3</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>third-order administrative division</fcodeName>
+                <population>78388</population>
+                <adminCode1 ISO3166-2="9">09</adminCode1>
+                <adminName1>State of Vienna</adminName1>
+                <asciiName>Gemeindebezirk Rudolfsheim-Fuenfhaus</asciiName>
+                <alternateNames>15. Wiener Gemeindebezirk,Rudolfsheim-Fuenfhaus,Rudolfsheim-Fünfhaus</alternateNames>
+                <elevation/>
+                <srtm3>221</srtm3>
+                <astergdem>228</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>900</adminCode2>
+                <adminName2>Vienna</adminName2>
+                <adminCode3>915</adminCode3>
+                <adminName3>Gemeindebezirk Rudolfsheim-Fünfhaus</adminName3>
+                <alternateName lang="de">Rudolfsheim-Fünfhaus</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Rudolfsheim-F%C3%BCnfhaus</alternateName>
+                <alternateName lang="post">1150</alternateName>
+                <timezone dstOffset="2.0" gmtOffset="1.0">Europe/Vienna</timezone>
+                <bbox>
+                    <west>16.3107</west>
+                    <north>48.20723</north>
+                    <east>16.3396</east>
+                    <south>48.18372</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>71.09925842285156</score>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:23:40 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=DE&lang=en&name_equals=Baden-Wurttemberg&q=Baden-Wurttemberg,%20Germany&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:23:45 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>1</totalResultsCount>
+            <geoname>
+                <toponymName>Baden-Württemberg</toponymName>
+                <name>Baden-Wurttemberg</name>
+                <lat>48.5</lat>
+                <lng>9</lng>
+                <geonameId>2953481</geonameId>
+                <countryCode>DE</countryCode>
+                <countryName>Germany</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM1</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>first-order administrative division</fcodeName>
+                <population>11111496</population>
+                <adminCode1 ISO3166-2="BW">01</adminCode1>
+                <adminName1>Baden-Wurttemberg</adminName1>
+                <asciiName>Baden-Wuerttemberg</asciiName>
+                <alternateNames>BW,Baade-Wiirdebaeaerg,Baade-Wiirdebäärg,Badaen-Vuertaen,Bade-Wirddebaersch,Bade-Wirddebärsch,Bade-Woeoetebersch,Bade-Wurtemberg,Bade-Wöötebersch,Badehn-Vjurtehmberg,Baden-Virtemberg,Baden-Virtembergo,Baden-Vjurtemberg,Baden-Vu'rtemberg,Baden-Vuertemberg,Baden-Vuertemberq,Baden-Vyrtemberg,Baden-Vyurtemberg,Baden-Vürtemberg,Baden-Vürtemberq,Baden-Wuerrtenberg,Baden-Wuertemberg,Baden-Wuertembierich,Baden-Wuerttemberg,Baden-Wuerttemberg Region,Baden-Wuerttemberg suyu,Baden-Wuerttembergska,Baden-Wurtemberch,Baden-Wurtemberg,Baden-Wurttemberg,Baden-Wurttemberg Region,Baden-Wyrttemberg,Baden-Wúrtemberch,Baden-Würrtenberg,Baden-Würtembierich,Baden-Württemberg,Baden-Württemberg Region,Baden-Württemberg suyu,Baden-Württembergska,Badenas-Viurtembergas,Badene-Virtemberga,Badenia et Virtembergia,Badenia-Wirtembergia,Badenia-Wurtemberg,Badensko-Wuerttembergska,Badensko-Wuerttembersko,Badensko-Württembergska,Badän-Vürtän,Boaden-Wurttembaarg,Bodn-Wiattmbeag,Bádensko-Württembersko,Bādene-Virtemberga,DE1,Pays de Bade,Vadi-Vyrtemvergi,ba deng-fu teng bao,ba deng-fu teng bao zhou,ba deng-wu teng bao,badana-varatamabaraka,baden-vurtembarg,baden-vutembarg,baden=vuyurutenberuku zhou,badena-bhurtemaberga,badena-vurtembarga,badena-vyurtembarga,badenbwileutembeleukeuju,badenvirtemberg,badn-fwrtmbyrgh,badn-wwrtmbrg,badn-wwrtmbrq,badnwrtmbrg,badyn-vwrtymbyrj,bedana-vurtamabarga,bedena-vyurtemabarga,petan-varttenpark,wrtmbrg,Βάδη-Βυρτεμβέργη,Баден Вүртемберг,Баден-Виртемберг,Баден-Вуьртемберг,Баден-Вюртемберг,Баден-Вүртемберг,Бадэн-Вюртэмберг,Բադեն-Վյուրթեմբերգ,Պատըն Ուըրթեմպերկ,באדן-ווירטמבורג,באדן-וירטמברג,بادن-فورتمبيرغ,بادن-وورتمبرق,بادن-وورتمبرگ,بادن-وورتم‌برگ,بادنورتمبرگ,بادين-ڤورتيمبيرج,بادێن-ڤوورتمبێرگ,باډن ورټمبرګ,بيڊن ورٽمبرگ,ورتمبرگ,बाडेन-वुर्टेम्बर्ग,बाडेन-व्युर्टेंबर्ग,बेडन-वुर्टमबर्ग,বাডেন-ভুর্টেমবের্গ,ਬਾਡਨ-ਵਰਟਮਬਰਕ,બેડેન-વ્યુર્ટેમબર્ગ,பேடன்-வர்ட்டென்பர்க்,బాడెన్-వుటెంబర్గ్,ಬಾಡೆನ್-ವುರ್ಟೆಂಬರ್ಗ್,ബാഡൻ-വ്യൂർട്ടംബർഗ്,බාඩෙන්-වුට්ටම්බර්ග්,รัฐบาเดิน-เวือร์ทเทิมแบร์ค,ბადენ-ვიურტემბერგი,ባደን-ቩርተምቡርግ,バーデン＝ヴュルテンベルク州,巴登-符腾堡,巴登-符腾堡州,巴登-符騰堡,巴登－烏騰堡,巴登－符腾堡,바덴뷔르템베르크주</alternateNames>
+                <elevation/>
+                <srtm3>327</srtm3>
+                <astergdem>326</astergdem>
+                <continentCode>EU</continentCode>
+                <adminTypeName>state</adminTypeName>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="abbr">BW</alternateName>
+                <alternateName lang="af">Baden-Württemberg</alternateName>
+                <alternateName lang="am">ባደን-ቩርተምቡርግ</alternateName>
+                <alternateName lang="an">Baden-Wurtemberg</alternateName>
+                <alternateName lang="ang">Baden-Wyrttemberg</alternateName>
+                <alternateName lang="ar">بادن-فورتمبيرغ</alternateName>
+                <alternateName lang="arz">بادين-ڤورتيمبيرج</alternateName>
+                <alternateName lang="ast">Baden-Württemberg</alternateName>
+                <alternateName lang="ay">Baden-Württemberg suyu</alternateName>
+                <alternateName lang="az">Baden-Vürtemberq</alternateName>
+                <alternateName lang="azb">بادن-وورتمبرق</alternateName>
+                <alternateName lang="ba">Баден-Вюртемберг</alternateName>
+                <alternateName lang="ban">Baden-Württemberg</alternateName>
+                <alternateName lang="bar">Bodn-Wiattmbeag</alternateName>
+                <alternateName lang="be">Бадэн-Вюртэмберг</alternateName>
+                <alternateName lang="bg">Баден-Вюртемберг</alternateName>
+                <alternateName lang="bn">বাডেন-ভুর্টেমবের্গ</alternateName>
+                <alternateName lang="br">Baden-Württemberg</alternateName>
+                <alternateName lang="bs">Baden-Württemberg</alternateName>
+                <alternateName lang="bxr">Баден-Вюртемберг</alternateName>
+                <alternateName lang="ca">Baden-Württemberg</alternateName>
+                <alternateName lang="cdo">Baden-Württemberg</alternateName>
+                <alternateName lang="ce">Баден-Вуьртемберг</alternateName>
+                <alternateName lang="ceb">Baden-Württemberg Region</alternateName>
+                <alternateName lang="ckb">بادێن-ڤوورتمبێرگ</alternateName>
+                <alternateName lang="co">Baden-Württemberg</alternateName>
+                <alternateName lang="crh">Baden-Vürtemberg</alternateName>
+                <alternateName lang="cs">Bádensko-Württembersko</alternateName>
+                <alternateName lang="cv">Баден-Вюртемберг</alternateName>
+                <alternateName lang="cy">Baden-Württemberg</alternateName>
+                <alternateName lang="da">Baden-Württemberg</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="de">Baden-Württemberg</alternateName>
+                <alternateName lang="diq">Baden-Wurtemberg</alternateName>
+                <alternateName lang="dsb">Baden-Württembergska</alternateName>
+                <alternateName lang="el">Βάδη-Βυρτεμβέργη</alternateName>
+                <alternateName isPreferredName="true" lang="en">Baden-Wurttemberg</alternateName>
+                <alternateName lang="eo">Baden-Virtembergo</alternateName>
+                <alternateName isPreferredName="true" lang="es">Baden-Wurtemberg</alternateName>
+                <alternateName lang="et">Baden-Württemberg</alternateName>
+                <alternateName lang="eu">Baden-Württemberg</alternateName>
+                <alternateName lang="fa">بادن-وورتم‌برگ</alternateName>
+                <alternateName lang="fi">Baden-Württemberg</alternateName>
+                <alternateName lang="fo">Baden-Württemberg</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="fr">Bade-Wurtemberg</alternateName>
+                <alternateName lang="frp">Baden-Württemberg</alternateName>
+                <alternateName lang="frr">Baden-Württemberg</alternateName>
+                <alternateName lang="fur">Baden-Württemberg</alternateName>
+                <alternateName lang="fy">Baden-Wúrtemberch</alternateName>
+                <alternateName lang="ga">Baden-Württemberg</alternateName>
+                <alternateName lang="gd">Baden-Württemberg</alternateName>
+                <alternateName lang="gl">Baden-Württemberg</alternateName>
+                <alternateName lang="gn">Baden-Wurtemberg</alternateName>
+                <alternateName lang="gsw">Baade-Wiirdebäärg</alternateName>
+                <alternateName lang="gu">બેડેન-વ્યુર્ટેમબર્ગ</alternateName>
+                <alternateName lang="gv">Baden-Württemberg</alternateName>
+                <alternateName lang="ha">Baden-Wurttemberg</alternateName>
+                <alternateName lang="hak">Baden-Württemberg</alternateName>
+                <alternateName lang="hbs">Baden-Württemberg</alternateName>
+                <alternateName lang="he">באדן-וירטמברג</alternateName>
+                <alternateName lang="hi">बेडन-वुर्टमबर्ग</alternateName>
+                <alternateName lang="hr">Baden-Württemberg</alternateName>
+                <alternateName lang="hsb">Badensko-Württembergska</alternateName>
+                <alternateName lang="hu">Baden-Württemberg</alternateName>
+                <alternateName lang="hy">Բադեն-Վյուրթեմբերգ</alternateName>
+                <alternateName lang="hyw">Պատըն Ուըրթեմպերկ</alternateName>
+                <alternateName lang="ia">Baden-Wuertemberg</alternateName>
+                <alternateName lang="id">Baden-Württemberg</alternateName>
+                <alternateName lang="ie">Baden-Württemberg</alternateName>
+                <alternateName lang="ilo">Baden-Württemberg</alternateName>
+                <alternateName lang="io">Badenia-Wurtemberg</alternateName>
+                <alternateName lang="is">Baden-Württemberg</alternateName>
+                <alternateName lang="it">Baden-Württemberg</alternateName>
+                <alternateName lang="ja">バーデン＝ヴュルテンベルク州</alternateName>
+                <alternateName lang="jbo">badenvirtemberg</alternateName>
+                <alternateName lang="jv">Baden-Württemberg</alternateName>
+                <alternateName lang="ka">ბადენ-ვიურტემბერგი</alternateName>
+                <alternateName lang="kaa">Baden-Vyurtemberg</alternateName>
+                <alternateName lang="kg">Baden-Württemberg</alternateName>
+                <alternateName lang="kk">Баден-Вюртемберг</alternateName>
+                <alternateName lang="kn">ಬಾಡೆನ್-ವುರ್ಟೆಂಬರ್ಗ್</alternateName>
+                <alternateName lang="ko">바덴뷔르템베르크주</alternateName>
+                <alternateName lang="ksh">Bade-Wöötebersch</alternateName>
+                <alternateName lang="ku">Baden-Württemberg</alternateName>
+                <alternateName lang="kw">Baden-Württemberg</alternateName>
+                <alternateName lang="ky">Баден-Вюртемберг</alternateName>
+                <alternateName lang="la">Badenia et Virtembergia</alternateName>
+                <alternateName lang="lad">Baden-Wurtemberg</alternateName>
+                <alternateName lang="lb">Baden-Württemberg</alternateName>
+                <alternateName lang="li">Baden-Württemberg</alternateName>
+                <alternateName lang="lij">Baden-Würrtenberg</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Baden-W%C3%BCrttemberg</alternateName>
+                <alternateName lang="lld">Baden-Württemberg</alternateName>
+                <alternateName lang="lmo">Baden-Württemberg</alternateName>
+                <alternateName lang="lrc">ورتمبرگ</alternateName>
+                <alternateName lang="lt">Badenas-Viurtembergas</alternateName>
+                <alternateName lang="lv">Bādene-Virtemberga</alternateName>
+                <alternateName lang="lzh">巴登-符騰堡</alternateName>
+                <alternateName lang="mg">Baden-Württemberg</alternateName>
+                <alternateName lang="min">Baden-Württemberg</alternateName>
+                <alternateName lang="mk">Баден-Виртемберг</alternateName>
+                <alternateName lang="ml">ബാഡൻ-വ്യൂർട്ടംബർഗ്</alternateName>
+                <alternateName lang="mn">Баден-Вюртемберг</alternateName>
+                <alternateName lang="mr">बाडेन-व्युर्टेंबर्ग</alternateName>
+                <alternateName lang="ms">Baden-Württemberg</alternateName>
+                <alternateName lang="mzn">بادن-وورتمبرگ</alternateName>
+                <alternateName lang="nah">Baden-Württemberg</alternateName>
+                <alternateName lang="nan">Baden-Württemberg</alternateName>
+                <alternateName lang="nap">Baden-Württemberg</alternateName>
+                <alternateName lang="nb">Baden-Württemberg</alternateName>
+                <alternateName lang="nds">Baden-Württemberg</alternateName>
+                <alternateName lang="nds-NL">Boaden-Wurttembaarg</alternateName>
+                <alternateName lang="ne">बाडेन-वुर्टेम्बर्ग</alternateName>
+                <alternateName lang="nl">Baden-Württemberg</alternateName>
+                <alternateName lang="nn">Baden-Württemberg</alternateName>
+                <alternateName lang="nrm">Baden-Württemberg</alternateName>
+                <alternateName lang="nuts">DE1</alternateName>
+                <alternateName lang="oc">Baden-Württemberg</alternateName>
+                <alternateName lang="om">Baden-Wurttemberg</alternateName>
+                <alternateName lang="os">Баден-Вюртемберг</alternateName>
+                <alternateName lang="pa">ਬਾਡਨ-ਵਰਟਮਬਰਕ</alternateName>
+                <alternateName lang="pam">Baden-Württemberg</alternateName>
+                <alternateName lang="pap">Baden-Württemberg</alternateName>
+                <alternateName lang="pcd">Baden-Württemberg</alternateName>
+                <alternateName lang="pfl">Bade-Wirddebärsch</alternateName>
+                <alternateName lang="pl">Badenia-Wirtembergia</alternateName>
+                <alternateName lang="pms">Baden-Württemberg</alternateName>
+                <alternateName lang="pnb">بادنورتمبرگ</alternateName>
+                <alternateName lang="ps">باډن ورټمبرګ</alternateName>
+                <alternateName lang="pt">Baden-Württemberg</alternateName>
+                <alternateName lang="qu">Baden-Württemberg</alternateName>
+                <alternateName lang="rm">Baden-Württemberg</alternateName>
+                <alternateName lang="ro">Baden-Württemberg</alternateName>
+                <alternateName lang="ru">Баден-Вюртемберг</alternateName>
+                <alternateName lang="sah">Баден Вүртемберг</alternateName>
+                <alternateName lang="sc">Baden-Württemberg</alternateName>
+                <alternateName lang="scn">Baden-Württemberg</alternateName>
+                <alternateName lang="sco">Baden-Württemberg</alternateName>
+                <alternateName lang="sd">بيڊن ورٽمبرگ</alternateName>
+                <alternateName lang="se">Baden-Württemberg</alternateName>
+                <alternateName lang="si">බාඩෙන්-වුට්ටම්බර්ග්</alternateName>
+                <alternateName lang="sk">Bádensko-Württembersko</alternateName>
+                <alternateName lang="sl">Baden-Württemberg</alternateName>
+                <alternateName lang="so">Baden-Wurttemberg</alternateName>
+                <alternateName lang="sq">Baden-Vyrtemberg</alternateName>
+                <alternateName lang="sr">Баден-Виртемберг</alternateName>
+                <alternateName lang="srn">Baden-Württemberg</alternateName>
+                <alternateName lang="stq">Baden-Würtembierich</alternateName>
+                <alternateName lang="sv">Baden-Württemberg</alternateName>
+                <alternateName lang="sw">Baden-Württemberg</alternateName>
+                <alternateName lang="ta">பேடன்-வர்ட்டென்பர்க்</alternateName>
+                <alternateName lang="te">బాడెన్-వుటెంబర్గ్</alternateName>
+                <alternateName lang="tg">Баден-Вюртемберг</alternateName>
+                <alternateName lang="th">รัฐบาเดิน-เวือร์ทเทิมแบร์ค</alternateName>
+                <alternateName lang="tk">Baden-Württemberg</alternateName>
+                <alternateName lang="tl">Baden-Wurtemberg</alternateName>
+                <alternateName lang="tr">Baden-Württemberg</alternateName>
+                <alternateName lang="tt">Баден-Вүртемберг</alternateName>
+                <alternateName lang="uk">Баден-Вюртемберг</alternateName>
+                <alternateName lang="ur">بادن-وورتمبرگ</alternateName>
+                <alternateName lang="uz">Baden-Vyurtemberg</alternateName>
+                <alternateName lang="vec">Baden-Württemberg</alternateName>
+                <alternateName lang="vi">Baden-Württemberg</alternateName>
+                <alternateName lang="vls">Baden-Württemberg</alternateName>
+                <alternateName lang="vo">Badän-Vürtän</alternateName>
+                <alternateName lang="wa">Baden-Württemberg</alternateName>
+                <alternateName lang="war">Baden-Württemberg</alternateName>
+                <alternateName lang="wkdt">Q985</alternateName>
+                <alternateName lang="wo">Baden-Württemberg</alternateName>
+                <alternateName lang="wuu">巴登-符腾堡州</alternateName>
+                <alternateName lang="yi">באדן-ווירטמבורג</alternateName>
+                <alternateName lang="yo">Baden-Württemberg</alternateName>
+                <alternateName lang="yue">巴登－烏騰堡</alternateName>
+                <alternateName lang="zh">巴登-符腾堡</alternateName>
+                <alternateName lang="zh-HK">巴登－符腾堡</alternateName>
+                <alternateName lang="zh-MO">巴登－符腾堡</alternateName>
+                <alternateName lang="zh-MY">巴登－符腾堡</alternateName>
+                <alternateName lang="zh-SG">巴登－符腾堡</alternateName>
+                <alternateName lang="zu">Baden-Württemberg</alternateName>
+                <alternateName lang="zh-Hant">巴登－符腾堡</alternateName>
+                <timezone dstOffset="2.0" gmtOffset="1.0">Europe/Berlin</timezone>
+                <bbox>
+                    <west>7.51159</west>
+                    <north>49.79148</north>
+                    <east>10.49575</east>
+                    <south>47.53236</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>152.51048278808594</score>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:23:45 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=US&lang=en&name_equals=United%20States&q=United%20States&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:23:50 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>1</totalResultsCount>
+            <geoname>
+                <toponymName>United States</toponymName>
+                <name>United States</name>
+                <lat>39.76</lat>
+                <lng>-98.5</lng>
+                <geonameId>6252001</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>A</fcl>
+                <fcode>PCLI</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>independent political entity</fcodeName>
+                <population>327167434</population>
+                <adminCode1>00</adminCode1>
+                <adminName1/>
+                <asciiName>United States</asciiName>
+                <alternateNames>'Amelika,A.S,ABD,ABS,ABŞ,ACSH,AISH,AKSH,ALeaa-Oko ti Amerika,AMN,ANU,AQSH,AS,Amelika,America,Amerika,Amerika Birlesik Devletleri,Amerika Birleşik Devletleri,Amerika Sarikat,Amerikan Yhdysvallat,Amerikas Foerenta Stater,Amerikas Forenede Stater,Amerikas Förenta Stater,Amerikas Savienotas Valstis,Amerikas Savienotās Valstis,Amerikas forente stater,Amerikayi Miacʻeal Nahangner,Amerikayi Miacʻyal Nahangner,Ameriketako Estatu Batuak,Ameriki,Amurka,Amérika Sarikat,Amɛrika,Amẹrikà,Bandariki Nordur-Ameriku,Bandarikin,Bandaríki Norður-Ameríku,Bandaríkin,DYA,Dei amerikanske sambandsstatane,Dewleten Yekbuyi yen Amerikaye,Dewletên Yekbûyî yên Amerîkayê,Dowlaaji Dentuɗi Amerik,EUA,Estados Unidos,Estats Units,Estatu Batuak,Etaa Sini,Etats-Unis,Etazonia,Feriene Steaten,Forente stater,Hoa Ky,Hoa Kỳ,Hononga o Amerika,IM,IPA,JAV,Jungtines Amerikos Valstijos,Jungtines Valstijos,Jungtinės Amerikos Valstijos,Jungtinės Valstijos,Leta Zunze Ubumwe za Amerika,Maraykanka,Marekani,Miacʻeal Nahangner,Qo'shma Shtatlar,S.U.A.,SA,SAD,SAM,SASHH,SHBA,SSHA,SU,SUA,Sambandsstatane,Sjedinene Americke Drzave,Sjedinene Drzave,Sjedinjene Americke Drzave,Sjedinjene Američke Države,Soedinennye Shtaty,Spojene staty,Spojene staty americke,Spojené státy,Spojené státy americké,Spojené štáty,Spojené štáty americké,Spoluceni Stati Ameriki,Stadis Unids da l'America,Stadis Unids da l’America,Stany Zjednoczone,Statele Unite ale Americii,Stati Uniti,Statys Unys,Suedineni shhati,U.S.,U.S.A.,UDA,US,USA,USA nutome,United States,United States of America,Usono,VS,VSA,Vereenegt Staaten,Vereinigte Staaten,Vereinigten Staaten von Amerika,Verenigde Staten,Yhdysvallat,ZDA,Zdruzene drzave Amerike,Združene države Amerike,Zlucanya Staty Ameryki,Zluchanyja Shtaty,alawlayat almthdt alamrykyt,alwlayat almthdt,alwlayat almthdt alamrykyt,amerika,amryka,ashsh,ayalat mthdh,ayalat mthdh amryka,i'u esa,i-U.S,l-Istati Uniti,ma. yu.,mei guo,migug,mthdh ayalat,p"s,sanyukta rajya amarika,sanyukta rajya amerika,sanyukta rajya:,shrath‡,wڵatە yەkgrtwwەkan,ya q sh,yu ʿesi,yu'es,yu.aisa.,yu.es,yu.es.,yu.esa.,yuktarastra,yuuaaatit,yuʿesi,yways,ywnayٹiڑ siٹyٹis,ÂLeaa-Ôko tî Amerika,États-Unis,ʻAmelika,ʼrh״b,ΗΠΑ,АИШ,АКШ,АНУ,АЦШ,АҚШ,Злучаныя Штаты,Злучаныя Штаты Амерыкі,ИМ,САД,САЩ,США,Соединенные Штаты,Сполучені Штати Америки,Съединени щати,Сједињене Америчке Државе,Сједињене Државе,ԱՄՆ,Ամերիկայի Միացեալ Նահանգներ,Ամերիկայի Միացյալ Նահանգներ,Միացեալ Նահանգներ,Միացյալ Նահանգներ,ארה״ב,פֿ"ש,ئا ق ش,الاولايات المتحدة الامريكية,الولايات المتحدة,الولايات المتحدة الأمريكية,امریکا,ایالات متحده,ایالات متحدهٔ امریکا,متحده آيالات,وڵاتە یەکگرتووەکان,يوايس,یوٗنایٹِڑ سِٹیٹِس,अमेरिका,यू.एस.,संयुक्त राज्य अमरिका,संयुक्त राज्य अमेरिका,संयुक्त राज्य:,ইউ এস,মা. যু.,ਯੂ.ਐੱਸ.,યુ.એસ.,ଯୁକ୍ତରାଷ୍ଟ୍ର,யூஎஸ்,యు.ఎస్.,ಯು.ಎಸ್,യു.എസ്,එ.ජ,สหรัฐฯ,ສະຫະລດ,ສະຫະລັດ,ཡ་ཨས་ཨ,ཡུ་ཨེས་ཨེ,ཨ་མ་ར་ཀ།,ཨ་མེ་རི་ཀ།,ယူအက်စ်,აშშ,ዩ ኤስ,ዩኤስ,ស.រ.អ,アメリカ,美国,美國,ꂰꇩ,미국</alternateNames>
+                <elevation/>
+                <srtm3>543</srtm3>
+                <astergdem>532</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName isPreferredName="true" lang="aa">United States</alternateName>
+                <alternateName isShortName="true" lang="abbr">US</alternateName>
+                <alternateName isPreferredName="true" lang="af">VSA</alternateName>
+                <alternateName isPreferredName="true" lang="ak">Amɛrika</alternateName>
+                <alternateName isPreferredName="true" lang="am">ዩ ኤስ</alternateName>
+                <alternateName isPreferredName="true" lang="ar">الولايات المتحدة الأمريكية</alternateName>
+                <alternateName isPreferredName="true" lang="as">মা. যু.</alternateName>
+                <alternateName isPreferredName="true" lang="az">ABŞ</alternateName>
+                <alternateName isPreferredName="true" lang="be">Злучаныя Штаты Амерыкі</alternateName>
+                <alternateName isPreferredName="true" lang="bg">САЩ</alternateName>
+                <alternateName isPreferredName="true" lang="bm">Ameriki</alternateName>
+                <alternateName isPreferredName="true" lang="bn">ইউ এস</alternateName>
+                <alternateName isPreferredName="true" lang="bo">ཨ་མེ་རི་ཀ།</alternateName>
+                <alternateName isPreferredName="true" lang="br">SU</alternateName>
+                <alternateName isPreferredName="true" lang="bs">SAD</alternateName>
+                <alternateName isPreferredName="true" lang="ca">EUA</alternateName>
+                <alternateName isPreferredName="true" lang="ce">АЦШ</alternateName>
+                <alternateName lang="ckb">وڵاتە یەکگرتووەکان</alternateName>
+                <alternateName isPreferredName="true" lang="cs">Spojené státy americké</alternateName>
+                <alternateName isPreferredName="true" lang="cy">UDA</alternateName>
+                <alternateName isPreferredName="true" lang="da">Amerikas Forenede Stater</alternateName>
+                <alternateName isShortName="true" lang="de">USA</alternateName>
+                <alternateName isPreferredName="true" lang="dz">ཡུ་ཨེས་ཨེ</alternateName>
+                <alternateName isPreferredName="true" lang="ee">USA nutome</alternateName>
+                <alternateName isPreferredName="true" lang="el">ΗΠΑ</alternateName>
+                <alternateName isPreferredName="true" isShortName="true" lang="en">United States</alternateName>
+                <alternateName isPreferredName="true" lang="eo">Usono</alternateName>
+                <alternateName isPreferredName="true" lang="es">Estados Unidos</alternateName>
+                <alternateName isPreferredName="true" lang="et">USA</alternateName>
+                <alternateName isPreferredName="true" lang="eu">Estatu Batuak</alternateName>
+                <alternateName isPreferredName="true" lang="fa">ایالات متحده</alternateName>
+                <alternateName isPreferredName="true" lang="ff">Dowlaaji Dentuɗi Amerik</alternateName>
+                <alternateName isPreferredName="true" lang="fi">USA</alternateName>
+                <alternateName isPreferredName="true" lang="fo">USA</alternateName>
+                <alternateName isPreferredName="true" lang="fr">États-Unis</alternateName>
+                <alternateName isPreferredName="true" lang="fy">VS</alternateName>
+                <alternateName isPreferredName="true" lang="ga">SAM</alternateName>
+                <alternateName isPreferredName="true" lang="gd">SA</alternateName>
+                <alternateName isPreferredName="true" lang="gl">EUA</alternateName>
+                <alternateName isPreferredName="true" lang="gu">યુ.એસ.</alternateName>
+                <alternateName isPreferredName="true" lang="ha">Amurka</alternateName>
+                <alternateName isPreferredName="true" lang="he">ארה״ב</alternateName>
+                <alternateName isPreferredName="true" lang="hi">संयुक्त राज्य अमेरिका</alternateName>
+                <alternateName isShortName="true" lang="hr">SAD</alternateName>
+                <alternateName isPreferredName="true" lang="hu">USA</alternateName>
+                <alternateName isShortName="true" lang="hy">ԱՄՆ</alternateName>
+                <alternateName isShortName="true" lang="hyw">ԱՄՆ</alternateName>
+                <alternateName isPreferredName="true" lang="ia">SUA</alternateName>
+                <alternateName isPreferredName="true" lang="id">AS</alternateName>
+                <alternateName isPreferredName="true" lang="ig">United States</alternateName>
+                <alternateName isPreferredName="true" lang="ii">ꂰꇩ</alternateName>
+                <alternateName isPreferredName="true" lang="is">Bandaríki Norður-Ameríku</alternateName>
+                <alternateName isPreferredName="true" lang="it">Stati Uniti</alternateName>
+                <alternateName isPreferredName="true" lang="ja">アメリカ</alternateName>
+                <alternateName isPreferredName="true" lang="jv">AS</alternateName>
+                <alternateName isPreferredName="true" lang="ka">აშშ</alternateName>
+                <alternateName isPreferredName="true" lang="ki">Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="kk">АҚШ</alternateName>
+                <alternateName isPreferredName="true" lang="kl">USA</alternateName>
+                <alternateName isPreferredName="true" lang="km">ស.រ.អ</alternateName>
+                <alternateName isPreferredName="true" lang="kn">ಯು.ಎಸ್</alternateName>
+                <alternateName isPreferredName="true" lang="ko">미국</alternateName>
+                <alternateName isPreferredName="true" lang="ks">یوٗنایٹِڑ سِٹیٹِس</alternateName>
+                <alternateName isPreferredName="true" lang="ku">DYA</alternateName>
+                <alternateName isPreferredName="true" lang="kw">Statys Unys</alternateName>
+                <alternateName isPreferredName="true" lang="ky">АКШ</alternateName>
+                <alternateName isPreferredName="true" lang="lb">Vereenegt Staaten</alternateName>
+                <alternateName isPreferredName="true" lang="lg">Amerika</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/United_States</alternateName>
+                <alternateName isPreferredName="true" lang="ln">Ameriki</alternateName>
+                <alternateName isPreferredName="true" lang="lo">ສະຫະລັດ</alternateName>
+                <alternateName isShortName="true" lang="lt">Jungtinės Valstijos</alternateName>
+                <alternateName isPreferredName="true" lang="lu">Ameriki</alternateName>
+                <alternateName isPreferredName="true" lang="lv">Amerikas Savienotās Valstis</alternateName>
+                <alternateName isPreferredName="true" lang="mg">Etazonia</alternateName>
+                <alternateName isPreferredName="true" lang="mi">Hononga o Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="mk">САД</alternateName>
+                <alternateName isPreferredName="true" lang="ml">യു.എസ്</alternateName>
+                <alternateName isPreferredName="true" lang="mn">АНУ</alternateName>
+                <alternateName isPreferredName="true" lang="mr">यू.एस.</alternateName>
+                <alternateName isPreferredName="true" lang="ms">A.S</alternateName>
+                <alternateName isPreferredName="true" lang="mt">l-Istati Uniti</alternateName>
+                <alternateName isPreferredName="true" lang="my">ယူအက်စ်</alternateName>
+                <alternateName isPreferredName="true" lang="nb">USA</alternateName>
+                <alternateName isPreferredName="true" lang="nd">Amelika</alternateName>
+                <alternateName isPreferredName="true" lang="ne">अमेरिका</alternateName>
+                <alternateName isPreferredName="true" lang="nl">Verenigde Staten</alternateName>
+                <alternateName lang="nn">Sambandsstatane</alternateName>
+                <alternateName isPreferredName="true" lang="no">USA</alternateName>
+                <alternateName isPreferredName="true" lang="oc">Estats Units</alternateName>
+                <alternateName isPreferredName="true" lang="om">United States</alternateName>
+                <alternateName isPreferredName="true" lang="or">ଯୁକ୍ତରାଷ୍ଟ୍ର</alternateName>
+                <alternateName isPreferredName="true" lang="os">АИШ</alternateName>
+                <alternateName isPreferredName="true" lang="pa">ਯੂ.ਐੱਸ.</alternateName>
+                <alternateName isPreferredName="true" lang="pl">Stany Zjednoczone</alternateName>
+                <alternateName isPreferredName="true" lang="ps">متحده آيالات</alternateName>
+                <alternateName isPreferredName="true" lang="pt">EUA</alternateName>
+                <alternateName isPreferredName="true" lang="qu">Estados Unidos</alternateName>
+                <alternateName isPreferredName="true" lang="rm">Stadis Unids da l’America</alternateName>
+                <alternateName isPreferredName="true" lang="rn">Leta Zunze Ubumwe za Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="ro">S.U.A.</alternateName>
+                <alternateName isPreferredName="true" lang="ru">США</alternateName>
+                <alternateName isPreferredName="true" lang="sa">संयुक्त राज्य:</alternateName>
+                <alternateName isPreferredName="true" lang="sd">يوايس</alternateName>
+                <alternateName isPreferredName="true" lang="se">USA</alternateName>
+                <alternateName isPreferredName="true" lang="sg">ÂLeaa-Ôko tî Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="si">එ.ජ</alternateName>
+                <alternateName isPreferredName="true" lang="sk">Spojené štáty americké</alternateName>
+                <alternateName isPreferredName="true" lang="sl">ZDA</alternateName>
+                <alternateName isPreferredName="true" lang="sn">Amerika</alternateName>
+                <alternateName isPreferredName="true" lang="so">Maraykanka</alternateName>
+                <alternateName isPreferredName="true" lang="sq">SHBA</alternateName>
+                <alternateName isPreferredName="true" lang="sr">Сједињене Државе</alternateName>
+                <alternateName isPreferredName="true" lang="su">Amérika Sarikat</alternateName>
+                <alternateName isPreferredName="true" lang="sv">USA</alternateName>
+                <alternateName isPreferredName="true" lang="sw">Marekani</alternateName>
+                <alternateName isPreferredName="true" lang="ta">யூஎஸ்</alternateName>
+                <alternateName isPreferredName="true" lang="te">యు.ఎస్.</alternateName>
+                <alternateName isPreferredName="true" lang="tg">ИМ</alternateName>
+                <alternateName isPreferredName="true" lang="th">สหรัฐฯ</alternateName>
+                <alternateName isPreferredName="true" lang="ti">ዩኤስ</alternateName>
+                <alternateName isPreferredName="true" lang="tk">ABŞ</alternateName>
+                <alternateName isPreferredName="true" lang="to">ʻAmelika</alternateName>
+                <alternateName isShortName="true" lang="tr">ABD</alternateName>
+                <alternateName isPreferredName="true" lang="tt">АКШ</alternateName>
+                <alternateName isPreferredName="true" lang="ug">ئا ق ش</alternateName>
+                <alternateName isPreferredName="true" lang="uk">США</alternateName>
+                <alternateName isPreferredName="true" lang="ur">امریکا</alternateName>
+                <alternateName isPreferredName="true" lang="uz">Qo'shma Shtatlar</alternateName>
+                <alternateName isPreferredName="true" lang="vi">Hoa Kỳ</alternateName>
+                <alternateName lang="wkdt">Q30</alternateName>
+                <alternateName isPreferredName="true" lang="wo">Etaa Sini</alternateName>
+                <alternateName isPreferredName="true" lang="yi">פֿ"ש</alternateName>
+                <alternateName isPreferredName="true" lang="yo">Amẹrikà</alternateName>
+                <alternateName isPreferredName="true" lang="zh">美国</alternateName>
+                <alternateName isPreferredName="true" lang="zh-Hant">美國</alternateName>
+                <alternateName isPreferredName="true" lang="zu">i-U.S</alternateName>
+                <alternateName lang="zh-Hant">美国</alternateName>
+                <bbox>
+                    <west>172.43643</west>
+                    <north>71.38666</north>
+                    <east>-66.94919</east>
+                    <south>18.91019</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>93.61357116699219</score>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:23:51 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=FR&lang=en&name_equals=Abbeville&q=Abbeville,%20Hauts-de-France,%20France&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:23:56 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>4</totalResultsCount>
+            <geoname>
+                <toponymName>Abbeville</toponymName>
+                <name>Abbeville</name>
+                <lat>50.10521</lat>
+                <lng>1.83547</lng>
+                <geonameId>3038789</geonameId>
+                <countryCode>FR</countryCode>
+                <countryName>France</countryName>
+                <fcl>P</fcl>
+                <fcode>PPLA3</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>seat of a third-order administrative division</fcodeName>
+                <population>26461</population>
+                <adminCode1 ISO3166-2="HDF">32</adminCode1>
+                <adminName1>Hauts-de-France</adminName1>
+                <asciiName>Abbeville</asciiName>
+                <alternateNames>Abbatis Villa,Abbevil',Abbeville,Abbéville,Abevil,Abeville,Abvij,Abvil,Abvil',Abvilis,Advile,XAB,a bu wei er,abeubil,abfyl,abuvuiru,abvili,abwwyl,abwyl,Аббевіль,Абвил,Абвиль,Абвиј,Абевил,Աբեվիլ,أبفيل,ابوویل,ابویل,აბვილი,アブヴィル,阿布维尔,아브빌</alternateNames>
+                <elevation/>
+                <srtm3>10</srtm3>
+                <astergdem>12</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2 ISO3166-2="80">80</adminCode2>
+                <adminName2>Somme</adminName2>
+                <adminCode3>801</adminCode3>
+                <adminName3>Arrondissement of Abbeville</adminName3>
+                <adminCode4>80001</adminCode4>
+                <adminName4>Abbeville</adminName4>
+                <alternateName lang="ar">أبفيل</alternateName>
+                <alternateName lang="cs">Abbeville</alternateName>
+                <alternateName lang="da">Abbeville</alternateName>
+                <alternateName lang="de">Abbeville</alternateName>
+                <alternateName lang="en">Abbeville</alternateName>
+                <alternateName lang="eo">Abbeville</alternateName>
+                <alternateName lang="et">Abbeville</alternateName>
+                <alternateName lang="fa">ابویل</alternateName>
+                <alternateName lang="fr">Abbeville</alternateName>
+                <alternateName lang="gl">Abbeville</alternateName>
+                <alternateName lang="hy">Աբեվիլ</alternateName>
+                <alternateName lang="iata">XAB</alternateName>
+                <alternateName lang="it">Abbeville</alternateName>
+                <alternateName lang="ja">アブヴィル</alternateName>
+                <alternateName lang="ka">აბვილი</alternateName>
+                <alternateName lang="kk">Абвиль</alternateName>
+                <alternateName lang="ko">아브빌</alternateName>
+                <alternateName lang="la">Abbatis Villa</alternateName>
+                <alternateName lang="link">https://ru.wikipedia.org/wiki/%D0%AD%D0%B1%D0%B1%D0%B8%D0%B2%D0%B8%D0%BB%D0%BB</alternateName>
+                <alternateName lang="lt">Abvilis</alternateName>
+                <alternateName lang="mzn">ابوویل</alternateName>
+                <alternateName lang="nl">Abbeville</alternateName>
+                <alternateName lang="pcd">Advile</alternateName>
+                <alternateName lang="pl">Abbéville</alternateName>
+                <alternateName isPreferredName="true" lang="post">80100</alternateName>
+                <alternateName lang="ro">Abbeville</alternateName>
+                <alternateName lang="ru">Абвиль</alternateName>
+                <alternateName lang="sr">Абвил</alternateName>
+                <alternateName lang="sv">Abbeville</alternateName>
+                <alternateName lang="uk">Аббевіль</alternateName>
+                <alternateName lang="unlc">FRABB</alternateName>
+                <alternateName lang="zh">阿布维尔</alternateName>
+                <alternateName lang="zh-Hant">阿布维尔</alternateName>
+                <timezone dstOffset="2.0" gmtOffset="1.0">Europe/Paris</timezone>
+                <bbox>
+                    <west>1.80257</west>
+                    <north>50.12631</north>
+                    <east>1.86837</east>
+                    <south>50.08412</south>
+                    <accuracyLevel>2</accuracyLevel>
+                </bbox>
+                <score>130.46641540527344</score>
+            </geoname>
+            <geoname>
+                <toponymName>Abbeville</toponymName>
+                <name>Abbeville</name>
+                <lat>50.10528</lat>
+                <lng>1.83528</lng>
+                <geonameId>6455375</geonameId>
+                <countryCode>FR</countryCode>
+                <countryName>France</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM4</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>fourth-order administrative division</fcodeName>
+                <population>23231</population>
+                <adminCode1 ISO3166-2="HDF">32</adminCode1>
+                <adminName1>Hauts-de-France</adminName1>
+                <asciiName>Abbeville</asciiName>
+                <alternateNames>80001,Abbeville</alternateNames>
+                <elevation/>
+                <srtm3>10</srtm3>
+                <astergdem>15</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2 ISO3166-2="80">80</adminCode2>
+                <adminName2>Somme</adminName2>
+                <adminCode3>801</adminCode3>
+                <adminName3>Arrondissement of Abbeville</adminName3>
+                <adminCode4>80001</adminCode4>
+                <adminName4>Abbeville</adminName4>
+                <alternateName isShortName="true" lang="fr">Abbeville</alternateName>
+                <alternateName lang="lauc">80001</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Abbeville</alternateName>
+                <timezone dstOffset="2.0" gmtOffset="1.0">Europe/Paris</timezone>
+                <bbox>
+                    <west>1.789</west>
+                    <north>50.14316</north>
+                    <east>1.87352</east>
+                    <south>50.07705</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>41.81468200683594</score>
+            </geoname>
+            <geoname>
+                <toponymName>Arrondissement d'Abbeville</toponymName>
+                <name>Arrondissement of Abbeville</name>
+                <lat>50.16389</lat>
+                <lng>1.76297</lng>
+                <geonameId>3038788</geonameId>
+                <countryCode>FR</countryCode>
+                <countryName>France</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM3</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>third-order administrative division</fcodeName>
+                <population>121655</population>
+                <adminCode1 ISO3166-2="HDF">32</adminCode1>
+                <adminName1>Hauts-de-France</adminName1>
+                <asciiName>Arrondissement d'Abbeville</asciiName>
+                <alternateNames>Abbeville,Arrondissement d'Abbeville,Arrondissement of Abbeville</alternateNames>
+                <elevation/>
+                <srtm3>50</srtm3>
+                <astergdem>47</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2 ISO3166-2="80">80</adminCode2>
+                <adminName2>Somme</adminName2>
+                <adminCode3>801</adminCode3>
+                <adminName3>Arrondissement of Abbeville</adminName3>
+                <alternateName lang="en">Arrondissement of Abbeville</alternateName>
+                <alternateName isShortName="true" lang="fr">Abbeville</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Arrondissement_of_Abbeville</alternateName>
+                <timezone dstOffset="2.0" gmtOffset="1.0">Europe/Paris</timezone>
+                <bbox>
+                    <west>1.38022</west>
+                    <north>50.36634</north>
+                    <east>2.09067</east>
+                    <south>49.92856</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>40.45783233642578</score>
+            </geoname>
+            <geoname>
+                <toponymName>Abbeville-Saint-Lucien</toponymName>
+                <name>Abbeville-Saint-Lucien</name>
+                <lat>49.51643</lat>
+                <lng>2.16906</lng>
+                <geonameId>3038783</geonameId>
+                <countryCode>FR</countryCode>
+                <countryName>France</countryName>
+                <fcl>P</fcl>
+                <fcode>PPL</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>populated place</fcodeName>
+                <population>567</population>
+                <adminCode1 ISO3166-2="HDF">32</adminCode1>
+                <adminName1>Hauts-de-France</adminName1>
+                <asciiName>Abbeville-Saint-Lucien</asciiName>
+                <alternateNames>Abbevil'-Sen-Ljus'jan,Abbeville,Abbeville-Saint-Lucien,Abevil Sen Lisjen,a bo wei er sheng lu xi an,abwyl-sant-lwshn,Аббевіль-Сен-Люсьян,Абевил Сен Лисјен,ابویل-سانت-لوشن,阿伯维尔圣吕西安</alternateNames>
+                <elevation/>
+                <srtm3>150</srtm3>
+                <astergdem>153</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2 ISO3166-2="60">60</adminCode2>
+                <adminName2>Oise</adminName2>
+                <adminCode3>602</adminCode3>
+                <adminName3>Arrondissement of Clermont</adminName3>
+                <adminCode4>60003</adminCode4>
+                <adminName4>Abbeville-Saint-Lucien</adminName4>
+                <alternateName lang="fa">ابویل-سانت-لوشن</alternateName>
+                <alternateName lang="post">60480</alternateName>
+                <alternateName lang="sr">Абевил Сен Лисјен</alternateName>
+                <alternateName lang="uk">Аббевіль-Сен-Люсьян</alternateName>
+                <alternateName lang="zh">阿伯维尔圣吕西安</alternateName>
+                <alternateName lang="zh-Hant">阿伯维尔圣吕西安</alternateName>
+                <timezone dstOffset="2.0" gmtOffset="1.0">Europe/Paris</timezone>
+                <bbox>
+                    <west>2.16768</west>
+                    <north>49.51733</north>
+                    <east>2.17045</east>
+                    <south>49.51553</south>
+                    <accuracyLevel>2</accuracyLevel>
+                </bbox>
+                <score>37.195716857910156</score>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:23:56 GMT
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=BG&lang=en&name_equals=Sofia&q=Sofia,%20Sofia,%20Bulgaria&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Tue, 15 Dec 2026 16:18:15 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>5</totalResultsCount>
+            <geoname>
+                <toponymName>Sofia</toponymName>
+                <name>Sofia</name>
+                <lat>42.69751</lat>
+                <lng>23.32415</lng>
+                <geonameId>727011</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>P</fcl>
+                <fcode>PPLC</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>capital of a political entity</fcodeName>
+                <population>1152556</population>
+                <adminCode1 ISO3166-2="22">42</adminCode1>
+                <adminName1>Sofia-Capital</adminName1>
+                <asciiName>Sofia</asciiName>
+                <alternateNames>SOF,Safija,Serdica,Sofi,Sofia,Sofiae,Sofie,Sofii,Sofij,Sofija,Sofija osh,Sofijo,Sofio,Sofiya,Sofiä,Sofiýa,Sofja,Sofya,Sofía,Soifia,Sophia,Sredets,Suofeje,Suofėjė,Szofia,Szófia,Sòfia,Sófia,Sófía,Sóifia,Ulpia Serdica,cohviya,saphiya,seaphiya,sofeiy,sofi'a,sofia,sophiya,sopia,suo fei ya,swfya,swfyh,swpyh,Σόφια,Сафія,Софи,Софий,София,София ош,Софија,Софія,Софїꙗ,Սոֆիա,סאפיע,סופיה,سوفىيە,سۆفیا,صوفيا,صوفیه,صوفیہ,صوٙفیە,सोफिया,সফিয়া,ਸੋਫ਼ੀਆ,சோஃவியா,സോഫിയ,โซเฟีย,སོ་ཧྥི་ཡ།,სოფია,ሶፊያ,ソフィア,索菲亞,소피아,&#66371;&#66377;&#66374;&#66361;&#66352;</alternateNames>
+                <elevation/>
+                <srtm3>562</srtm3>
+                <astergdem>569</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>SOF46</adminCode2>
+                <adminName2>Sofia</adminName2>
+                <alternateName lang="af">Sofia</alternateName>
+                <alternateName lang="am">ሶፊያ</alternateName>
+                <alternateName lang="an">Sofiya</alternateName>
+                <alternateName lang="ar">صوفيا</alternateName>
+                <alternateName lang="arz">صوفيا</alternateName>
+                <alternateName lang="ast">Sofía</alternateName>
+                <alternateName lang="az">Sofiya</alternateName>
+                <alternateName lang="be">Сафія</alternateName>
+                <alternateName lang="bg">София</alternateName>
+                <alternateName lang="bn">সফিয়া</alternateName>
+                <alternateName lang="bo">སོ་ཧྥི་ཡ།</alternateName>
+                <alternateName lang="br">Sofia</alternateName>
+                <alternateName lang="bs">Sofija</alternateName>
+                <alternateName lang="bxr">Софи</alternateName>
+                <alternateName lang="ca">Sòfia</alternateName>
+                <alternateName lang="ce">Софи</alternateName>
+                <alternateName lang="ckb">سۆفیا</alternateName>
+                <alternateName lang="crh">Sofiya</alternateName>
+                <alternateName lang="cs">Sofia</alternateName>
+                <alternateName lang="cu">Софїꙗ</alternateName>
+                <alternateName lang="cv">Софи</alternateName>
+                <alternateName lang="cy">Sofia</alternateName>
+                <alternateName lang="da">Sofia</alternateName>
+                <alternateName lang="de">Sofia</alternateName>
+                <alternateName lang="diq">Sofya</alternateName>
+                <alternateName lang="el">Σόφια</alternateName>
+                <alternateName lang="en">Sofia</alternateName>
+                <alternateName lang="eo">Sofio</alternateName>
+                <alternateName lang="es">Sofía</alternateName>
+                <alternateName lang="eu">Sofia</alternateName>
+                <alternateName lang="fa">صوفیه</alternateName>
+                <alternateName lang="fi">Sofia</alternateName>
+                <alternateName lang="fr">Sofia</alternateName>
+                <alternateName lang="frp">Sofia</alternateName>
+                <alternateName lang="ga">Sóifia</alternateName>
+                <alternateName lang="gag">Sofiya</alternateName>
+                <alternateName lang="gd">Sofia</alternateName>
+                <alternateName lang="gl">Sofía</alternateName>
+                <alternateName lang="got">&#66371;&#66377;&#66374;&#66361;&#66352;</alternateName>
+                <alternateName lang="hbs">Sofija</alternateName>
+                <alternateName lang="he">סופיה</alternateName>
+                <alternateName lang="hi">सोफिया</alternateName>
+                <alternateName lang="hr">Sofija</alternateName>
+                <alternateName lang="hu">Szófia</alternateName>
+                <alternateName lang="hy">Սոֆիա</alternateName>
+                <alternateName lang="ia">Sofia</alternateName>
+                <alternateName lang="iata">SOF</alternateName>
+                <alternateName lang="id">Sofia</alternateName>
+                <alternateName lang="io">Sofiya</alternateName>
+                <alternateName lang="is">Sófía</alternateName>
+                <alternateName lang="it">Sofia</alternateName>
+                <alternateName lang="ja">ソフィア</alternateName>
+                <alternateName lang="ka">სოფია</alternateName>
+                <alternateName lang="kaa">Sofiya</alternateName>
+                <alternateName lang="kk">София</alternateName>
+                <alternateName lang="ko">소피아</alternateName>
+                <alternateName lang="kv">София</alternateName>
+                <alternateName lang="ky">София</alternateName>
+                <alternateName lang="la">Ulpia Serdica</alternateName>
+                <alternateName lang="lez">София</alternateName>
+                <alternateName lang="lij">Sòfia</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Sofia</alternateName>
+                <alternateName lang="lrc">صوٙفیە</alternateName>
+                <alternateName lang="lt">Sofija</alternateName>
+                <alternateName lang="lv">Sofija</alternateName>
+                <alternateName lang="mhr">Софий</alternateName>
+                <alternateName lang="mk">Софија</alternateName>
+                <alternateName lang="ml">സോഫിയ</alternateName>
+                <alternateName lang="mn">Софи</alternateName>
+                <alternateName lang="mr">सोफिया</alternateName>
+                <alternateName lang="myv">София ош</alternateName>
+                <alternateName lang="nah">Sofiya</alternateName>
+                <alternateName lang="nl">Sofia</alternateName>
+                <alternateName lang="nn">Sofia</alternateName>
+                <alternateName lang="no">Sofia</alternateName>
+                <alternateName lang="oc">Sòfia</alternateName>
+                <alternateName lang="os">София</alternateName>
+                <alternateName lang="pa">ਸੋਫ਼ੀਆ</alternateName>
+                <alternateName lang="pl">Sofia</alternateName>
+                <alternateName lang="pms">Sòfia</alternateName>
+                <alternateName lang="pnb">صوفیہ</alternateName>
+                <alternateName lang="post">1000</alternateName>
+                <alternateName lang="pt">Sófia</alternateName>
+                <alternateName lang="qu">Sofiya</alternateName>
+                <alternateName lang="rmy">Sofiya</alternateName>
+                <alternateName isPreferredName="true" lang="ro">Sofia</alternateName>
+                <alternateName lang="ru">София</alternateName>
+                <alternateName lang="rw">Sofiya</alternateName>
+                <alternateName lang="sah">София</alternateName>
+                <alternateName lang="sgs">Suofėjė</alternateName>
+                <alternateName lang="sk">Sofia</alternateName>
+                <alternateName lang="sq">Sofja</alternateName>
+                <alternateName lang="sr">Софија</alternateName>
+                <alternateName lang="sv">Sofia</alternateName>
+                <alternateName lang="szl">Sofijo</alternateName>
+                <alternateName lang="ta">சோஃவியா</alternateName>
+                <alternateName lang="tg">София</alternateName>
+                <alternateName lang="th">โซเฟีย</alternateName>
+                <alternateName lang="tk">Sofiýa</alternateName>
+                <alternateName lang="tr">Sofya</alternateName>
+                <alternateName lang="tt">Sofiä</alternateName>
+                <alternateName lang="udm">София</alternateName>
+                <alternateName lang="ug">سوفىيە</alternateName>
+                <alternateName lang="uk">Софія</alternateName>
+                <alternateName lang="unlc">BGSOF</alternateName>
+                <alternateName lang="ur">صوفیہ</alternateName>
+                <alternateName lang="uz">Sofiya</alternateName>
+                <alternateName lang="vec">Sòfia</alternateName>
+                <alternateName lang="vep">Sofii</alternateName>
+                <alternateName lang="vo">Sofiya</alternateName>
+                <alternateName lang="wkdt">Q472</alternateName>
+                <alternateName lang="wo">Sofiya</alternateName>
+                <alternateName lang="yi">סאפיע</alternateName>
+                <alternateName lang="yue">索菲亞</alternateName>
+                <alternateName lang="zh">索菲亞</alternateName>
+                <alternateName lang="zh-TW">索菲亞</alternateName>
+                <alternateName lang="zh-Hant">索菲亞</alternateName>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <bbox>
+                    <west>23.13414</west>
+                    <north>42.83684</north>
+                    <east>23.51415</east>
+                    <south>42.55818</south>
+                    <accuracyLevel>2</accuracyLevel>
+                </bbox>
+                <score>384.05181884765625</score>
+            </geoname>
+            <geoname>
+                <toponymName>Sofia</toponymName>
+                <name>Sofia</name>
+                <lat>42.66667</lat>
+                <lng>23.8</lng>
+                <geonameId>727012</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM1</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>first-order administrative division</fcodeName>
+                <population>227610</population>
+                <adminCode1 ISO3166-2="23">58</adminCode1>
+                <adminName1>Sofia</adminName1>
+                <asciiName>Sofia</asciiName>
+                <alternateNames>BG412,Distretto di Sofia,Oblast Sofia,Oblast Sofija,Oblast Sofiya,Obwod sofijski,Obwód sofijski,Provincia de Sofia,Provincia de Sofía,Provinco Sofio,Província de Sofia,Regiunea Sofia,Sofi ajmag,Sofia,Sofia Chiu,Sofia Province,Sofia piirkond,Sofian alue,Sofiayi marz,Sofija,Sofijajy oblaest,Sofijos sritis,Sofijs'ka oblast',Sofijska oblast,Sofijskaja oblast',Sofijská oblast,Sofiska oblast,Sofiya,Sofiyska Oblast,Sofiyski Okrug,Sofiyski Okrŭg,Sofya,Sòfia,Sófia,Vilojati Sofija,astan swfyh,sofia zhou,sophi'a,sophiya,sopia ju,sopiis olki,soፊya,suo fei ya zhou,swfyh,swpyh,Вилояти София,Област София,Софи аймаг,Софийска област,Софийская область,Софиска област,София,Софияйы облæст,Софијска област,Софійська область,Սոֆիայի մարզ,סופיה,استان صوفیه,صوبہ صوفیہ,صوفيه,صوفیہ صوبہ,مقاطعة صوفيا,সোফিয়া,ਸੋਫਿਆ,სოფიის ოლქი,ሶፊያ,ソフィア州,索菲亞州,소피아 주</alternateNames>
+                <elevation/>
+                <srtm3>787</srtm3>
+                <astergdem>785</astergdem>
+                <continentCode>EU</continentCode>
+                <adminTypeName>province</adminTypeName>
+                <adminCode2/>
+                <adminName2/>
+                <alternateName lang="am">ሶፊያ</alternateName>
+                <alternateName lang="ar">مقاطعة صوفيا</alternateName>
+                <alternateName lang="az">Sofiya</alternateName>
+                <alternateName isPreferredName="true" lang="bg">Софийска област</alternateName>
+                <alternateName lang="bn">সোফিয়া</alternateName>
+                <alternateName lang="ca">Província de Sofia</alternateName>
+                <alternateName lang="cs">Sofijská oblast</alternateName>
+                <alternateName lang="de">Oblast Sofia</alternateName>
+                <alternateName isShortName="true" lang="en">Sofia</alternateName>
+                <alternateName lang="eo">Provinco Sofio</alternateName>
+                <alternateName lang="es">Provincia de Sofía</alternateName>
+                <alternateName lang="et">Sofia piirkond</alternateName>
+                <alternateName lang="fa">استان صوفیه</alternateName>
+                <alternateName lang="fi">Sofian alue</alternateName>
+                <alternateName lang="fr">Sofia</alternateName>
+                <alternateName lang="ha">Sofia</alternateName>
+                <alternateName lang="he">סופיה</alternateName>
+                <alternateName lang="hr">Sofijska oblast</alternateName>
+                <alternateName lang="hy">Սոֆիայի մարզ</alternateName>
+                <alternateName lang="id">Oblast Sofia</alternateName>
+                <alternateName lang="it">Distretto di Sofia</alternateName>
+                <alternateName lang="ja">ソフィア州</alternateName>
+                <alternateName lang="jv">Sofia</alternateName>
+                <alternateName lang="ka">სოფიის ოლქი</alternateName>
+                <alternateName lang="kk">София</alternateName>
+                <alternateName lang="ko">소피아 주</alternateName>
+                <alternateName lang="ky">София</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Sofia_Province</alternateName>
+                <alternateName lang="lt">Sofijos sritis</alternateName>
+                <alternateName lang="mk">Софиска област</alternateName>
+                <alternateName lang="mn">Софи аймаг</alternateName>
+                <alternateName lang="ms">Sofia</alternateName>
+                <alternateName lang="nan">Sofia Chiu</alternateName>
+                <alternateName lang="nuts">BG412</alternateName>
+                <alternateName lang="oc">Sòfia</alternateName>
+                <alternateName lang="om">Sofia</alternateName>
+                <alternateName lang="os">Софияйы облæст</alternateName>
+                <alternateName lang="pa">ਸੋਫਿਆ</alternateName>
+                <alternateName lang="pl">Obwód sofijski</alternateName>
+                <alternateName lang="pnb">صوبہ صوفیہ</alternateName>
+                <alternateName lang="ps">صوفيه</alternateName>
+                <alternateName lang="pt">Sófia</alternateName>
+                <alternateName lang="ro">Regiunea Sofia</alternateName>
+                <alternateName lang="ru">Софийская область</alternateName>
+                <alternateName lang="sco">Sofia Province</alternateName>
+                <alternateName lang="so">Sofia</alternateName>
+                <alternateName lang="sr">Софијска област</alternateName>
+                <alternateName lang="sv">Sofijska oblast</alternateName>
+                <alternateName lang="sw">Sofia</alternateName>
+                <alternateName lang="tg">Вилояти София</alternateName>
+                <alternateName lang="tr">Sofya</alternateName>
+                <alternateName lang="tt">София</alternateName>
+                <alternateName lang="uk">Софійська область</alternateName>
+                <alternateName lang="ur">صوفیہ صوبہ</alternateName>
+                <alternateName lang="uz">Sofiya</alternateName>
+                <alternateName lang="wkdt">Q202904</alternateName>
+                <alternateName lang="zh">索菲亞州</alternateName>
+                <alternateName lang="zh-Hant">索菲亞州</alternateName>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <bbox>
+                    <west>22.74846</west>
+                    <north>43.20098</north>
+                    <east>24.4831</east>
+                    <south>42.08147</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>82.65875244140625</score>
+            </geoname>
+            <geoname>
+                <toponymName>Stolichna Obshtina</toponymName>
+                <name>Sofia</name>
+                <lat>42.68647</lat>
+                <lng>23.30561</lng>
+                <geonameId>6458974</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>A</fcl>
+                <fcode>ADM2</fcode>
+                <fclName>country, state, region,...</fclName>
+                <fcodeName>second-order administrative division</fcodeName>
+                <population>1328120</population>
+                <adminCode1 ISO3166-2="22">42</adminCode1>
+                <adminName1>Sofia-Capital</adminName1>
+                <asciiName>Stolichna Obshtina</asciiName>
+                <alternateNames>Ajuntament de la Capital,Ctolichna Obshhina,Cтолична Oбщина,Municipality of the Capital,Sofia,Stolichna,Stolichna Obshtina,Столична</alternateNames>
+                <elevation/>
+                <srtm3>573</srtm3>
+                <astergdem>582</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>SOF46</adminCode2>
+                <adminName2>Sofia</adminName2>
+                <alternateName isShortName="true" lang="bg">Столична</alternateName>
+                <alternateName lang="ca">Ajuntament de la Capital</alternateName>
+                <alternateName isShortName="true" lang="en">Sofia</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Sofia_Capital_Municipality</alternateName>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <bbox>
+                    <west>23.05193</west>
+                    <north>42.89653</north>
+                    <east>23.6803</east>
+                    <south>42.41221</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>55.44996643066406</score>
+            </geoname>
+            <geoname>
+                <toponymName>Sofia Central Station</toponymName>
+                <name>Sofia Central Station</name>
+                <lat>42.7132</lat>
+                <lng>23.3203</lng>
+                <geonameId>7909998</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>S</fcl>
+                <fcode>RSTN</fcode>
+                <fclName>spot, building, farm</fclName>
+                <fcodeName>railroad station</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="22">42</adminCode1>
+                <adminName1>Sofia-Capital</adminName1>
+                <asciiName>Sofia Central Station</asciiName>
+                <alternateNames>Centraal station van Sofia,Central'nyj vokzal,Centralna gara Sofija,Estacion Central de Sofia,Estación Central de Sofía,Sofia,Sofia Central Station,Sofia Centralna,Sofia Hauptbahnhof,Sofija-Central'na,Sofya Merkez Gari,Sofya Merkez Garı,Stazione di Sofia Centrale,Szofia koezponti palyaudvar,Szófia központi pályaudvar,aystgah mrkzy swfyh,gara Centrala din Sofia,gara Centrală din Sofia,gare centrale de Sofia,sofia zhong yang yi,suo fei ya zhong yang che zhan,Софія-Центральна,Централна гара София,Центральный вокзал,ایستگاه مرکزی صوفیه,ソフィア中央駅,索菲亚中央车站,索菲亞中央車站</alternateNames>
+                <elevation/>
+                <srtm3>543</srtm3>
+                <astergdem>540</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>SOF46</adminCode2>
+                <adminName2>Sofia</adminName2>
+                <alternateName lang="bg">Централна гара София</alternateName>
+                <alternateName lang="cs">Sofia</alternateName>
+                <alternateName lang="de">Sofia Hauptbahnhof</alternateName>
+                <alternateName lang="en">Sofia Central Station</alternateName>
+                <alternateName lang="es">Estación Central de Sofía</alternateName>
+                <alternateName lang="fa">ایستگاه مرکزی صوفیه</alternateName>
+                <alternateName lang="fr">gare centrale de Sofia</alternateName>
+                <alternateName lang="hu">Szófia központi pályaudvar</alternateName>
+                <alternateName lang="it">Stazione di Sofia Centrale</alternateName>
+                <alternateName lang="ja">ソフィア中央駅</alternateName>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Sofia_Central_Station</alternateName>
+                <alternateName lang="nl">Centraal station van Sofia</alternateName>
+                <alternateName lang="pl">Sofia Centralna</alternateName>
+                <alternateName lang="ro">gara Centrală din Sofia</alternateName>
+                <alternateName lang="ru">Центральный вокзал</alternateName>
+                <alternateName lang="tr">Sofya Merkez Garı</alternateName>
+                <alternateName lang="uk">Софія-Центральна</alternateName>
+                <alternateName lang="wkdt">Q2095010</alternateName>
+                <alternateName lang="zh">索菲亚中央车站</alternateName>
+                <alternateName lang="zh-HK">索菲亞中央車站</alternateName>
+                <alternateName lang="zh-Hant">索菲亞中央車站</alternateName>
+                <alternateName lang="zh-Hant">索菲亞中央車站</alternateName>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <score>26.045822143554688</score>
+            </geoname>
+            <geoname>
+                <toponymName>Sofia</toponymName>
+                <name>Sofia</name>
+                <lat>43.27973</lat>
+                <lng>28.04091</lng>
+                <geonameId>10114222</geonameId>
+                <countryCode>BG</countryCode>
+                <countryName>Bulgaria</countryName>
+                <fcl>S</fcl>
+                <fcode>HTL</fcode>
+                <fclName>spot, building, farm</fclName>
+                <fcodeName>hotel</fcodeName>
+                <population>0</population>
+                <adminCode1 ISO3166-2="03">61</adminCode1>
+                <adminName1>Varna</adminName1>
+                <asciiName>Sofia</asciiName>
+                <alternateNames/>
+                <elevation/>
+                <srtm3>23</srtm3>
+                <astergdem>43</astergdem>
+                <continentCode>EU</continentCode>
+                <adminCode2>VAR06</adminCode2>
+                <adminName2>Varna</adminName2>
+                <timezone dstOffset="3.0" gmtOffset="2.0">Europe/Sofia</timezone>
+                <score>12.158157348632812</score>
+            </geoname>
+        </geonames>
+  recorded_at: Tue, 15 Dec 2026 16:18:15 GMT
+recorded_with: VCR 6.4.1

@@ -1,0 +1,412 @@
+{
+  "id": "https://data.getty.edu/vocab/tgn/7002066",
+  "_label": "Harbin",
+  "classified_as": [
+    {
+      "_label": "administrative entities",
+      "id": "http://vocab.getty.edu/aat/300261086",
+      "type": "Type"
+    },
+    {
+      "_label": "villages",
+      "attributed_by": [
+        {
+          "assigned": [
+            {
+              "_label": "historic",
+              "id": "http://vocab.getty.edu/aat/300456595",
+              "type": "Type"
+            }
+          ],
+          "assigned_property": "classified_as",
+          "type": "AttributeAssignment"
+        }
+      ],
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300008372",
+      "type": "Type"
+    },
+    {
+      "_label": "cities",
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300008389",
+      "type": "Type"
+    },
+    {
+      "_label": "regional capitals",
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300387220",
+      "type": "Type"
+    },
+    {
+      "_label": "provincial capitals",
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300387223",
+      "type": "Type"
+    },
+    {
+      "_label": "administrative centres",
+      "attributed_by": [
+        {
+          "assigned": [
+            {
+              "_label": "historic",
+              "id": "http://vocab.getty.edu/aat/300456595",
+              "type": "Type"
+            }
+          ],
+          "assigned_property": "classified_as",
+          "type": "AttributeAssignment"
+        }
+      ],
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300387264",
+      "type": "Type"
+    },
+    {
+      "_label": "industrial centers (inhabited places)",
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300387302",
+      "type": "Type"
+    },
+    {
+      "_label": "inhabited places",
+      "attributed_by": [
+        {
+          "assigned": [
+            {
+              "_label": "preferred place type",
+              "id": "http://vocab.getty.edu/aat/300460407",
+              "type": "Type"
+            }
+          ],
+          "assigned_property": "classified_as",
+          "type": "AttributeAssignment"
+        }
+      ],
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300008347",
+      "type": "Type"
+    }
+  ],
+  "defined_by": "POINT(126.65 45.75)",
+  "identified_by": [
+    {
+      "classified_as": [
+        {
+          "_label": "Getty Vocabularies Identifier",
+          "id": "http://vocab.getty.edu/aat/300404629",
+          "type": "Type"
+        }
+      ],
+      "content": 7002066,
+      "id": "http://vocab.getty.edu/tgn/7002066",
+      "type": "Identifier"
+    },
+    {
+      "attributed_by": {
+        "assigned": [
+          {
+            "_label": "preferred term",
+            "id": "http://vocab.getty.edu/aat/300404670",
+            "type": "Type"
+          }
+        ],
+        "assigned_property": "classified_as",
+        "id": "http://vocab.getty.edu/tgn/term/7002066#preferred-term-assignment",
+        "influenced_by": [
+          {
+            "_label": "English",
+            "id": "http://vocab.getty.edu/aat/300388277",
+            "type": "Type"
+          },
+          {
+            "_label": "Getty Vocabulary Program",
+            "content": "Getty Vocabulary Program",
+            "id": "http://vocab.getty.edu/contributor/10000000",
+            "type": "Group"
+          },
+          {
+            "_label": "Israel Museum, Jerusalem (Jerusalem, Israel)",
+            "content": "Israel Museum, Jerusalem (Jerusalem, Israel)",
+            "id": "http://vocab.getty.edu/contributor/10000298",
+            "type": "Group"
+          }
+        ],
+        "type": "AttributeAssignment"
+      },
+      "content": "Harbin",
+      "id": "http://vocab.getty.edu/tgn/term/1010069260-en",
+      "language": [
+        {
+          "_label": "English",
+          "id": "http://vocab.getty.edu/aat/300388277",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "classified_as": [
+        {
+          "_label": "preferred term",
+          "id": "http://vocab.getty.edu/aat/300404670",
+          "type": "Type"
+        }
+      ],
+      "content": "Harbin",
+      "id": "http://vocab.getty.edu/tgn/term/1007292508",
+      "type": "Name"
+    },
+    {
+      "content": "Harbin Shi",
+      "id": "http://vocab.getty.edu/tgn/term/1005611522-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "Pin-chiang-hsien",
+      "id": "http://vocab.getty.edu/tgn/term/1005611524-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "Pin-chiang",
+      "id": "http://vocab.getty.edu/tgn/term/1005611525-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "Ha-erh-pin-shih",
+      "id": "http://vocab.getty.edu/tgn/term/1005611527-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "Charbin",
+      "id": "http://vocab.getty.edu/tgn/term/1005611529-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "Ha'erbin",
+      "id": "http://vocab.getty.edu/tgn/term/1005611530-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "哈尔滨",
+      "id": "http://vocab.getty.edu/tgn/term/1005611531-zh",
+      "language": [
+        {
+          "_label": "Chinese",
+          "id": "http://vocab.getty.edu/aat/300388113",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "חרבין",
+      "id": "http://vocab.getty.edu/tgn/term/1005693852-he",
+      "language": [
+        {
+          "_label": "Hebrew",
+          "id": "http://vocab.getty.edu/aat/300388401",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "classified_as": [
+        {
+          "_label": "historical terms",
+          "id": "http://vocab.getty.edu/aat/300449151",
+          "type": "Type"
+        }
+      ],
+      "content": "Pinkiang",
+      "id": "http://vocab.getty.edu/tgn/term/1010140639-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "Ha-erh-pin",
+      "id": "http://vocab.getty.edu/tgn/term/1010173064-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "Kharbin",
+      "id": "http://vocab.getty.edu/tgn/term/1010184070-zh-Latn",
+      "language": [
+        {
+          "_label": "Chinese (transliterated)",
+          "id": "http://vocab.getty.edu/aat/300388122",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "classified_as": [
+        {
+          "_label": "historical terms",
+          "id": "http://vocab.getty.edu/aat/300449151",
+          "type": "Type"
+        }
+      ],
+      "content": "Pingkiang",
+      "id": "http://vocab.getty.edu/tgn/term/1010184071",
+      "type": "Name"
+    },
+    {
+      "attributed_by": {
+        "assigned": [
+          {
+            "_label": "preferred term",
+            "id": "http://vocab.getty.edu/aat/300404670",
+            "type": "Type"
+          }
+        ],
+        "assigned_property": "classified_as",
+        "id": "http://vocab.getty.edu/tgn/term/7002066#preferred-term-assignment",
+        "influenced_by": [
+          {
+            "_label": "Getty Vocabulary Program",
+            "content": "Getty Vocabulary Program",
+            "id": "http://vocab.getty.edu/contributor/10000000",
+            "type": "Group"
+          },
+          {
+            "_label": "Israel Museum, Jerusalem (Jerusalem, Israel)",
+            "content": "Israel Museum, Jerusalem (Jerusalem, Israel)",
+            "id": "http://vocab.getty.edu/contributor/10000298",
+            "type": "Group"
+          }
+        ],
+        "type": "AttributeAssignment"
+      },
+      "content": "Harbin",
+      "id": "http://vocab.getty.edu/tgn/term/1007292509-zh-Latn-pinyin-x-notone",
+      "language": [
+        {
+          "_label": "Chinese (transliterated Pinyin without tones)",
+          "id": "http://vocab.getty.edu/aat/300388118",
+          "type": "Language"
+        }
+      ],
+      "type": "Name"
+    },
+    {
+      "content": "Kharbine",
+      "id": "http://vocab.getty.edu/tgn/term/1010140230",
+      "type": "Name"
+    }
+  ],
+  "part_of": [
+    {
+      "_label": "Heilongjiang",
+      "classified_as": [
+        {
+          "_label": "preferred parent",
+          "id": "http://vocab.getty.edu/aat/300449152",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/tgn/1001290",
+      "type": "Place"
+    }
+  ]
+}

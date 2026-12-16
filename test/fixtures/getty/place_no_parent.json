@@ -1,0 +1,88 @@
+{
+  "id": "https://data.getty.edu/vocab/tgn/1000000",
+  "_label": "Top of the TGN hierarchy",
+  "classified_as": [
+    {
+      "_label": "facets (controlled vocabulary)",
+      "id": "http://vocab.getty.edu/aat/300386699",
+      "type": "Type"
+    },
+    {
+      "_label": "hierarchy roots",
+      "attributed_by": [
+        {
+          "assigned": [
+            {
+              "_label": "preferred place type",
+              "id": "http://vocab.getty.edu/aat/300460407",
+              "type": "Type"
+            }
+          ],
+          "assigned_property": "classified_as",
+          "type": "AttributeAssignment"
+        }
+      ],
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300387516",
+      "type": "Type"
+    }
+  ],
+  "defined_by": null,
+  "identified_by": [
+    {
+      "classified_as": [
+        {
+          "_label": "Getty Vocabularies Identifier",
+          "id": "http://vocab.getty.edu/aat/300404629",
+          "type": "Type"
+        }
+      ],
+      "content": 1000000,
+      "id": "http://vocab.getty.edu/tgn/1000000",
+      "type": "Identifier"
+    },
+    {
+      "attributed_by": {
+        "assigned": [
+          {
+            "_label": "preferred term",
+            "id": "http://vocab.getty.edu/aat/300404670",
+            "type": "Type"
+          }
+        ],
+        "assigned_property": "classified_as",
+        "id": "http://vocab.getty.edu/tgn/term/1000000#preferred-term-assignment",
+        "influenced_by": [
+          {
+            "_label": "Getty Vocabulary Program",
+            "content": "Getty Vocabulary Program",
+            "id": "http://vocab.getty.edu/contributor/10000000",
+            "type": "Group"
+          }
+        ],
+        "type": "AttributeAssignment"
+      },
+      "classified_as": [
+        {
+          "_label": "preferred term",
+          "id": "http://vocab.getty.edu/aat/300404670",
+          "type": "Type"
+        }
+      ],
+      "content": "Top of the TGN hierarchy",
+      "id": "http://vocab.getty.edu/tgn/term/1001175657",
+      "type": "Name"
+    },
+    {
+      "content": "TGN Root",
+      "id": "http://vocab.getty.edu/tgn/term/1010000000",
+      "type": "Name"
+    }
+  ]
+}

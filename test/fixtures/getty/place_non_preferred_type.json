@@ -1,0 +1,84 @@
+{
+  "id": "https://data.getty.edu/vocab/tgn/2051159",
+  "_label": "Atlanta",
+  "classified_as": [
+    {
+      "_label": "administrative entities",
+      "id": "http://vocab.getty.edu/aat/300261086",
+      "type": "Type"
+    },
+    {
+      "_label": "inhabited places",
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300008347",
+      "type": "Type"
+    }
+  ],
+  "defined_by": "POINT(-84.1333 45)",
+  "identified_by": [
+    {
+      "classified_as": [
+        {
+          "_label": "Getty Vocabularies Identifier",
+          "id": "http://vocab.getty.edu/aat/300404629",
+          "type": "Type"
+        }
+      ],
+      "content": 2051159,
+      "id": "http://vocab.getty.edu/tgn/2051159",
+      "type": "Identifier"
+    },
+    {
+      "attributed_by": {
+        "assigned": [
+          {
+            "_label": "preferred term",
+            "id": "http://vocab.getty.edu/aat/300404670",
+            "type": "Type"
+          }
+        ],
+        "assigned_property": "classified_as",
+        "id": "http://vocab.getty.edu/tgn/term/2051159#preferred-term-assignment",
+        "influenced_by": [
+          {
+            "_label": "Getty Vocabulary Program",
+            "content": "Getty Vocabulary Program",
+            "id": "http://vocab.getty.edu/contributor/10000000",
+            "type": "Group"
+          }
+        ],
+        "type": "AttributeAssignment"
+      },
+      "classified_as": [
+        {
+          "_label": "preferred term",
+          "id": "http://vocab.getty.edu/aat/300404670",
+          "type": "Type"
+        }
+      ],
+      "content": "Atlanta",
+      "id": "http://vocab.getty.edu/tgn/term/1010235835",
+      "type": "Name"
+    }
+  ],
+  "part_of": [
+    {
+      "_label": "Montmorency",
+      "classified_as": [
+        {
+          "_label": "preferred parent",
+          "id": "http://vocab.getty.edu/aat/300449152",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/tgn/2000982",
+      "type": "Place"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/2181605
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:21:30 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '3471'
+      Last-Modified:
+      - '2026-11-30T08:40:14'
+      Etag:
+      - '"a5d5416e7eb119a0461740d09de976f7a0575bb1e1310428710799f91a1aa8ae"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/2181605>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/2181605>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/2181605>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/2181605?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '12288'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Blue
+        Hills Reservation","attributed_by":[],"classified_as":[{"_label":"administrative
+        entities","id":"http://vocab.getty.edu/aat/300261086","type":"Type"},{"_label":"reserves
+        (lands)","attributed_by":[{"assigned":[{"_label":"preferred place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300403956","type":"Type"}],"defined_by":"POINT(-71.1167
+        42.2)","id":"https://data.getty.edu/vocab/tgn/2181605","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":2181605,"id":"http://vocab.getty.edu/tgn/2181605","type":"Identifier"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/2181605#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Blue
+        Hills Reservation","id":"http://vocab.getty.edu/tgn/term/1010463330","type":"Name"}],"part_of":[{"_label":"Norfolk","classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/1002724","type":"Place"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:21:30 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/7007517
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:21:42 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '88960'
+      Last-Modified:
+      - '2026-12-02T03:41:05'
+      Etag:
+      - '"07af9a9a3876ec6c50911f6d9615317bff392dba83338189a789640dd17d88a8"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/7007517>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/7007517>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/7007517>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/7007517?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '33'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Massachusetts","attributed_by":[{"assigned":[{"_label":"Boston","id":"http://vocab.getty.edu/tgn/7013445","type":"Place"}],"assigned_property":"gvp:tgn3202_capital_is","type":"AttributeAssignment"}],"classified_as":[{"_label":"administrative
+        entities","id":"http://vocab.getty.edu/aat/300261086","type":"Type"},{"_label":"first
+        level subdivisions (political entities)","classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387064","type":"Type"},{"_label":"states
+        (political divisions)","attributed_by":[{"assigned":[{"_label":"preferred
+        place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300000776","type":"Type"}],"defined_by":"POINT(-71.8333
+        42.25)","id":"https://data.getty.edu/vocab/tgn/7007517","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":7007517,"id":"http://vocab.getty.edu/tgn/7007517","type":"Identifier"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Massachusetts","id":"http://vocab.getty.edu/tgn/term/1007021334","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7007517#preferred-term-assignment","influenced_by":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Type"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Massachusetts","id":"http://vocab.getty.edu/tgn/term/1010000376-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Masachosèt","id":"http://vocab.getty.edu/tgn/term/1005805803-ht","language":[{"_label":"Haitian
+        (Haitian Creole)","id":"http://vocab.getty.edu/aat/300388389","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7007517#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Massachusetts","id":"http://vocab.getty.edu/tgn/term/1007021335-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"content":"מסצ''וסטס","id":"http://vocab.getty.edu/tgn/term/1005695205-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"麻省","id":"http://vocab.getty.edu/tgn/term/1005805827-yue","language":[{"_label":"Chinese,
+        Yue","id":"http://vocab.getty.edu/aat/300388135","type":"Language"}],"type":"Name"},{"content":"Masaĉuseco","id":"http://vocab.getty.edu/tgn/term/1005805799-eo","language":[{"_label":"Esperanto","id":"http://vocab.getty.edu/aat/300388282","type":"Language"}],"type":"Name"},{"content":"Masačusetsas","id":"http://vocab.getty.edu/tgn/term/1005805834-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"മസാച്യുസെറ്റ്സ്","id":"http://vocab.getty.edu/tgn/term/1005805854-ml","language":[{"_label":"Malayalam","id":"http://vocab.getty.edu/aat/300388787","type":"Language"}],"type":"Name"},{"content":"म्यासेच्युसेत्स","id":"http://vocab.getty.edu/tgn/term/1005805821-new","language":[{"_label":"Newari","id":"http://vocab.getty.edu/aat/300443825","type":"Language"}],"type":"Name"},{"content":"ਮੈਸਾਚੂਸਟਸ","id":"http://vocab.getty.edu/tgn/term/1005805808-pa","language":[{"_label":"Panjabi,
+        Eastern","id":"http://vocab.getty.edu/aat/300389058","type":"Language"}],"type":"Name"},{"content":"ᒫᓵᓲᓰᑦᔅ","id":"http://vocab.getty.edu/tgn/term/1005805835-iu","language":[{"_label":"Inuktitut","id":"http://vocab.getty.edu/aat/300443664","type":"Language"}],"type":"Name"},{"content":"Садружнасць
+        Масачусетс","id":"http://vocab.getty.edu/tgn/term/1005805817-be","language":[{"_label":"Belarusian","id":"http://vocab.getty.edu/aat/300387967","type":"Language"}],"type":"Name"},{"content":"Massaçusets","id":"http://vocab.getty.edu/tgn/term/1005805830-az","language":[{"_label":"Azerbaijani","id":"http://vocab.getty.edu/aat/300387903","type":"Language"}],"type":"Name"},{"content":"ማሣቹሰትስ","id":"http://vocab.getty.edu/tgn/term/1005805822-am","language":[{"_label":"Amharic","id":"http://vocab.getty.edu/aat/300387824","type":"Language"}],"type":"Name"},{"content":"Массачусеттс","id":"http://vocab.getty.edu/tgn/term/1007021350-sah","language":[{"_label":"Yakut","id":"http://vocab.getty.edu/aat/300443724","type":"Language"}],"type":"Name"},{"content":"მასაჩუსეტსი","id":"http://vocab.getty.edu/tgn/term/1005805811-xmf","language":[{"_label":"Mingrelian
+        ","id":"http://vocab.getty.edu/aat/300388877","type":"Language"}],"type":"Name"},{"content":"ماساتشوستس","id":"http://vocab.getty.edu/tgn/term/1005805798-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Méésíchóoshish
+        Hahoodzo","id":"http://vocab.getty.edu/tgn/term/1005805819-nv","language":[{"_label":"Navajo","id":"http://vocab.getty.edu/aat/300388952","type":"Language"}],"type":"Name"},{"content":"მასაჩუსეტსი","id":"http://vocab.getty.edu/tgn/term/1007021348-ka","language":[{"_label":"Georgian","id":"http://vocab.getty.edu/aat/300388343","type":"Language"}],"type":"Name"},{"content":"Mà-sat-chû-set","id":"http://vocab.getty.edu/tgn/term/1005805859-hak","language":[{"_label":"Chinese,
+        Hakka","id":"http://vocab.getty.edu/aat/300388124","type":"Language"}],"type":"Name"},{"content":"மாசச்சூசெட்ஸ்","id":"http://vocab.getty.edu/tgn/term/1005805810-ta","language":[{"_label":"Tamil","id":"http://vocab.getty.edu/aat/300389365","type":"Language"}],"type":"Name"},{"content":"မက်ဆာချူးဆက်ပြည်နယ်","id":"http://vocab.getty.edu/tgn/term/1005805815-my","language":[{"_label":"Burmese","id":"http://vocab.getty.edu/aat/300388042","type":"Language"}],"type":"Name"},{"content":"Commonwealth
+        of Massachusetts","id":"http://vocab.getty.edu/tgn/term/1005805809-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"ম্যাসাচুসেট্‌স","id":"http://vocab.getty.edu/tgn/term/1007021349-bpy","language":[{"_label":"Bishnupriya
+        Manipuri","id":"http://vocab.getty.edu/aat/300443808","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1005805794-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021337-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"content":"Μασαχουσέτη","id":"http://vocab.getty.edu/tgn/term/1005805845-el","language":[{"_label":"Greek","id":"http://vocab.getty.edu/aat/300388361","type":"Language"}],"type":"Name"},{"content":"Masačūsetsa","id":"http://vocab.getty.edu/tgn/term/1005805804-lv","language":[{"_label":"Latvian","id":"http://vocab.getty.edu/aat/300388696","type":"Language"}],"type":"Name"},{"content":"מאסאטשוסעטס","id":"http://vocab.getty.edu/tgn/term/1005805826-yi","language":[{"_label":"Yiddish","id":"http://vocab.getty.edu/aat/300389602","type":"Language"}],"type":"Name"},{"content":"รัฐแมสซาชูเซตส์","id":"http://vocab.getty.edu/tgn/term/1005805805-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"content":"Масачузетс","id":"http://vocab.getty.edu/tgn/term/1005805832-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"ماساچووسیتس","id":"http://vocab.getty.edu/tgn/term/1005805864-ckb","language":[{"_label":"Central
+        Kurdish","id":"http://vocab.getty.edu/aat/300443810","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021343-os","language":[{"_label":"Ossetian/Ossetic","id":"http://vocab.getty.edu/aat/300443712","type":"Language"}],"type":"Name"},{"content":"मासेचुसेट्स","id":"http://vocab.getty.edu/tgn/term/1005805824-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"ماساچوست","id":"http://vocab.getty.edu/tgn/term/1007021351-mzn","language":[{"_label":"Mazanderani","id":"http://vocab.getty.edu/aat/300388847","type":"Language"}],"type":"Name"},{"content":"Massachusetts
+        suyu","id":"http://vocab.getty.edu/tgn/term/1005805818-ay","language":[{"_label":"Ayamará","id":"http://vocab.getty.edu/aat/300387901","type":"Language"}],"type":"Name"},{"content":"मासचुसेट्‍स","id":"http://vocab.getty.edu/tgn/term/1005805837-sa","language":[{"_label":"Sanskrit","id":"http://vocab.getty.edu/aat/300389205","type":"Language"}],"type":"Name"},{"content":"म्यासेच्युसेट्स","id":"http://vocab.getty.edu/tgn/term/1005805795-pi","language":[{"_label":"Pali","id":"http://vocab.getty.edu/aat/300404714","type":"Language"}],"type":"Name"},{"content":"Масачусетс","id":"http://vocab.getty.edu/tgn/term/1007021347-mk","language":[{"_label":"Macedonian","id":"http://vocab.getty.edu/aat/300388760","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021341-kk","language":[{"_label":"Kazakh","id":"http://vocab.getty.edu/aat/300388568","type":"Language"}],"type":"Name"},{"content":"Masatsusets","id":"http://vocab.getty.edu/tgn/term/1005805823-tl","language":[{"_label":"Tagalog","id":"http://vocab.getty.edu/aat/300389344","type":"Language"}],"type":"Name"},{"content":"Massachusetts
+        suyu","id":"http://vocab.getty.edu/tgn/term/1007021336-qu","language":[{"_label":"Quechuan","id":"http://vocab.getty.edu/aat/300443719","type":"Language"}],"type":"Name"},{"content":"מסצוסטס","id":"http://vocab.getty.edu/tgn/term/1005805853-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"मॅसेच्युसेट्स","id":"http://vocab.getty.edu/tgn/term/1005805825-mr","language":[{"_label":"Marathi","id":"http://vocab.getty.edu/aat/300388821","type":"Language"}],"type":"Name"},{"content":"Makakukeka","id":"http://vocab.getty.edu/tgn/term/1005805807-haw","language":[{"_label":"Hawaiian","id":"http://vocab.getty.edu/aat/300388400","type":"Language"}],"type":"Name"},{"content":"Масачуусиц","id":"http://vocab.getty.edu/tgn/term/1005805800-xal","language":[{"_label":"Kalmyk","id":"http://vocab.getty.edu/aat/300443819","type":"Language"}],"type":"Name"},{"content":"ܡܐܣܐܬܫܘܣܬܣ","id":"http://vocab.getty.edu/tgn/term/1005805838-arc","language":[{"_label":"Official
+        Aramaic (700-300 BCE)","id":"http://vocab.getty.edu/aat/300443829","type":"Language"}],"type":"Name"},{"content":"Масачусетс","id":"http://vocab.getty.edu/tgn/term/1005805801-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"content":"麻薩諸塞州","id":"http://vocab.getty.edu/tgn/term/1005805862-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021344-bxr","language":[{"_label":"Russia
+        Buriat","id":"http://vocab.getty.edu/aat/300443834","type":"Language"}],"type":"Name"},{"content":"म्यासेचुसेट्स","id":"http://vocab.getty.edu/tgn/term/1005805812-ne","language":[{"_label":"Nepali","id":"http://vocab.getty.edu/aat/300443704","type":"Language"}],"type":"Name"},{"content":"ماساچوسئت","id":"http://vocab.getty.edu/tgn/term/1005805855-lrc","language":[{"_label":"Northern
+        Luri","id":"http://vocab.getty.edu/aat/300443827","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021345-mrj","language":[{"_label":"Western
+        Mari","id":"http://vocab.getty.edu/aat/300443907","type":"Language"}],"type":"Name"},{"content":"Bay
+        State","id":"http://vocab.getty.edu/tgn/term/1005805851-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"ম্যাসাচুসেট্‌স","id":"http://vocab.getty.edu/tgn/term/1005805816-bn","language":[{"_label":"Bengali","id":"http://vocab.getty.edu/aat/300387971","type":"Language"}],"type":"Name"},{"content":"マサチューセッツ州","id":"http://vocab.getty.edu/tgn/term/1005805839-ja","language":[{"_label":"Japanese","id":"http://vocab.getty.edu/aat/300388486","type":"Language"}],"type":"Name"},{"content":"ماساچوست","id":"http://vocab.getty.edu/tgn/term/1005805841-fa","language":[{"_label":"Persian-Farsi","id":"http://vocab.getty.edu/aat/300389087","type":"Language"}],"type":"Name"},{"content":"Մասսաչուսեթս","id":"http://vocab.getty.edu/tgn/term/1005805797-hy","language":[{"_label":"Armenian","id":"http://vocab.getty.edu/aat/300387870","type":"Language"}],"type":"Name"},{"content":"Massachuséts
+        Shitati","id":"http://vocab.getty.edu/tgn/term/1005805863-ug","language":[{"_label":"Uyghur","id":"http://vocab.getty.edu/aat/300389509","type":"Language"}],"type":"Name"},{"content":"Massachusetta","id":"http://vocab.getty.edu/tgn/term/1005805820-la","language":[{"_label":"Latin","id":"http://vocab.getty.edu/aat/300388693","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021338-ce","language":[{"_label":"Chechen","id":"http://vocab.getty.edu/aat/300388095","type":"Language"}],"type":"Name"},{"content":"Másáchusẹts","id":"http://vocab.getty.edu/tgn/term/1005805850-ig","language":[{"_label":"Igbo","id":"http://vocab.getty.edu/aat/300388453","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021342-tt","language":[{"_label":"Tatar","id":"http://vocab.getty.edu/aat/300389381","type":"Language"}],"type":"Name"},{"content":"Массачусеттс","id":"http://vocab.getty.edu/tgn/term/1005805836-mn","language":[{"_label":"Mongolian","id":"http://vocab.getty.edu/aat/300388900","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021340-cv","language":[{"_label":"Chuvash","id":"http://vocab.getty.edu/aat/300388162","type":"Language"}],"type":"Name"},{"content":"Masačusetsos","id":"http://vocab.getty.edu/tgn/term/1005805802-sgs","language":[{"_label":"Samogitian","id":"http://vocab.getty.edu/aat/300443895","type":"Language"}],"type":"Name"},{"content":"میساچوسٹس","id":"http://vocab.getty.edu/tgn/term/1005805842-ur","language":[{"_label":"Urdu","id":"http://vocab.getty.edu/aat/300389502","type":"Language"}],"type":"Name"},{"content":"MA","id":"http://vocab.getty.edu/tgn/term/1010321966","type":"Name"},{"content":"ماساتشوستس","id":"http://vocab.getty.edu/tgn/term/1007021346-arz","language":[{"_label":"Arabic,
+        Egyptian","id":"http://vocab.getty.edu/aat/300387846","type":"Language"}],"type":"Name"},{"content":"매사추세츠
+        주","id":"http://vocab.getty.edu/tgn/term/1005805828-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Массачусетс","id":"http://vocab.getty.edu/tgn/term/1007021339-ba","language":[{"_label":"Bashkir","id":"http://vocab.getty.edu/aat/300387954","type":"Language"}],"type":"Name"},{"content":"میساچیوسٹس","id":"http://vocab.getty.edu/tgn/term/1005805860-pnb","language":[{"_label":"Panjabi,
+        Western","id":"http://vocab.getty.edu/aat/300389059","type":"Language"}],"type":"Name"},{"content":"ماساچوست
+        ایالتی","id":"http://vocab.getty.edu/tgn/term/1005805857-azb","language":[{"_label":"Azerbaijani,
+        South","id":"http://vocab.getty.edu/aat/300387905","type":"Language"}],"type":"Name"},{"content":"马萨诸塞","id":"http://vocab.getty.edu/tgn/term/1005805814-wuu","language":[{"_label":"Chinese,
+        Wu","id":"http://vocab.getty.edu/aat/300388133","type":"Language"}],"type":"Name"}],"part_of":[{"_label":"United
+        States","classified_as":[{"_label":"preferred parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/7012149","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Settled
+        by Indigenous peoples by the second millennium BCE; Norsemen may have landed
+        here in 1003; Europeans fished here in 16th century; Plymouth Colony established
+        by English in 1620; played key role in Revolution; was intellectual center
+        of nation until mid-19th century,","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:21:43 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/7012149
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:21:49 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '197721'
+      Last-Modified:
+      - '2026-12-02T03:41:51'
+      Etag:
+      - '"e45e1700904496b2c9828cbc8164e6605b651c68d33e9c23b8df087f3402ad3d"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/7012149>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/7012149>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/7012149>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/7012149?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '26'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"United
+        States","attributed_by":[{"assigned":[{"_label":"New York","id":"http://vocab.getty.edu/tgn/7007567","type":"Place"}],"assigned_property":"gvp:tgn3202_capital_is","classified_as":[{"_label":"historic","id":"http://vocab.getty.edu/aat/300456595","type":"Type"}],"timespan":{"begin_of_the_begin":"1785-01-01T00:00:00","end_of_the_end":"1790-12-31T23:59:59","identified_by":[{"content":"New
+        York served as the capital of the United States from 1785-1790","type":"Name"}],"type":"TimeSpan"},"type":"AttributeAssignment"},{"assigned":[{"_label":"Washington","id":"http://vocab.getty.edu/tgn/7013962","type":"Place"}],"assigned_property":"gvp:tgn3202_capital_is","type":"AttributeAssignment"},{"assigned":[{"_label":"United
+        Nations","id":"http://vocab.getty.edu/tgn/7029605","type":"Place"}],"assigned_property":"gvp:tgn3317_member_of","timespan":{"begin_of_the_begin":"1945-01-01T00:00:00","end_of_the_end":"9999-12-31T23:59:59","identified_by":[{"content":"joined
+        organization in 1945","type":"Name"}],"type":"TimeSpan"},"type":"AttributeAssignment"},{"assigned":[{"_label":"North
+        Atlantic Treaty Organization","id":"http://vocab.getty.edu/tgn/7029610","type":"Place"}],"assigned_property":"gvp:tgn3317_member_of","type":"AttributeAssignment"}],"classified_as":[{"_label":"administrative
+        entities","id":"http://vocab.getty.edu/aat/300261086","type":"Type"},{"_label":"independent
+        political entities","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387053","type":"Type"},{"_label":"primary
+        political entities","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387054","type":"Type"},{"_label":"independent
+        sovereign nations","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387174","type":"Type"},{"_label":"nations","attributed_by":[{"assigned":[{"_label":"preferred
+        place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300128207","type":"Type"}],"defined_by":"POINT(-98
+        38)","id":"https://data.getty.edu/vocab/tgn/7012149","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":7012149,"id":"http://vocab.getty.edu/tgn/7012149","type":"Identifier"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Type"}],"type":"AttributeAssignment"},"content":"Estados
+        Unidos de América","id":"http://vocab.getty.edu/tgn/term/1010138453-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"United
+        States","id":"http://vocab.getty.edu/tgn/term/1007020174","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Type"}],"type":"AttributeAssignment"},"content":"États-Unis
+        d''Amérique","id":"http://vocab.getty.edu/tgn/term/1010138029-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Type"}],"type":"AttributeAssignment"},"content":"Соединенные
+        Штаты Америки","id":"http://vocab.getty.edu/tgn/term/1002194436-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Type"}],"type":"AttributeAssignment"},"content":"ا
+        وًلايات المخحدة الأمرٍى ةِ","id":"http://vocab.getty.edu/tgn/term/1002194438-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Type"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"United
+        States","id":"http://vocab.getty.edu/tgn/term/1010000008-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Type"}],"type":"AttributeAssignment"},"content":"美利坚合众国","id":"http://vocab.getty.edu/tgn/term/1002194437-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"US","id":"http://vocab.getty.edu/tgn/term/1011157006","type":"Name"},{"content":"USA","id":"http://vocab.getty.edu/tgn/term/1007020179-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"United
+        States","id":"http://vocab.getty.edu/tgn/term/1007020176-aa","language":[{"_label":"Afar","id":"http://vocab.getty.edu/aat/300387779","type":"Language"}],"type":"Name"},{"content":"එක්සත්
+        ජනපදය","id":"http://vocab.getty.edu/tgn/term/1005805672-si","language":[{"_label":"Sinhala","id":"http://vocab.getty.edu/aat/300389279","type":"Language"}],"type":"Name"},{"content":"Statys
+        Unys","id":"http://vocab.getty.edu/tgn/term/1005805658-kw","language":[{"_label":"Cornish","id":"http://vocab.getty.edu/aat/300388179","type":"Language"}],"type":"Name"},{"content":"Dowlaaji
+        Dentuɗi Amerik","id":"http://vocab.getty.edu/tgn/term/1005805702-ff","language":[{"_label":"Fulah","id":"http://vocab.getty.edu/aat/300443647","type":"Language"}],"type":"Name"},{"content":"Spojené
+        štáty americké","id":"http://vocab.getty.edu/tgn/term/1005805688-sk","language":[{"_label":"Slovak","id":"http://vocab.getty.edu/aat/300389290","type":"Language"}],"type":"Name"},{"content":"USA","id":"http://vocab.getty.edu/tgn/term/1007020184-no","language":[{"_label":"Norwegian","id":"http://vocab.getty.edu/aat/300443706","type":"Language"}],"type":"Name"},{"content":"USA","id":"http://vocab.getty.edu/tgn/term/1007020182-nn","language":[{"_label":"Norwegian
+        (Nynorsk)","id":"http://vocab.getty.edu/aat/300388992","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"United
+        States","id":"http://vocab.getty.edu/tgn/term/1007020175-lv","language":[{"_label":"Latvian","id":"http://vocab.getty.edu/aat/300388696","type":"Language"}],"type":"Name"},{"content":"美国","id":"http://vocab.getty.edu/tgn/term/1005805627-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"Puleʻanga
+        fakatahataha ʻAmelika","id":"http://vocab.getty.edu/tgn/term/1005805663-to","language":[{"_label":"Tonga
+        (Tonga Islands)","id":"http://vocab.getty.edu/aat/300443748","type":"Language"}],"type":"Name"},{"content":"సంయుక్త
+        రాజ్య అమెరికా","id":"http://vocab.getty.edu/tgn/term/1005805684-te","language":[{"_label":"Telugu","id":"http://vocab.getty.edu/aat/300389389","type":"Language"}],"type":"Name"},{"content":"États-Unis","id":"http://vocab.getty.edu/tgn/term/1005805656-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"content":"संयुक्त
+        राज्य अमरिका","id":"http://vocab.getty.edu/tgn/term/1005805590-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"Сједињене
+        Америчке Државе","id":"http://vocab.getty.edu/tgn/term/1005805631-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"content":"Naalagaaffeqatigiit","id":"http://vocab.getty.edu/tgn/term/1005805653-kl","language":[{"_label":"Greenlandic","id":"http://vocab.getty.edu/aat/300388363","type":"Language"}],"type":"Name"},{"content":"ארצות-הברית","id":"http://vocab.getty.edu/tgn/term/1005694728-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"Vereinigte
+        Staaten","id":"http://vocab.getty.edu/tgn/term/1005805582-de","language":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Language"}],"type":"Name"},{"content":"അമേരിക്കന്‍
+        ഐക്യനാടുകള്‍","id":"http://vocab.getty.edu/tgn/term/1005805698-ml","language":[{"_label":"Malayalam","id":"http://vocab.getty.edu/aat/300388787","type":"Language"}],"type":"Name"},{"content":"Сједињене
+        Државе","id":"http://vocab.getty.edu/tgn/term/1005805645-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"content":"Forente
+        stater","id":"http://vocab.getty.edu/tgn/term/1005805619-nb","language":[{"_label":"Norwegian
+        (Bokmål)","id":"http://vocab.getty.edu/aat/300391418","type":"Language"}],"type":"Name"},{"content":"Bandaríkin","id":"http://vocab.getty.edu/tgn/term/1005805635-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"content":"যুক্তৰাষ্ট্ৰ","id":"http://vocab.getty.edu/tgn/term/1005805703-as","language":[{"_label":"Assamese","id":"http://vocab.getty.edu/aat/300387878","type":"Language"}],"type":"Name"},{"content":"USA
+        nutome","id":"http://vocab.getty.edu/tgn/term/1005805681-ee","language":[{"_label":"Ewe","id":"http://vocab.getty.edu/aat/300388287","type":"Language"}],"type":"Name"},{"content":"Сполучені
+        Штати Америки","id":"http://vocab.getty.edu/tgn/term/1005805709-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"Amerikas
+        Förenta Stater","id":"http://vocab.getty.edu/tgn/term/1005805605-sv","language":[{"_label":"Swedish","id":"http://vocab.getty.edu/aat/300389336","type":"Language"}],"type":"Name"},{"content":"ABD","id":"http://vocab.getty.edu/tgn/term/1005805715-tr","language":[{"_label":"Turkish","id":"http://vocab.getty.edu/aat/300389470","type":"Language"}],"type":"Name"},{"content":"Statele
+        Unite","id":"http://vocab.getty.edu/tgn/term/1005805601-ro","language":[{"_label":"Romanian","id":"http://vocab.getty.edu/aat/300389157","type":"Language"}],"type":"Name"},{"content":"Estados
+        Unidos de América","id":"http://vocab.getty.edu/tgn/term/1007020185-gl","language":[{"_label":"Galician","id":"http://vocab.getty.edu/aat/300388327","type":"Language"}],"type":"Name"},{"content":"ཨ་མེ་རི་ཀ་","id":"http://vocab.getty.edu/tgn/term/1005805693-bo","language":[{"_label":"Tibetan","id":"http://vocab.getty.edu/aat/300389410","type":"Language"}],"type":"Name"},{"content":"Соединенные
+        Штаты","id":"http://vocab.getty.edu/tgn/term/1005805638-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"content":"USA","id":"http://vocab.getty.edu/tgn/term/1007020181-da","language":[{"_label":"Danish","id":"http://vocab.getty.edu/aat/300388204","type":"Language"}],"type":"Name"},{"content":"संयुक्त
+        राज्ये /अमेरिका","id":"http://vocab.getty.edu/tgn/term/1005805689-mr","language":[{"_label":"Marathi","id":"http://vocab.getty.edu/aat/300388821","type":"Language"}],"type":"Name"},{"content":"USA","id":"http://vocab.getty.edu/tgn/term/1007020183-sv","language":[{"_label":"Swedish","id":"http://vocab.getty.edu/aat/300389336","type":"Language"}],"type":"Name"},{"content":"United
+        States of America","id":"http://vocab.getty.edu/tgn/term/1010320688-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Америкийн
+        Нэгдсэн Улс","id":"http://vocab.getty.edu/tgn/term/1005805665-mn","language":[{"_label":"Mongolian","id":"http://vocab.getty.edu/aat/300388900","type":"Language"}],"type":"Name"},{"content":"Estats
+        Units","id":"http://vocab.getty.edu/tgn/term/1007020192-ca","language":[{"_label":"Catalan","id":"http://vocab.getty.edu/aat/300388072","type":"Language"}],"type":"Name"},{"content":"মার্কিন
+        যুক্তরাষ্ট্র","id":"http://vocab.getty.edu/tgn/term/1005805594-bn","language":[{"_label":"Bengali","id":"http://vocab.getty.edu/aat/300387971","type":"Language"}],"type":"Name"},{"content":"ISO840","id":"http://vocab.getty.edu/tgn/term/1011157007","type":"Name"},{"content":"አሜሪካ","id":"http://vocab.getty.edu/tgn/term/1005805620-am","language":[{"_label":"Amharic","id":"http://vocab.getty.edu/aat/300387824","type":"Language"}],"type":"Name"},{"content":"Ameriki","id":"http://vocab.getty.edu/tgn/term/1005805660-ln","language":[{"_label":"Lingala","id":"http://vocab.getty.edu/aat/300388719","type":"Language"}],"type":"Name"},{"content":"Stadis
+        Unids da l''America","id":"http://vocab.getty.edu/tgn/term/1005805670-rm","language":[{"_label":"Romansch","id":"http://vocab.getty.edu/aat/300389162","type":"Language"}],"type":"Name"},{"content":"Yr
+        Unol Daleithiau","id":"http://vocab.getty.edu/tgn/term/1005805629-cy","language":[{"_label":"Welsh","id":"http://vocab.getty.edu/aat/300389555","type":"Language"}],"type":"Name"},{"content":"США","id":"http://vocab.getty.edu/tgn/term/1005805621-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"USA","id":"http://vocab.getty.edu/tgn/term/1007020180-nb","language":[{"_label":"Norwegian
+        (Bokmål)","id":"http://vocab.getty.edu/aat/300391418","type":"Language"}],"type":"Name"},{"content":"JAV","id":"http://vocab.getty.edu/tgn/term/1005805713-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"America","id":"http://vocab.getty.edu/tgn/term/1010320689-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"الولايات
+        المتحدة الأمريكية","id":"http://vocab.getty.edu/tgn/term/1005805664-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Ηνωμένες
+        Πολιτείες της Αμερικής","id":"http://vocab.getty.edu/tgn/term/1005805652-el","language":[{"_label":"Greek","id":"http://vocab.getty.edu/aat/300388361","type":"Language"}],"type":"Name"},{"content":"Stati
+        Uniti","id":"http://vocab.getty.edu/tgn/term/1005805607-it","language":[{"_label":"Italian","id":"http://vocab.getty.edu/aat/300388474","type":"Language"}],"type":"Name"},{"content":"Злучаныя
+        Штаты","id":"http://vocab.getty.edu/tgn/term/1005805598-be","language":[{"_label":"Belarusian","id":"http://vocab.getty.edu/aat/300387967","type":"Language"}],"type":"Name"},{"content":"Amerika","id":"http://vocab.getty.edu/tgn/term/1007020186-lg","language":[{"_label":"Ganda","id":"http://vocab.getty.edu/aat/300388333","type":"Language"}],"type":"Name"},{"content":"الاولايات
+        المتحدة الامريكية","id":"http://vocab.getty.edu/tgn/term/1005805608-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Amurka","id":"http://vocab.getty.edu/tgn/term/1005805651-ha","language":[{"_label":"Hausa","id":"http://vocab.getty.edu/aat/300388399","type":"Language"}],"type":"Name"},{"content":"Maraykanka","id":"http://vocab.getty.edu/tgn/term/1005805669-so","language":[{"_label":"Somali","id":"http://vocab.getty.edu/aat/300389295","type":"Language"}],"type":"Name"},{"content":"Stadoù-Unanet","id":"http://vocab.getty.edu/tgn/term/1005805662-br","language":[{"_label":"Breton","id":"http://vocab.getty.edu/aat/300388025","type":"Language"}],"type":"Name"},{"content":"アメリカ合衆国","id":"http://vocab.getty.edu/tgn/term/1005805592-ja","language":[{"_label":"Japanese","id":"http://vocab.getty.edu/aat/300388486","type":"Language"}],"type":"Name"},{"content":"미국","id":"http://vocab.getty.edu/tgn/term/1005805593-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Amerika
+        Birləşmiş Ştatları","id":"http://vocab.getty.edu/tgn/term/1005805686-az","language":[{"_label":"Azerbaijani","id":"http://vocab.getty.edu/aat/300387903","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7012149#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"United
+        States","id":"http://vocab.getty.edu/tgn/term/1007020177-om","language":[{"_label":"Oromo","id":"http://vocab.getty.edu/aat/300389033","type":"Language"}],"type":"Name"},{"content":"USA","id":"http://vocab.getty.edu/tgn/term/1010139455-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Egyesült
+        Államok","id":"http://vocab.getty.edu/tgn/term/1005805633-hu","language":[{"_label":"Magyar
+        (Hungarian)","id":"http://vocab.getty.edu/aat/300388770","type":"Language"}],"type":"Name"},{"content":"ایالات
+        متحده","id":"http://vocab.getty.edu/tgn/term/1005805650-fa","language":[{"_label":"Persian-Farsi","id":"http://vocab.getty.edu/aat/300389087","type":"Language"}],"type":"Name"},{"content":"ریاستہائے
+        متحدہ","id":"http://vocab.getty.edu/tgn/term/1005805694-ur","language":[{"_label":"Urdu","id":"http://vocab.getty.edu/aat/300389502","type":"Language"}],"type":"Name"},{"content":"አሜሪካ","id":"http://vocab.getty.edu/tgn/term/1007020194-ti","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"content":"Leta
+        Zunze Ubumwe za Amerika","id":"http://vocab.getty.edu/tgn/term/1005805668-rn","language":[{"_label":"Rundi","id":"http://vocab.getty.edu/aat/300389166","type":"Language"}],"type":"Name"},{"content":"ສະຫະລັດອາເມລິກາ","id":"http://vocab.getty.edu/tgn/term/1005805600-lo","language":[{"_label":"Lao","id":"http://vocab.getty.edu/aat/300388688","type":"Language"}],"type":"Name"},{"content":"Stáit
+        Aontaithe Mheiriceá","id":"http://vocab.getty.edu/tgn/term/1005805623-ga","language":[{"_label":"Irish","id":"http://vocab.getty.edu/aat/300388467","type":"Language"}],"type":"Name"},{"content":"Amerikas
+        Savienotās Valstis","id":"http://vocab.getty.edu/tgn/term/1005805667-lv","language":[{"_label":"Latvian","id":"http://vocab.getty.edu/aat/300388696","type":"Language"}],"type":"Name"},{"content":"ÂLeaa-Ôko
+        tî Amerika","id":"http://vocab.getty.edu/tgn/term/1005805705-sg","language":[{"_label":"Sangho","id":"http://vocab.getty.edu/aat/300389203","type":"Language"}],"type":"Name"},{"content":"Sambandsstatane","id":"http://vocab.getty.edu/tgn/term/1005805596-nn","language":[{"_label":"Norwegian
+        (Nynorsk)","id":"http://vocab.getty.edu/aat/300388992","type":"Language"}],"type":"Name"},{"content":"Statos
+        Unite","id":"http://vocab.getty.edu/tgn/term/1005805695-ia","language":[{"_label":"Interlingua
+        (International Auxiliary Language Association)","id":"http://vocab.getty.edu/aat/300443816","type":"Language"}],"type":"Name"},{"content":"США","id":"http://vocab.getty.edu/tgn/term/1007020195-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"content":"САЩ","id":"http://vocab.getty.edu/tgn/term/1005805612-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"Feriene
+        Steaten","id":"http://vocab.getty.edu/tgn/term/1005805648-fy","language":[{"_label":"Western
+        Frisian","id":"http://vocab.getty.edu/aat/300443644","type":"Language"}],"type":"Name"},{"content":"Amerika
+        Birleşik Devletleri","id":"http://vocab.getty.edu/tgn/term/1005805587-tr","language":[{"_label":"Turkish","id":"http://vocab.getty.edu/aat/300389470","type":"Language"}],"type":"Name"},{"content":"Hoa
+        Kỳ","id":"http://vocab.getty.edu/tgn/term/1005805597-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"content":"Amerika","id":"http://vocab.getty.edu/tgn/term/1005805642-hr","language":[{"_label":"Croatian","id":"http://vocab.getty.edu/aat/300388185","type":"Language"}],"type":"Name"},{"content":"i-United
+        States","id":"http://vocab.getty.edu/tgn/term/1005805710-zu","language":[{"_label":"Zulu","id":"http://vocab.getty.edu/aat/300389637","type":"Language"}],"type":"Name"},{"content":"Estats
+        Units","id":"http://vocab.getty.edu/tgn/term/1005805624","type":"Name"},{"content":"Dei
+        amerikanske sambandsstatane","id":"http://vocab.getty.edu/tgn/term/1005805615-nn","language":[{"_label":"Norwegian
+        (Nynorsk)","id":"http://vocab.getty.edu/aat/300388992","type":"Language"}],"type":"Name"},{"content":"Orílẹ́ède
+        Orilẹede Amerika","id":"http://vocab.getty.edu/tgn/term/1005805654-yo","language":[{"_label":"Yoruba","id":"http://vocab.getty.edu/aat/300389608","type":"Language"}],"type":"Name"},{"content":"Sjedinjene
+        Države","id":"http://vocab.getty.edu/tgn/term/1005805628-hr","language":[{"_label":"Croatian","id":"http://vocab.getty.edu/aat/300388185","type":"Language"}],"type":"Name"},{"content":"ZDA","id":"http://vocab.getty.edu/tgn/term/1005805692-sl","language":[{"_label":"Slovene","id":"http://vocab.getty.edu/aat/300389291","type":"Language"}],"type":"Name"},{"content":"Jungtinės
+        Valstijos","id":"http://vocab.getty.edu/tgn/term/1005805720-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"Stany
+        Zjednoczone","id":"http://vocab.getty.edu/tgn/term/1005805636-pl","language":[{"_label":"Polish","id":"http://vocab.getty.edu/aat/300389109","type":"Language"}],"type":"Name"},{"content":"Estatu
+        Batuak","id":"http://vocab.getty.edu/tgn/term/1005805644-eu","language":[{"_label":"Basque","id":"http://vocab.getty.edu/aat/300387955","type":"Language"}],"type":"Name"},{"content":"Dewletên
+        Yekbûyî yên Amerîkayê","id":"http://vocab.getty.edu/tgn/term/1005805611-ku","language":[{"_label":"Kurdish","id":"http://vocab.getty.edu/aat/300388656","type":"Language"}],"type":"Name"},{"content":"Yhdysvallat","id":"http://vocab.getty.edu/tgn/term/1005805589-fi","language":[{"_label":"Finnish","id":"http://vocab.getty.edu/aat/300388299","type":"Language"}],"type":"Name"},{"content":"Usono","id":"http://vocab.getty.edu/tgn/term/1005805586-eo","language":[{"_label":"Esperanto","id":"http://vocab.getty.edu/aat/300388282","type":"Language"}],"type":"Name"},{"content":"સંયુકત
+        રાજ્ય/ અમેરિકા","id":"http://vocab.getty.edu/tgn/term/1005805697-gu","language":[{"_label":"Gujarati","id":"http://vocab.getty.edu/aat/300388371","type":"Language"}],"type":"Name"},{"content":"Estados
+        Unidos","id":"http://vocab.getty.edu/tgn/term/1005805599-pt","language":[{"_label":"Portuguese","id":"http://vocab.getty.edu/aat/300389115","type":"Language"}],"type":"Name"},{"content":"Amerika
+        Syarikat","id":"http://vocab.getty.edu/tgn/term/1005805634-ms","language":[{"_label":"Malay
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443701","type":"Language"}],"type":"Name"},{"content":"Sambandsríki
+        Amerika","id":"http://vocab.getty.edu/tgn/term/1005805622-fo","language":[{"_label":"Faroese","id":"http://vocab.getty.edu/aat/300388293","type":"Language"}],"type":"Name"},{"content":"American","id":"http://vocab.getty.edu/tgn/term/1011159520-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Združene
+        države Amerike","id":"http://vocab.getty.edu/tgn/term/1005805585-sl","language":[{"_label":"Slovene","id":"http://vocab.getty.edu/aat/300389291","type":"Language"}],"type":"Name"},{"content":"USA","id":"http://vocab.getty.edu/tgn/term/1007020178-de","language":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Language"}],"type":"Name"},{"content":"Stati
+        Uniti","id":"http://vocab.getty.edu/tgn/term/1007020193-mt","language":[{"_label":"Maltese","id":"http://vocab.getty.edu/aat/300388796","type":"Language"}],"type":"Name"},{"content":"ایالات
+        متحدهٔ امریکا","id":"http://vocab.getty.edu/tgn/term/1005805610-fa","language":[{"_label":"Persian-Farsi","id":"http://vocab.getty.edu/aat/300389087","type":"Language"}],"type":"Name"},{"content":"สหรัฐอเมริกา","id":"http://vocab.getty.edu/tgn/term/1005805616-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"content":"ამერიკის
+        შეერთებული შტატები","id":"http://vocab.getty.edu/tgn/term/1005805588-ka","language":[{"_label":"Georgian","id":"http://vocab.getty.edu/aat/300388343","type":"Language"}],"type":"Name"},{"content":"Amerikas
+        Forenede Stater","id":"http://vocab.getty.edu/tgn/term/1005805691-da","language":[{"_label":"Danish","id":"http://vocab.getty.edu/aat/300388204","type":"Language"}],"type":"Name"},{"content":"ಅಮೇರಿಕಾ
+        ಸಂಯುಕ್ತ ಸಂಸ್ಥಾನ","id":"http://vocab.getty.edu/tgn/term/1005805685-kn","language":[{"_label":"Kannada","id":"http://vocab.getty.edu/aat/300388538","type":"Language"}],"type":"Name"},{"content":"ଯୁକ୍ତ
+        ରାଷ୍ଟ୍ର ଆମେରିକା","id":"http://vocab.getty.edu/tgn/term/1005805676-or","language":[{"_label":"Odia","id":"http://vocab.getty.edu/aat/300389030","type":"Language"}],"type":"Name"},{"content":"Съединени
+        щати","id":"http://vocab.getty.edu/tgn/term/1005805641-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"Ameriki","id":"http://vocab.getty.edu/tgn/term/1007020190-lu","language":[{"_label":"Luba-Katanga","id":"http://vocab.getty.edu/aat/300443690","type":"Language"}],"type":"Name"},{"content":"Amerika","id":"http://vocab.getty.edu/tgn/term/1007020187-ki","language":[{"_label":"Kikuyu","id":"http://vocab.getty.edu/aat/300443672","type":"Language"}],"type":"Name"},{"content":"ꂰꇩ","id":"http://vocab.getty.edu/tgn/term/1005805655","type":"Name"},{"content":"សហរដ្ឋអាមេរិក","id":"http://vocab.getty.edu/tgn/term/1005805613-km","language":[{"_label":"Khmer","id":"http://vocab.getty.edu/aat/300388591","type":"Language"}],"type":"Name"},{"content":"Amelika","id":"http://vocab.getty.edu/tgn/term/1005805704-nd","language":[{"_label":"North
+        Ndebele","id":"http://vocab.getty.edu/aat/300443703","type":"Language"}],"type":"Name"},{"content":"Spojené
+        státy americké","id":"http://vocab.getty.edu/tgn/term/1005805673-cs","language":[{"_label":"Czech","id":"http://vocab.getty.edu/aat/300388191","type":"Language"}],"type":"Name"},{"content":"Etazonia","id":"http://vocab.getty.edu/tgn/term/1005805678-mg","language":[{"_label":"Malagasy","id":"http://vocab.getty.edu/aat/300388783","type":"Language"}],"type":"Name"},{"content":"ယူနိုက်တက်စတိတ်","id":"http://vocab.getty.edu/tgn/term/1005805659-my","language":[{"_label":"Burmese","id":"http://vocab.getty.edu/aat/300388042","type":"Language"}],"type":"Name"},{"content":"Sjedinjene
+        Američke Države","id":"http://vocab.getty.edu/tgn/term/1005805674-bs","language":[{"_label":"Bosnian","id":"http://vocab.getty.edu/aat/300388023","type":"Language"}],"type":"Name"},{"content":"Jungtinės
+        Amerikos Valstijos","id":"http://vocab.getty.edu/tgn/term/1005805649-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"Marekani","id":"http://vocab.getty.edu/tgn/term/1005805657-sw","language":[{"_label":"Swahili
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443741","type":"Language"}],"type":"Name"},{"content":"Соединети
+        Американски Држави","id":"http://vocab.getty.edu/tgn/term/1005805675-mk","language":[{"_label":"Macedonian","id":"http://vocab.getty.edu/aat/300388760","type":"Language"}],"type":"Name"},{"content":"Verenigde
+        Staten","id":"http://vocab.getty.edu/tgn/term/1010139467-nl","language":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Language"}],"type":"Name"},{"content":"ஐக்கிய
+        அமெரிக்க குடியரசு","id":"http://vocab.getty.edu/tgn/term/1005805699-ta","language":[{"_label":"Tamil","id":"http://vocab.getty.edu/aat/300389365","type":"Language"}],"type":"Name"},{"content":"Bandaríki
+        Norður-Ameríku","id":"http://vocab.getty.edu/tgn/term/1005805666-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"content":"Ameriki","id":"http://vocab.getty.edu/tgn/term/1007020189-bm","language":[{"_label":"Bambara","id":"http://vocab.getty.edu/aat/300387937","type":"Language"}],"type":"Name"},{"content":"АҚШ","id":"http://vocab.getty.edu/tgn/term/1005805646-kk","language":[{"_label":"Kazakh","id":"http://vocab.getty.edu/aat/300388568","type":"Language"}],"type":"Name"},{"content":"Spojené
+        státy","id":"http://vocab.getty.edu/tgn/term/1005805591-cs","language":[{"_label":"Czech","id":"http://vocab.getty.edu/aat/300388191","type":"Language"}],"type":"Name"},{"content":"Vereinigten
+        Staaten von Amerika","id":"http://vocab.getty.edu/tgn/term/1010139464","type":"Name"},{"content":"Қўшма
+        Штатлар","id":"http://vocab.getty.edu/tgn/term/1005805626-uz","language":[{"_label":"Uzbek","id":"http://vocab.getty.edu/aat/300389510","type":"Language"}],"type":"Name"},{"content":"Amerihká
+        Ovttastuvvan Stáhtat","id":"http://vocab.getty.edu/tgn/term/1005805690","type":"Name"},{"content":"Amerika","id":"http://vocab.getty.edu/tgn/term/1007020188-sn","language":[{"_label":"Shona","id":"http://vocab.getty.edu/aat/300443735","type":"Language"}],"type":"Name"},{"content":"Verenigde
+        State van Amerika","id":"http://vocab.getty.edu/tgn/term/1005805637-af","language":[{"_label":"Afrikaans","id":"http://vocab.getty.edu/aat/300387782","type":"Language"}],"type":"Name"},{"content":"Ameerika
+        Ühendriigid","id":"http://vocab.getty.edu/tgn/term/1005805640-et","language":[{"_label":"Estonian","id":"http://vocab.getty.edu/aat/300388283","type":"Language"}],"type":"Name"},{"content":"Statele
+        Unite ale Americii","id":"http://vocab.getty.edu/tgn/term/1005805625-ro","language":[{"_label":"Romanian","id":"http://vocab.getty.edu/aat/300389157","type":"Language"}],"type":"Name"},{"content":"Միացյալ
+        Նահանգներ","id":"http://vocab.getty.edu/tgn/term/1005805708-hy","language":[{"_label":"Armenian","id":"http://vocab.getty.edu/aat/300387870","type":"Language"}],"type":"Name"},{"content":"Ameriketako
+        Estatu Batuak","id":"http://vocab.getty.edu/tgn/term/1005805606-eu","language":[{"_label":"Basque","id":"http://vocab.getty.edu/aat/300387955","type":"Language"}],"type":"Name"},{"content":"Amerikas
+        forente stater","id":"http://vocab.getty.edu/tgn/term/1005805630-nb","language":[{"_label":"Norwegian
+        (Bokmål)","id":"http://vocab.getty.edu/aat/300391418","type":"Language"}],"type":"Name"},{"content":"Amerika
+        Serikat","id":"http://vocab.getty.edu/tgn/term/1005805602-id","language":[{"_label":"Indonesian","id":"http://vocab.getty.edu/aat/300388460","type":"Language"}],"type":"Name"},{"content":"Ամէրիկայի
+        Միացյալ Նահանգնէր","id":"http://vocab.getty.edu/tgn/term/1005805584-hy","language":[{"_label":"Armenian","id":"http://vocab.getty.edu/aat/300387870","type":"Language"}],"type":"Name"},{"content":"Estados
+        Unidos","id":"http://vocab.getty.edu/tgn/term/1007020191-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"content":"संयुक्त
+        राज्य अमेरिका","id":"http://vocab.getty.edu/tgn/term/1005805706-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"ארצות
+        הברית","id":"http://vocab.getty.edu/tgn/term/1005805583-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"Spojené
+        štáty","id":"http://vocab.getty.edu/tgn/term/1005805604-sk","language":[{"_label":"Slovak","id":"http://vocab.getty.edu/aat/300389290","type":"Language"}],"type":"Name"},{"content":"Amɛrika","id":"http://vocab.getty.edu/tgn/term/1005805707-ak","language":[{"_label":"Akan","id":"http://vocab.getty.edu/aat/300387794","type":"Language"}],"type":"Name"},{"content":"Shtetet
+        e Bashkuara të Amerikës","id":"http://vocab.getty.edu/tgn/term/1005805595-sq","language":[{"_label":"Albanian","id":"http://vocab.getty.edu/aat/300387803","type":"Language"}],"type":"Name"},{"content":"وڵاتە
+        یەکگرتووەکان","id":"http://vocab.getty.edu/tgn/term/1005805581-ckb","language":[{"_label":"Central
+        Kurdish","id":"http://vocab.getty.edu/aat/300443810","type":"Language"}],"type":"Name"},{"content":"संयुक्त
+        राज्य","id":"http://vocab.getty.edu/tgn/term/1005805677-ne","language":[{"_label":"Nepali","id":"http://vocab.getty.edu/aat/300443704","type":"Language"}],"type":"Name"},{"content":"Злучаныя
+        Штаты Амерыкі","id":"http://vocab.getty.edu/tgn/term/1005805671-be","language":[{"_label":"Belarusian","id":"http://vocab.getty.edu/aat/300387967","type":"Language"}],"type":"Name"},{"content":"ཡུ་ནའིཊེཊ་སི་ཊེསི","id":"http://vocab.getty.edu/tgn/term/1005805603-dz","language":[{"_label":"Dzongkha","id":"http://vocab.getty.edu/aat/300388260","type":"Language"}],"type":"Name"}],"part_of":[{"_label":"North
+        and Central America","classified_as":[{"_label":"preferred parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/1000001","type":"Place"},{"_label":"North
+        American Free Trade Agreement","id":"http://vocab.getty.edu/tgn/8725217","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Settled
+        40,000 years ago by ancestors of Indigenous American Indians; diverse cultures
+        developed; Spanish, French, British and others settled the region from 16th
+        century, Indigenous cultures were largely destroyed. The nation expanded westward
+        throughout the 19th century; Civil War in 1860s; There is no official language
+        of the United States, though English is the most widely spoken and an official
+        language of 30 states as of 2026. ","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:21:49 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20%3Fancestor%20%3Flabel%20%3Flabel_en%20%3Ftype%20%3Fparent%20WHERE%20%7B%0A%20%20tgn%3A2181605%20crm%3AP89_falls_within%2B%20%3Fancestor%20.%0A%20%20%3Fancestor%20rdfs%3Alabel%20%3Flabel%20%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20%3Ftype%20crm%3AP2_has_type%20aat%3A300435109%20.%0A%20%20OPTIONAL%20%7B%20%3Fancestor%20crm%3AP89_falls_within%20%3Fparent%20%7D%0A%20%20OPTIONAL%20%7B%0A%20%20%20%20%3Fancestor%20crm%3AP1_is_identified_by%20%3Fname%20.%0A%20%20%20%20%3Fname%20crm%3AP72_has_language%20aat%3A300388277%20%3B%0A%20%20%20%20%20%20%20%20%20%20crm%3AP140i_was_attributed_by%20%3Fassignment%20%3B%0A%20%20%20%20%20%20%20%20%20%20crm%3AP190_has_symbolic_content%20%3Flabel_en%0A%20%20%7D%0A%7D%20LIMIT%20500%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:32:46 GMT
+      X-Amzn-Requestid:
+      - c4d12b76-fdc6-f716-ac87-6abb3667f180
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '9464'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '83'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["ancestor","label","label_en","type","parent"]},"results":{"bindings":[{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label":{"type":"literal","value":"North
+        and Central America"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128176"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label":{"type":"literal","value":"North
+        and Central America"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387105"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label":{"type":"literal","value":"World"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387575"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label_en":{"type":"literal","value":"World"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label":{"type":"literal","value":"World"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386699"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label_en":{"type":"literal","value":"World"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label":{"type":"literal","value":"North
+        American Free Trade Agreement"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300000853"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label":{"type":"literal","value":"North
+        American Free Trade Agreement"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300025948"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label":{"type":"literal","value":"Top
+        of the TGN hierarchy"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386699"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label":{"type":"literal","value":"Top
+        of the TGN hierarchy"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387516"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1002724"},"label":{"type":"literal","value":"Norfolk"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387145"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7007517"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1002724"},"label":{"type":"literal","value":"Norfolk"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300000771"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7007517"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387174"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387053"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128207"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387174"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387053"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128207"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7007517"},"label":{"type":"literal","value":"Massachusetts"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387064"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label_en":{"type":"literal","value":"Massachusetts"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7007517"},"label":{"type":"literal","value":"Massachusetts"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300000776"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label_en":{"type":"literal","value":"Massachusetts"}}]}}'
+  recorded_at: Tue, 08 Dec 2026 18:32:46 GMT
+recorded_with: VCR 6.4.1

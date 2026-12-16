@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "address_components": [
+        { "long_name": "201", "short_name": "201", "types": ["street_number"] },
+        { "long_name": "Dowman Drive", "short_name": "Dowman Dr", "types": ["route"] },
+        { "long_name": "Atlanta", "short_name": "Atlanta", "types": ["locality", "political"] },
+        { "long_name": "DeKalb County", "short_name": "DeKalb County", "types": ["administrative_area_level_2", "political"] },
+        { "long_name": "Georgia", "short_name": "GA", "types": ["administrative_area_level_1", "political"] },
+        { "long_name": "United States", "short_name": "US", "types": ["country", "political"] },
+        { "long_name": "30322", "short_name": "30322", "types": ["postal_code"] }
+      ],
+      "formatted_address": "201 Dowman Dr, Atlanta, GA 30322, USA",
+      "geometry": {
+        "bounds": {
+          "northeast": { "lat": 33.7903978, "lng": -84.3252699 },
+          "southwest": { "lat": 33.7898842, "lng": -84.3257814 }
+        },
+        "location": { "lat": 33.7901431, "lng": -84.32552319999999 },
+        "location_type": "ROOFTOP",
+        "viewport": {
+          "northeast": { "lat": 33.7914899802915, "lng": -84.32420166970849 },
+          "southwest": { "lat": 33.7887920197085, "lng": -84.32689963029149 }
+        }
+      },
+      "place_id": "test-place-atlanta",
+      "types": ["premise", "street_address"]
+    }
+  ],
+  "status": "OK"
+}

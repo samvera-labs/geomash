@@ -1,0 +1,476 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/1089719
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:22:53 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '10084'
+      Last-Modified:
+      - '2026-12-02T03:44:49'
+      Etag:
+      - '"c7bf12c9c1bb200481c689c7848f42e6749c44ef61e83d03c886e7d06cda3c1b"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/1089719>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/1089719>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/1089719>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/1089719?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '1694'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Asmara","attributed_by":[{"assigned":[{"_label":"Iritriyā","id":"http://vocab.getty.edu/tgn/7001658","type":"Place"}],"assigned_property":"gvp:tgn3201_capital_of","type":"AttributeAssignment"}],"classified_as":[{"_label":"administrative
+        entities","id":"http://vocab.getty.edu/aat/300261086","type":"Type"},{"_label":"cities","classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300008389","type":"Type"},{"_label":"capitals
+        (seats of government)","attributed_by":[{"assigned":[{"_label":"historic","id":"http://vocab.getty.edu/aat/300456595","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387218","type":"Type"},{"_label":"national
+        capitals","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387219","type":"Type"},{"_label":"regional
+        capitals","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387220","type":"Type"},{"_label":"transportation
+        centres (inhabited places)","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387270","type":"Type"},{"_label":"market
+        centers (inhabited places)","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387285","type":"Type"},{"_label":"university
+        centres (inhabited places)","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387296","type":"Type"},{"_label":"inhabited
+        places","attributed_by":[{"assigned":[{"_label":"preferred place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300008347","type":"Type"}],"defined_by":"POINT(38.9667
+        15.3333)","id":"https://data.getty.edu/vocab/tgn/1089719","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":1089719,"id":"http://vocab.getty.edu/tgn/1089719","type":"Identifier"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Asmara","id":"http://vocab.getty.edu/tgn/term/1010139611","type":"Name"},{"content":"Asmera","id":"http://vocab.getty.edu/tgn/term/1010090619","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1089719#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Āsmera","id":"http://vocab.getty.edu/tgn/term/1010760583","type":"Name"}],"part_of":[{"_label":"Ma’ākel","classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/7594883","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Established
+        as a hamlet of Tigrai people; occupied by Italy 1889; was leading city in
+        Italian East Africa; under British administration 1941-1952; noted for Roman
+        Catholic cathedral & Grand Mosque, population is half Christian, half Muslim.","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:22:53 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/7594883
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:23:05 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '13336'
+      Last-Modified:
+      - '2026-11-07T09:36:17'
+      Etag:
+      - '"adf37b7d98ca56e059506e6f988fa208273f3d837f99c73b73a47d9a9e83fb84"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/7594883>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/7594883>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/7594883>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/7594883?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '9'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Ma’ākel","classified_as":[{"_label":"region
+        (division)","attributed_by":[{"assigned":[{"_label":"preferred place types","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300236112","type":"Type"},{"_label":"first
+        level subdivision","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387064","type":"Type"}],"defined_by":"POINT(38.916667
+        15.333333)","id":"https://data.getty.edu/vocab/tgn/7594883","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":7594883,"id":"http://vocab.getty.edu/tgn/7594883","type":"Identifier"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7594883#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/tgn/10000000","type":"Group"}],"type":"AttributeAssignment"},"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Ma’ākel","id":"http://vocab.getty.edu/tgn/term/1002208460","type":"Name"},{"content":"Maekel","id":"http://vocab.getty.edu/tgn/term/1005689415-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Zoba
+        Ma’ākel","id":"http://vocab.getty.edu/tgn/term/1005689416","type":"Name"},{"content":"Maʼākel","id":"http://vocab.getty.edu/tgn/term/1005795359","type":"Name"},{"content":"Maekel
+        Region","id":"http://vocab.getty.edu/tgn/term/1005795360-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7594883#preferred-term-assignment","influenced_by":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Type"}],"type":"AttributeAssignment"},"content":"Zoba
+        Ma’ākel","id":"http://vocab.getty.edu/tgn/term/1005720877","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"content":"Central","id":"http://vocab.getty.edu/tgn/term/1005720881","type":"Name"},{"content":"ER05","id":"http://vocab.getty.edu/tgn/term/1005720878","type":"Name"},{"content":"Mā’akal","id":"http://vocab.getty.edu/tgn/term/1005720880","type":"Name"},{"content":"Ma’ākel","id":"http://vocab.getty.edu/tgn/term/1005720882","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"}],"part_of":[{"classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"content":"Iritriyā","id":"http://vocab.getty.edu/tgn/7001658","type":"Place"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:23:05 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/7001658
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:23:11 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '394052'
+      Last-Modified:
+      - '2026-12-02T03:45:09'
+      Etag:
+      - '"4b9a3a2ccb3225fa2931dc6339910d8ed60e7b0b0a6b8da70e0d3f6a09de85b9"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/7001658>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/7001658>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/7001658>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/7001658?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '122'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Iritriyā","attributed_by":[{"assigned":[{"_label":"D''mt","id":"http://vocab.getty.edu/tgn/8698179","type":"Place"}],"assigned_property":"gvp:tgn3510_historical_connection","type":"AttributeAssignment"},{"assigned":[{"_label":"Asmara","id":"http://vocab.getty.edu/tgn/1089719","type":"Place"}],"assigned_property":"gvp:tgn3202_capital_is","type":"AttributeAssignment"},{"assigned":[{"_label":"United
+        Nations","id":"http://vocab.getty.edu/tgn/7029605","type":"Place"}],"assigned_property":"gvp:tgn3317_member_of","timespan":{"begin_of_the_begin":"1993-01-01T00:00:00","end_of_the_end":"9999-12-31T23:59:59","identified_by":[{"content":"joined
+        organization in 1993","type":"Name"}],"type":"TimeSpan"},"type":"AttributeAssignment"}],"classified_as":[{"_label":"administrative
+        entities","id":"http://vocab.getty.edu/aat/300261086","type":"Type"},{"_label":"regions
+        (administrative divisions)","attributed_by":[{"assigned":[{"_label":"historic","id":"http://vocab.getty.edu/aat/300456595","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300236112","type":"Type"},{"_label":"independent
+        political entities","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387053","type":"Type"},{"_label":"primary
+        political entities","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387054","type":"Type"},{"_label":"independent
+        sovereign nations","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387174","type":"Type"},{"_label":"nations","attributed_by":[{"assigned":[{"_label":"preferred
+        place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300128207","type":"Type"}],"defined_by":"POINT(39
+        15)","id":"https://data.getty.edu/vocab/tgn/7001658","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":7001658,"id":"http://vocab.getty.edu/tgn/7001658","type":"Identifier"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Iritriyā","id":"http://vocab.getty.edu/tgn/term/1008725400","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Type"}],"type":"AttributeAssignment"},"content":"إرًتريا","id":"http://vocab.getty.edu/tgn/term/1002193601-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Type"}],"type":"AttributeAssignment"},"content":"ኤርትራ","id":"http://vocab.getty.edu/tgn/term/1002193595-ti","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Type"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1010001366-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Type"}],"type":"AttributeAssignment"},"content":"厄立特里亚","id":"http://vocab.getty.edu/tgn/term/1002193600-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Tigrinya
+        (transliterated)","id":"http://vocab.getty.edu/aat/300391401","type":"Type"}],"type":"AttributeAssignment"},"content":"Iertra","id":"http://vocab.getty.edu/tgn/term/1002193597-ti-Latn","language":[{"_label":"Tigrinya
+        (transliterated)","id":"http://vocab.getty.edu/aat/300391401","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Type"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725401-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Arabic
+        (transliterated)","id":"http://vocab.getty.edu/aat/300387844","type":"Type"}],"type":"AttributeAssignment"},"content":"Iritriyā","id":"http://vocab.getty.edu/tgn/term/1002193593-ar-Latn","language":[{"_label":"Arabic
+        (transliterated)","id":"http://vocab.getty.edu/aat/300387844","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Type"}],"type":"AttributeAssignment"},"content":"Эритрея","id":"http://vocab.getty.edu/tgn/term/1002193599-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Type"}],"type":"AttributeAssignment"},"content":"Érythrée","id":"http://vocab.getty.edu/tgn/term/1010138028-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725406-sq","language":[{"_label":"Albanian","id":"http://vocab.getty.edu/aat/300387803","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725419-nn","language":[{"_label":"Norwegian
+        (Nynorsk)","id":"http://vocab.getty.edu/aat/300388992","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725428-ast","language":[{"_label":"Asturian","id":"http://vocab.getty.edu/aat/300387882","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725446-li","language":[{"_label":"Limburgan","id":"http://vocab.getty.edu/aat/300443822","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725443-sw","language":[{"_label":"Swahili
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443741","type":"Language"}],"type":"Name"},{"content":"State
+        of Eritrea","id":"http://vocab.getty.edu/tgn/term/1001214533-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725417-nb","language":[{"_label":"Norwegian
+        (Bokmål)","id":"http://vocab.getty.edu/aat/300391418","type":"Language"}],"type":"Name"},{"content":"എരിട്രിയ","id":"http://vocab.getty.edu/tgn/term/1005779309-ml","language":[{"_label":"Malayalam","id":"http://vocab.getty.edu/aat/300388787","type":"Language"}],"type":"Name"},{"content":"Erythraia","id":"http://vocab.getty.edu/tgn/term/1001214540","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725415-et","language":[{"_label":"Estonian","id":"http://vocab.getty.edu/aat/300388283","type":"Language"}],"type":"Name"},{"content":"Lerüträn","id":"http://vocab.getty.edu/tgn/term/1005779352-vo","language":[{"_label":"Volapük","id":"http://vocab.getty.edu/aat/300443757","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725422-ro","language":[{"_label":"Romanian","id":"http://vocab.getty.edu/aat/300389157","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725431-id","language":[{"_label":"Indonesian","id":"http://vocab.getty.edu/aat/300388460","type":"Language"}],"type":"Name"},{"content":"ISO232","id":"http://vocab.getty.edu/tgn/term/1011156560","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725407-br","language":[{"_label":"Breton","id":"http://vocab.getty.edu/aat/300388025","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725414-it","language":[{"_label":"Italian","id":"http://vocab.getty.edu/aat/300388474","type":"Language"}],"type":"Name"},{"content":"Èritrê","id":"http://vocab.getty.edu/tgn/term/1005779296-frp","language":[{"_label":"Arpitan","id":"http://vocab.getty.edu/aat/300443806","type":"Language"}],"type":"Name"},{"content":"אריטראה","id":"http://vocab.getty.edu/tgn/term/1005779338-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"ইরিত্রিয়া","id":"http://vocab.getty.edu/tgn/term/1005779357-bn","language":[{"_label":"Bengali","id":"http://vocab.getty.edu/aat/300387971","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725421-sv","language":[{"_label":"Swedish","id":"http://vocab.getty.edu/aat/300389336","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725412-gl","language":[{"_label":"Galician","id":"http://vocab.getty.edu/aat/300388327","type":"Language"}],"type":"Name"},{"content":"Erítrea","id":"http://vocab.getty.edu/tgn/term/1005779366-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725444-io","language":[{"_label":"Ido","id":"http://vocab.getty.edu/aat/300443815","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725404-de","language":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725405-nds","language":[{"_label":"Low
+        German","id":"http://vocab.getty.edu/aat/300388737","type":"Language"}],"type":"Name"},{"content":"Eritreo","id":"http://vocab.getty.edu/tgn/term/1005779335-eo","language":[{"_label":"Esperanto","id":"http://vocab.getty.edu/aat/300388282","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725434-tl","language":[{"_label":"Tagalog","id":"http://vocab.getty.edu/aat/300389344","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725410-nl","language":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725437-ms","language":[{"_label":"Malay
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443701","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725420-fi","language":[{"_label":"Finnish","id":"http://vocab.getty.edu/aat/300388299","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725423-rm","language":[{"_label":"Romansch","id":"http://vocab.getty.edu/aat/300389162","type":"Language"}],"type":"Name"},{"content":"Ērtra,
+        Hagere","id":"http://vocab.getty.edu/tgn/term/1001214538-ti-Latn","language":[{"_label":"Tigrinya
+        (transliterated)","id":"http://vocab.getty.edu/aat/300391401","type":"Language"}],"type":"Name"},{"content":"État
+        d''Érythrée, l''","id":"http://vocab.getty.edu/tgn/term/1002192614-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725436-ki","language":[{"_label":"Kikuyu","id":"http://vocab.getty.edu/aat/300443672","type":"Language"}],"type":"Name"},{"content":"Эрытрэя","id":"http://vocab.getty.edu/tgn/term/1005779330-be","language":[{"_label":"Belarusian","id":"http://vocab.getty.edu/aat/300387967","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725440-pam","language":[{"_label":"Pampanga","id":"http://vocab.getty.edu/aat/300443714","type":"Language"}],"type":"Name"},{"content":"Эритрея","id":"http://vocab.getty.edu/tgn/term/1008725451-tg","language":[{"_label":"Tajik","id":"http://vocab.getty.edu/aat/300389350","type":"Language"}],"type":"Name"},{"content":"ኤርትራ","id":"http://vocab.getty.edu/tgn/term/1008725450-am","language":[{"_label":"Amharic","id":"http://vocab.getty.edu/aat/300387824","type":"Language"}],"type":"Name"},{"content":"Hagere
+        Iertra","id":"http://vocab.getty.edu/tgn/term/1008725449-ti-Latn","language":[{"_label":"Tigrinya
+        (transliterated)","id":"http://vocab.getty.edu/aat/300391401","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725435-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725432-mg","language":[{"_label":"Malagasy","id":"http://vocab.getty.edu/aat/300388783","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725439-no","language":[{"_label":"Norwegian","id":"http://vocab.getty.edu/aat/300443706","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725416-hu","language":[{"_label":"Magyar
+        (Hungarian)","id":"http://vocab.getty.edu/aat/300388770","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725442-sn","language":[{"_label":"Shona","id":"http://vocab.getty.edu/aat/300443735","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725447-nov","language":[{"_label":"Novial","id":"http://vocab.getty.edu/aat/300443828","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725403-cy","language":[{"_label":"Welsh","id":"http://vocab.getty.edu/aat/300389555","type":"Language"}],"type":"Name"},{"content":"Eritreia","id":"http://vocab.getty.edu/tgn/term/1005779432-pt","language":[{"_label":"Portuguese","id":"http://vocab.getty.edu/aat/300389115","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725408-kw","language":[{"_label":"Cornish","id":"http://vocab.getty.edu/aat/300388179","type":"Language"}],"type":"Name"},{"content":"اریتره","id":"http://vocab.getty.edu/tgn/term/1005779316-fa","language":[{"_label":"Persian-Farsi","id":"http://vocab.getty.edu/aat/300389087","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725441","type":"Name"},{"content":"ارتيريا","id":"http://vocab.getty.edu/tgn/term/1005779395-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725427-an","language":[{"_label":"Aragonese","id":"http://vocab.getty.edu/aat/300387855","type":"Language"}],"type":"Name"},{"content":"Eritreja","id":"http://vocab.getty.edu/tgn/term/1008725458-bs","language":[{"_label":"Bosnian","id":"http://vocab.getty.edu/aat/300388023","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725402-ga","language":[{"_label":"Irish","id":"http://vocab.getty.edu/aat/300388467","type":"Language"}],"type":"Name"},{"content":"Eritrëe","id":"http://vocab.getty.edu/tgn/term/1005779438-sg","language":[{"_label":"Sangho","id":"http://vocab.getty.edu/aat/300389203","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725433-na","language":[{"_label":"Nauruan","id":"http://vocab.getty.edu/aat/300388951","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725411-af","language":[{"_label":"Afrikaans","id":"http://vocab.getty.edu/aat/300387782","type":"Language"}],"type":"Name"},{"content":"Eritrèa","id":"http://vocab.getty.edu/tgn/term/1005779398","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725438-nd","language":[{"_label":"North
+        Ndebele","id":"http://vocab.getty.edu/aat/300443703","type":"Language"}],"type":"Name"},{"content":"Ērtra","id":"http://vocab.getty.edu/tgn/term/1010183698-ti-Latn","language":[{"_label":"Tigrinya
+        (transliterated)","id":"http://vocab.getty.edu/aat/300391401","type":"Language"}],"type":"Name"},{"content":"เอริเทรีย","id":"http://vocab.getty.edu/tgn/term/1005779303-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725430-ilo","language":[{"_label":"Ilocano","id":"http://vocab.getty.edu/aat/300388456","type":"Language"}],"type":"Name"},{"content":"Hagere
+        Ērtra","id":"http://vocab.getty.edu/tgn/term/1005779297-ti","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"content":"Æriþrea","id":"http://vocab.getty.edu/tgn/term/1005779312-ang","language":[{"_label":"Old
+        English","id":"http://vocab.getty.edu/aat/300387838","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725425-ca","language":[{"_label":"Catalan","id":"http://vocab.getty.edu/aat/300388072","type":"Language"}],"type":"Name"},{"content":"Eritréia","id":"http://vocab.getty.edu/tgn/term/1005779375-pt","language":[{"_label":"Portuguese","id":"http://vocab.getty.edu/aat/300389115","type":"Language"}],"type":"Name"},{"content":"ارتريا","id":"http://vocab.getty.edu/tgn/term/1005779333-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"ಏರಿಟ್ರಿಯಾ","id":"http://vocab.getty.edu/tgn/term/1005779416-kn","language":[{"_label":"Kannada","id":"http://vocab.getty.edu/aat/300388538","type":"Language"}],"type":"Name"},{"content":"អេរីទ្រា","id":"http://vocab.getty.edu/tgn/term/1005779300-km","language":[{"_label":"Khmer","id":"http://vocab.getty.edu/aat/300388591","type":"Language"}],"type":"Name"},{"content":"Еритреа","id":"http://vocab.getty.edu/tgn/term/1005779442-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"content":"Eriteree","id":"http://vocab.getty.edu/tgn/term/1005779406-ff","language":[{"_label":"Fulah","id":"http://vocab.getty.edu/aat/300443647","type":"Language"}],"type":"Name"},{"content":"Eritre","id":"http://vocab.getty.edu/tgn/term/1008725457-tr","language":[{"_label":"Turkish","id":"http://vocab.getty.edu/aat/300389470","type":"Language"}],"type":"Name"},{"content":"Eritreja","id":"http://vocab.getty.edu/tgn/term/1005779307-hr","language":[{"_label":"Croatian","id":"http://vocab.getty.edu/aat/300388185","type":"Language"}],"type":"Name"},{"content":"Էրիտրեա","id":"http://vocab.getty.edu/tgn/term/1005779334-hy","language":[{"_label":"Armenian","id":"http://vocab.getty.edu/aat/300387870","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725426-eu","language":[{"_label":"Basque","id":"http://vocab.getty.edu/aat/300387955","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725409-cs","language":[{"_label":"Czech","id":"http://vocab.getty.edu/aat/300388191","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725418-da","language":[{"_label":"Danish","id":"http://vocab.getty.edu/aat/300388204","type":"Language"}],"type":"Name"},{"content":"Erythraea","id":"http://vocab.getty.edu/tgn/term/1001214539-la","language":[{"_label":"Latin","id":"http://vocab.getty.edu/aat/300388693","type":"Language"}],"type":"Name"},{"content":"Eritreja","id":"http://vocab.getty.edu/tgn/term/1008725460-sl","language":[{"_label":"Slovene","id":"http://vocab.getty.edu/aat/300389291","type":"Language"}],"type":"Name"},{"content":"Eritireya","id":"http://vocab.getty.edu/tgn/term/1005779423-ha","language":[{"_label":"Hausa","id":"http://vocab.getty.edu/aat/300388399","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725413-fo","language":[{"_label":"Faroese","id":"http://vocab.getty.edu/aat/300388293","type":"Language"}],"type":"Name"},{"content":"Orílẹ́ède
+        Eritira","id":"http://vocab.getty.edu/tgn/term/1005779441-yo","language":[{"_label":"Yoruba","id":"http://vocab.getty.edu/aat/300389608","type":"Language"}],"type":"Name"},{"content":"ཨེ་རི་ཏྲེ་ཨ།","id":"http://vocab.getty.edu/tgn/term/1005779436-bo","language":[{"_label":"Tibetan","id":"http://vocab.getty.edu/aat/300389410","type":"Language"}],"type":"Name"},{"content":"اریتره","id":"http://vocab.getty.edu/tgn/term/1008725452-ps","language":[{"_label":"Pashto","id":"http://vocab.getty.edu/aat/300389070","type":"Language"}],"type":"Name"},{"content":"इरिट्रिया","id":"http://vocab.getty.edu/tgn/term/1005779345-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"ʻElitulia","id":"http://vocab.getty.edu/tgn/term/1005779428-to","language":[{"_label":"Tonga
+        (Tonga Islands)","id":"http://vocab.getty.edu/aat/300443748","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725429-kl","language":[{"_label":"Greenlandic","id":"http://vocab.getty.edu/aat/300388363","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725445-ia","language":[{"_label":"Interlingua
+        (International Auxiliary Language Association)","id":"http://vocab.getty.edu/aat/300443816","type":"Language"}],"type":"Name"},{"content":"Dawlat
+        Irītrīyā","id":"http://vocab.getty.edu/tgn/term/1001214532-ar-Latn","language":[{"_label":"Arabic
+        (transliterated)","id":"http://vocab.getty.edu/aat/300387844","type":"Language"}],"type":"Name"},{"content":"إريتريا","id":"http://vocab.getty.edu/tgn/term/1005779299-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Еритрея","id":"http://vocab.getty.edu/tgn/term/1005779392-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"Ēritra","id":"http://vocab.getty.edu/tgn/term/1001214537","type":"Name"},{"content":"Еритреја","id":"http://vocab.getty.edu/tgn/term/1008725454-mk","language":[{"_label":"Macedonian","id":"http://vocab.getty.edu/aat/300388760","type":"Language"}],"type":"Name"},{"content":"An
+        Eiritré","id":"http://vocab.getty.edu/tgn/term/1005779339-ga","language":[{"_label":"Irish","id":"http://vocab.getty.edu/aat/300388467","type":"Language"}],"type":"Name"},{"content":"Iertra","id":"http://vocab.getty.edu/tgn/term/1008725448-ti","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"content":"에리트레아","id":"http://vocab.getty.edu/tgn/term/1005779329-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Eritreja","id":"http://vocab.getty.edu/tgn/term/1008725462-hsb","language":[{"_label":"Upper
+        Sorbian","id":"http://vocab.getty.edu/aat/300443659","type":"Language"}],"type":"Name"},{"content":"Ɛritrea","id":"http://vocab.getty.edu/tgn/term/1005779429-ak","language":[{"_label":"Akan","id":"http://vocab.getty.edu/aat/300387794","type":"Language"}],"type":"Name"},{"content":"Hagere
+        Iertra","id":"http://vocab.getty.edu/tgn/term/1002193598-ti","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"content":"Ερυθραία","id":"http://vocab.getty.edu/tgn/term/1005779343-el","language":[{"_label":"Greek","id":"http://vocab.getty.edu/aat/300388361","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001658#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Eritrea","id":"http://vocab.getty.edu/tgn/term/1008725424-sk","language":[{"_label":"Slovak","id":"http://vocab.getty.edu/aat/300389290","type":"Language"}],"type":"Name"},{"content":"Eritreya","id":"http://vocab.getty.edu/tgn/term/1005779443-az","language":[{"_label":"Azerbaijani","id":"http://vocab.getty.edu/aat/300387903","type":"Language"}],"type":"Name"},{"content":"Eritere","id":"http://vocab.getty.edu/tgn/term/1005779427-bm","language":[{"_label":"Bambara","id":"http://vocab.getty.edu/aat/300387937","type":"Language"}],"type":"Name"},{"content":"Eretria","id":"http://vocab.getty.edu/tgn/term/1005779367-aa","language":[{"_label":"Afar","id":"http://vocab.getty.edu/aat/300387779","type":"Language"}],"type":"Name"},{"content":"Irītrīyā","id":"http://vocab.getty.edu/tgn/term/1001214531-ar-Latn","language":[{"_label":"Arabic
+        (transliterated)","id":"http://vocab.getty.edu/aat/300387844","type":"Language"}],"type":"Name"},{"content":"Eritreja","id":"http://vocab.getty.edu/tgn/term/1008725459-lv","language":[{"_label":"Latvian","id":"http://vocab.getty.edu/aat/300388696","type":"Language"}],"type":"Name"},{"content":"Ерітрея","id":"http://vocab.getty.edu/tgn/term/1005779433-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"ሃገረ
+        ኤርትራ","id":"http://vocab.getty.edu/tgn/term/1002193596-ti","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"content":"ارتریا","id":"http://vocab.getty.edu/tgn/term/1005779318-ur","language":[{"_label":"Urdu","id":"http://vocab.getty.edu/aat/300389502","type":"Language"}],"type":"Name"},{"content":"ئەریتریا","id":"http://vocab.getty.edu/tgn/term/1005779448-ku","language":[{"_label":"Kurdish","id":"http://vocab.getty.edu/aat/300388656","type":"Language"}],"type":"Name"},{"content":"एरित्रिया","id":"http://vocab.getty.edu/tgn/term/1005779417-ne","language":[{"_label":"Nepali","id":"http://vocab.getty.edu/aat/300443704","type":"Language"}],"type":"Name"},{"content":"इरिट्रिया","id":"http://vocab.getty.edu/tgn/term/1008725453-mr","language":[{"_label":"Marathi","id":"http://vocab.getty.edu/aat/300388821","type":"Language"}],"type":"Name"},{"content":"ئېرىترېيە","id":"http://vocab.getty.edu/tgn/term/1005779324-ug","language":[{"_label":"Uyghur","id":"http://vocab.getty.edu/aat/300389509","type":"Language"}],"type":"Name"},{"content":"ერიტრეა","id":"http://vocab.getty.edu/tgn/term/1005779310-ka","language":[{"_label":"Georgian","id":"http://vocab.getty.edu/aat/300388343","type":"Language"}],"type":"Name"},{"content":"Ê-ri-tơ-rê-a","id":"http://vocab.getty.edu/tgn/term/1005779376-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"content":"ER","id":"http://vocab.getty.edu/tgn/term/1011156559","type":"Name"},{"content":"Iertra,
+        Hagere","id":"http://vocab.getty.edu/tgn/term/1001214535-ti-Latn","language":[{"_label":"Tigrinya
+        (transliterated)","id":"http://vocab.getty.edu/aat/300391401","type":"Language"}],"type":"Name"},{"content":"Dawlat
+        Iritriyā","id":"http://vocab.getty.edu/tgn/term/1002193594-ar-Latn","language":[{"_label":"Arabic
+        (transliterated)","id":"http://vocab.getty.edu/aat/300387844","type":"Language"}],"type":"Name"},{"content":"エリトリア","id":"http://vocab.getty.edu/tgn/term/1005779377-ja","language":[{"_label":"Japanese","id":"http://vocab.getty.edu/aat/300388486","type":"Language"}],"type":"Name"},{"content":"에리트리아","id":"http://vocab.getty.edu/tgn/term/1005779344-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Ertra","id":"http://vocab.getty.edu/tgn/term/1010329929","type":"Name"},{"content":"Eretereeya","id":"http://vocab.getty.edu/tgn/term/1005779413-so","language":[{"_label":"Somali","id":"http://vocab.getty.edu/aat/300389295","type":"Language"}],"type":"Name"},{"content":"Erîtrea","id":"http://vocab.getty.edu/tgn/term/1005779370-ku","language":[{"_label":"Kurdish","id":"http://vocab.getty.edu/aat/300388656","type":"Language"}],"type":"Name"},{"content":"ଇରିଟ୍ରିୟା","id":"http://vocab.getty.edu/tgn/term/1005779424-or","language":[{"_label":"Odia","id":"http://vocab.getty.edu/aat/300389030","type":"Language"}],"type":"Name"},{"content":"ອິນຊີ","id":"http://vocab.getty.edu/tgn/term/1005779403-lo","language":[{"_label":"Lao","id":"http://vocab.getty.edu/aat/300388688","type":"Language"}],"type":"Name"},{"content":"اريتريا","id":"http://vocab.getty.edu/tgn/term/1005779401-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"ERI","id":"http://vocab.getty.edu/tgn/term/1010322480","type":"Name"},{"content":"Elitelɛ","id":"http://vocab.getty.edu/tgn/term/1005779430-ln","language":[{"_label":"Lingala","id":"http://vocab.getty.edu/aat/300388719","type":"Language"}],"type":"Name"},{"content":"എറിത്രിയ","id":"http://vocab.getty.edu/tgn/term/1005779439-ml","language":[{"_label":"Malayalam","id":"http://vocab.getty.edu/aat/300388787","type":"Language"}],"type":"Name"},{"content":"Eartra","id":"http://vocab.getty.edu/tgn/term/1005779368-gd","language":[{"_label":"Scots
+        Gaelic","id":"http://vocab.getty.edu/aat/300389223","type":"Language"}],"type":"Name"},{"content":"Elitele","id":"http://vocab.getty.edu/tgn/term/1005779431-lu","language":[{"_label":"Luba-Katanga","id":"http://vocab.getty.edu/aat/300443690","type":"Language"}],"type":"Name"},{"content":"Eritreja","id":"http://vocab.getty.edu/tgn/term/1008725461-mt","language":[{"_label":"Maltese","id":"http://vocab.getty.edu/aat/300388796","type":"Language"}],"type":"Name"},{"content":"اریتریا","id":"http://vocab.getty.edu/tgn/term/1005779407-fa","language":[{"_label":"Persian-Farsi","id":"http://vocab.getty.edu/aat/300389087","type":"Language"}],"type":"Name"},{"content":"Erytrea","id":"http://vocab.getty.edu/tgn/term/1005779306-pl","language":[{"_label":"Polish","id":"http://vocab.getty.edu/aat/300389109","type":"Language"}],"type":"Name"},{"content":"Eritreea","id":"http://vocab.getty.edu/tgn/term/1005779397-ro","language":[{"_label":"Romanian","id":"http://vocab.getty.edu/aat/300389157","type":"Language"}],"type":"Name"},{"content":"एरीत्रिया","id":"http://vocab.getty.edu/tgn/term/1005779449-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"Eritrean","id":"http://vocab.getty.edu/tgn/term/1011159348-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"એરિટ્રિયા","id":"http://vocab.getty.edu/tgn/term/1005779410-gu","language":[{"_label":"Gujarati","id":"http://vocab.getty.edu/aat/300388371","type":"Language"}],"type":"Name"},{"content":"Eritrea
+        - ኤርትራ","id":"http://vocab.getty.edu/tgn/term/1005779358-gl","language":[{"_label":"Galician","id":"http://vocab.getty.edu/aat/300388327","type":"Language"}],"type":"Name"},{"content":"එරිත්‍රියාව","id":"http://vocab.getty.edu/tgn/term/1005779409-si","language":[{"_label":"Sinhala","id":"http://vocab.getty.edu/aat/300389279","type":"Language"}],"type":"Name"},{"content":"Eritrėja","id":"http://vocab.getty.edu/tgn/term/1005779331-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"எரிட்ரியா","id":"http://vocab.getty.edu/tgn/term/1005779411-ta","language":[{"_label":"Tamil","id":"http://vocab.getty.edu/aat/300389365","type":"Language"}],"type":"Name"},{"content":"Eritureya","id":"http://vocab.getty.edu/tgn/term/1005779440-lg","language":[{"_label":"Ganda","id":"http://vocab.getty.edu/aat/300388333","type":"Language"}],"type":"Name"},{"content":"এরিট্রিয়া","id":"http://vocab.getty.edu/tgn/term/1005779420-bn","language":[{"_label":"Bengali","id":"http://vocab.getty.edu/aat/300387971","type":"Language"}],"type":"Name"},{"content":"Еритрея","id":"http://vocab.getty.edu/tgn/term/1008725455-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"Erithrea","id":"http://vocab.getty.edu/tgn/term/1001214536","type":"Name"},{"content":"Ê-ri-tơ-rê-a
+        (Eritrea)","id":"http://vocab.getty.edu/tgn/term/1005779445-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"content":"Elitereya","id":"http://vocab.getty.edu/tgn/term/1005779418-rn","language":[{"_label":"Rundi","id":"http://vocab.getty.edu/aat/300389166","type":"Language"}],"type":"Name"},{"content":"إرتريا","id":"http://vocab.getty.edu/tgn/term/1005779447-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Еритреја","id":"http://vocab.getty.edu/tgn/term/1005779373-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"content":"ประเทศเอริเทรีย","id":"http://vocab.getty.edu/tgn/term/1005779379-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"content":"Eritre","id":"http://vocab.getty.edu/tgn/term/1005779321-sq","language":[{"_label":"Albanian","id":"http://vocab.getty.edu/aat/300387803","type":"Language"}],"type":"Name"},{"content":"i-Eritrea","id":"http://vocab.getty.edu/tgn/term/1005779419-zu","language":[{"_label":"Zulu","id":"http://vocab.getty.edu/aat/300389637","type":"Language"}],"type":"Name"},{"content":"Eritrea
+        nutome","id":"http://vocab.getty.edu/tgn/term/1005779408-ee","language":[{"_label":"Ewe","id":"http://vocab.getty.edu/aat/300388287","type":"Language"}],"type":"Name"},{"content":"Eritrea,
+        State of","id":"http://vocab.getty.edu/tgn/term/1001214534-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"इरीट्रिया","id":"http://vocab.getty.edu/tgn/term/1005779400-sa","language":[{"_label":"Sanskrit","id":"http://vocab.getty.edu/aat/300389205","type":"Language"}],"type":"Name"},{"content":"אריתריאה","id":"http://vocab.getty.edu/tgn/term/1005779382-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"ఎరిట్రియా","id":"http://vocab.getty.edu/tgn/term/1005779422-te","language":[{"_label":"Telugu","id":"http://vocab.getty.edu/aat/300389389","type":"Language"}],"type":"Name"},{"content":"Eritre","id":"http://vocab.getty.edu/tgn/term/1008725456-ht","language":[{"_label":"Haitian
+        (Haitian Creole)","id":"http://vocab.getty.edu/aat/300388389","type":"Language"}],"type":"Name"},{"content":"אריתרה","id":"http://vocab.getty.edu/tgn/term/1005779446-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"}],"part_of":[{"_label":"Africa","classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/7001242","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"The
+        area was part of the ancient Ethiopian kingdom of Axum before the 7th century,
+        and was claimed by Ottomans in the 16th century. In the 19th century it was
+        claimed by Egypt and Italy. From the 1960s, it was part of the modern nation
+        of Ethiopia from, but secessionists fought for independence. Major languages
+        include Arabic, Italian, Tigrinya, Tigre, Saho, and Danakili.","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:23:12 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/7001242
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:23:18 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '77528'
+      Last-Modified:
+      - '2026-11-29T19:26:03'
+      Etag:
+      - '"b0419a3dbc10301ad71dfd115d2610f2f4d27a3b23e9be3a497ee1b1ed754bd8"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/7001242>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/7001242>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/7001242>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/7001242?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '89'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Africa","attributed_by":[],"classified_as":[{"_label":"physical
+        features","id":"http://vocab.getty.edu/aat/300387105","type":"Type"},{"_label":"inhabited
+        places","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300008347","type":"Type"},{"_label":"continents","attributed_by":[{"assigned":[{"_label":"preferred
+        place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300128176","type":"Type"}],"defined_by":"POINT(16.066
+        2.383)","id":"https://data.getty.edu/vocab/tgn/7001242","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":7001242,"id":"http://vocab.getty.edu/tgn/7001242","type":"Identifier"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Africa","id":"http://vocab.getty.edu/tgn/term/1008721297","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001242#preferred-term-assignment","influenced_by":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Type"}],"type":"AttributeAssignment"},"content":"África","id":"http://vocab.getty.edu/tgn/term/1010141646-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001242#preferred-term-assignment","influenced_by":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Type"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"}],"type":"AttributeAssignment"},"content":"Africa","id":"http://vocab.getty.edu/tgn/term/1010000005-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001242#preferred-term-assignment","influenced_by":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Type"}],"type":"AttributeAssignment"},"content":"Afrique","id":"http://vocab.getty.edu/tgn/term/1010138058-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001242#preferred-term-assignment","influenced_by":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Type"}],"type":"AttributeAssignment"},"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1010138057-de","language":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721313-no","language":[{"_label":"Norwegian","id":"http://vocab.getty.edu/aat/300443706","type":"Language"}],"type":"Name"},{"content":"African
+        (continent)","id":"http://vocab.getty.edu/tgn/term/1011159541-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"افریقا","id":"http://vocab.getty.edu/tgn/term/1005806196-fa","language":[{"_label":"Persian-Farsi","id":"http://vocab.getty.edu/aat/300389087","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721310-eu","language":[{"_label":"Basque","id":"http://vocab.getty.edu/aat/300387955","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721309-sk","language":[{"_label":"Slovak","id":"http://vocab.getty.edu/aat/300389290","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721311-id","language":[{"_label":"Indonesian","id":"http://vocab.getty.edu/aat/300388460","type":"Language"}],"type":"Name"},{"content":"แอฟริกา","id":"http://vocab.getty.edu/tgn/term/1005806192-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"content":"Āfrika","id":"http://vocab.getty.edu/tgn/term/1005806179-lv","language":[{"_label":"Latvian","id":"http://vocab.getty.edu/aat/300388696","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721304-bs","language":[{"_label":"Bosnian","id":"http://vocab.getty.edu/aat/300388023","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721307-da","language":[{"_label":"Danish","id":"http://vocab.getty.edu/aat/300388204","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721302-nl","language":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721303-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"Affrica","id":"http://vocab.getty.edu/tgn/term/1005806168-cy","language":[{"_label":"Welsh","id":"http://vocab.getty.edu/aat/300389555","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721306-nb","language":[{"_label":"Norwegian
+        (Bokmål)","id":"http://vocab.getty.edu/aat/300391418","type":"Language"}],"type":"Name"},{"content":"África","id":"http://vocab.getty.edu/tgn/term/1008721315-pt","language":[{"_label":"Portuguese","id":"http://vocab.getty.edu/aat/300389115","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001242#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"}],"type":"AttributeAssignment"},"content":"Africa","id":"http://vocab.getty.edu/tgn/term/1008721298","type":"Name"},{"content":"아프리카","id":"http://vocab.getty.edu/tgn/term/1005806207-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Afrique","id":"http://vocab.getty.edu/tgn/term/1008721314","type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721308-sv","language":[{"_label":"Swedish","id":"http://vocab.getty.edu/aat/300389336","type":"Language"}],"type":"Name"},{"content":"アフリカ","id":"http://vocab.getty.edu/tgn/term/1005806167-ja","language":[{"_label":"Japanese","id":"http://vocab.getty.edu/aat/300388486","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721305-hu","language":[{"_label":"Magyar
+        (Hungarian)","id":"http://vocab.getty.edu/aat/300388770","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721312-tr","language":[{"_label":"Turkish","id":"http://vocab.getty.edu/aat/300389470","type":"Language"}],"type":"Name"},{"content":"Afrikka","id":"http://vocab.getty.edu/tgn/term/1005806198-fi","language":[{"_label":"Finnish","id":"http://vocab.getty.edu/aat/300388299","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001242#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"}],"type":"AttributeAssignment"},"content":"Africa","id":"http://vocab.getty.edu/tgn/term/1008721300-la","language":[{"_label":"Latin","id":"http://vocab.getty.edu/aat/300388693","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7001242#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"}],"type":"AttributeAssignment"},"content":"Africa","id":"http://vocab.getty.edu/tgn/term/1008721299-it","language":[{"_label":"Italian","id":"http://vocab.getty.edu/aat/300388474","type":"Language"}],"type":"Name"},{"content":"Afryka","id":"http://vocab.getty.edu/tgn/term/1005806193-pl","language":[{"_label":"Polish","id":"http://vocab.getty.edu/aat/300389109","type":"Language"}],"type":"Name"},{"content":"Afríka","id":"http://vocab.getty.edu/tgn/term/1005806200-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"content":"أفريقيا","id":"http://vocab.getty.edu/tgn/term/1005806169-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Châu
+        Phi","id":"http://vocab.getty.edu/tgn/term/1005806180-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"content":"Àfrica","id":"http://vocab.getty.edu/tgn/term/1005806178-ca","language":[{"_label":"Catalan","id":"http://vocab.getty.edu/aat/300388072","type":"Language"}],"type":"Name"},{"content":"Afrika","id":"http://vocab.getty.edu/tgn/term/1008721301-cs","language":[{"_label":"Czech","id":"http://vocab.getty.edu/aat/300388191","type":"Language"}],"type":"Name"},{"content":"an
+        Afraic","id":"http://vocab.getty.edu/tgn/term/1005806201-ga","language":[{"_label":"Irish","id":"http://vocab.getty.edu/aat/300388467","type":"Language"}],"type":"Name"},{"content":"אפריקה","id":"http://vocab.getty.edu/tgn/term/1005697072-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"Африка","id":"http://vocab.getty.edu/tgn/term/1008721316-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"Afrihkká","id":"http://vocab.getty.edu/tgn/term/1005806182","type":"Name"},{"content":"अफ़्रीका","id":"http://vocab.getty.edu/tgn/term/1005806171-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"Afriko","id":"http://vocab.getty.edu/tgn/term/1005806202-eo","language":[{"_label":"Esperanto","id":"http://vocab.getty.edu/aat/300388282","type":"Language"}],"type":"Name"},{"content":"非洲","id":"http://vocab.getty.edu/tgn/term/1005806187-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"el
+        Continente Negro","id":"http://vocab.getty.edu/tgn/term/1005806184-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"content":"Африка","id":"http://vocab.getty.edu/tgn/term/1005806172-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"Afrîka","id":"http://vocab.getty.edu/tgn/term/1005806191-ku","language":[{"_label":"Kurdish","id":"http://vocab.getty.edu/aat/300388656","type":"Language"}],"type":"Name"},{"content":"Африка","id":"http://vocab.getty.edu/tgn/term/1008721317-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"content":"Αφρική","id":"http://vocab.getty.edu/tgn/term/1005806189-el","language":[{"_label":"Greek","id":"http://vocab.getty.edu/aat/300388361","type":"Language"}],"type":"Name"},{"content":"Aafrika","id":"http://vocab.getty.edu/tgn/term/1005806211-et","language":[{"_label":"Estonian","id":"http://vocab.getty.edu/aat/300388283","type":"Language"}],"type":"Name"}],"part_of":[{"_label":"World","classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/7029392","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Second
+        largest continent; noted for early sites chronicling development of hominids;
+        ancient, complex civilizations in North; premodern sub-Saharan populated by
+        hunters and farmers; major European expansion 18th-19th centuries; most nations
+        independent 20th century.","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:23:18 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20%3Fancestor%20%3Flabel%20%3Flabel_en%20%3Ftype%20%3Fparent%20WHERE%20%7B%0A%20%20tgn%3A1089719%20crm%3AP89_falls_within%2B%20%3Fancestor%20.%0A%20%20%3Fancestor%20rdfs%3Alabel%20%3Flabel%20%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20%3Ftype%20crm%3AP2_has_type%20aat%3A300435109%20.%0A%20%20OPTIONAL%20%7B%20%3Fancestor%20crm%3AP89_falls_within%20%3Fparent%20%7D%0A%20%20OPTIONAL%20%7B%0A%20%20%20%20%3Fancestor%20crm%3AP1_is_identified_by%20%3Fname%20.%0A%20%20%20%20%3Fname%20crm%3AP72_has_language%20aat%3A300388277%20%3B%0A%20%20%20%20%20%20%20%20%20%20crm%3AP140i_was_attributed_by%20%3Fassignment%20%3B%0A%20%20%20%20%20%20%20%20%20%20crm%3AP190_has_symbolic_content%20%3Flabel_en%0A%20%20%7D%0A%7D%20LIMIT%20500%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:31:42 GMT
+      X-Amzn-Requestid:
+      - 78d12b76-800e-9c81-ceae-9a6de09ca44b
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '6606'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '521'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["ancestor","label","label_en","type","parent"]},"results":{"bindings":[{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label":{"type":"literal","value":"World"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387575"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label_en":{"type":"literal","value":"World"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label":{"type":"literal","value":"World"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386699"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label_en":{"type":"literal","value":"World"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label":{"type":"literal","value":"Top
+        of the TGN hierarchy"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386699"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label":{"type":"literal","value":"Top
+        of the TGN hierarchy"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387516"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7594883"},"label":{"type":"literal","value":"Ma’ākel"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387064"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001658"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7594883"},"label":{"type":"literal","value":"Ma’ākel"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300236112"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001658"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001242"},"label":{"type":"literal","value":"Africa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128176"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Africa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001242"},"label":{"type":"literal","value":"Africa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387105"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Africa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001242"},"label":{"type":"literal","value":"Africa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300008347"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Africa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001658"},"label":{"type":"literal","value":"Iritriyā"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387174"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001242"},"label_en":{"type":"literal","value":"Eritrea"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001658"},"label":{"type":"literal","value":"Iritriyā"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001242"},"label_en":{"type":"literal","value":"Eritrea"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001658"},"label":{"type":"literal","value":"Iritriyā"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387053"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001242"},"label_en":{"type":"literal","value":"Eritrea"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001658"},"label":{"type":"literal","value":"Iritriyā"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128207"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001242"},"label_en":{"type":"literal","value":"Eritrea"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001658"},"label":{"type":"literal","value":"Iritriyā"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300236112"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7001242"},"label_en":{"type":"literal","value":"Eritrea"}}]}}'
+  recorded_at: Tue, 08 Dec 2026 18:31:42 GMT
+recorded_with: VCR 6.4.1

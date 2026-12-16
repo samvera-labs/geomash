@@ -1,0 +1,29 @@
+{
+  "info": { "statuscode": 0, "copyright": { "text": "test fixture" }, "messages": [] },
+  "options": { "maxResults": -1, "thumbMaps": true, "ignoreLatLngInput": false },
+  "results": [
+    {
+      "providedLocation": { "location": "700 Boylston St, Boston, MA 02116" },
+      "locations": [
+        {
+          "street": "700 Boylston St",
+          "adminArea6": "",
+          "adminArea6Type": "Neighborhood",
+          "adminArea5": "Boston",
+          "adminArea5Type": "City",
+          "adminArea4": "Suffolk County",
+          "adminArea4Type": "County",
+          "adminArea3": "MA",
+          "adminArea3Type": "State",
+          "adminArea1": "US",
+          "adminArea1Type": "Country",
+          "postalCode": "02116-2808",
+          "geocodeQualityCode": "L1AAA",
+          "geocodeQuality": "ADDRESS",
+          "latLng": { "lat": 42.349372, "lng": -71.078094 },
+          "displayLatLng": { "lat": 42.349372, "lng": -71.078094 }
+        }
+      ]
+    }
+  ]
+}

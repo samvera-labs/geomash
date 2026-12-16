@@ -44,6 +44,47 @@ prevalence of racist language in discussions of predatory
 publishing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6148600/) for
 further details.
 
+## Development setup and tests
+
+A tool-neutral guide for contributors and coding agents is in [docs/AGENTS.md](docs/AGENTS.md).
+
+Geomash is a plain Ruby gem (Ruby 3.4 recommended and the default; 3.3 supported until its end of life in March 2027; 4.0 support is in development; CI runs 3.3.14, 3.4.13 and 4.0.10, the last one non-blocking); Rails is optional.
+
+```
+bundle install
+bundle exec rake        # the whole suite (offline)
+bundle exec rubocop     # lint; must report no offenses
+```
+
+* **The suite is offline.** WebMock refuses real HTTP requests, Getty traffic is replayed from VCR cassettes in
+  `test/cassettes/`, and the geocoder and Geonames answers are fixtures in `test/fixtures/`. A request that no cassette
+  answers fails the test. No credentials are needed: the suite uses its own placeholder config in
+  `test/internal/config/geomash.yml`. Use plain Ruby objects or singleton methods to stub (no `minitest/mock`).
+* **Run one file or one test:**
+  `bundle exec ruby -Ilib -Itest test/tgn_test.rb -n test_harbin`
+* **RuboCop:** new code must be clean. `.rubocop_todo.yml` lists legacy files only; do not add new code to it.
+  `bundle exec rubocop -a` applies safe autocorrects (review the diff afterwards).
+* **Rails versions:** `gemfiles/*.gemfile` are generated from `Appraisals` (edit `Appraisals`, not the generated files).
+
+  ```
+  bundle exec appraisal install
+  bundle exec appraisal rails-7.2 rake
+  bundle exec appraisal rails-8-stable rake
+  bundle exec appraisal rails-8-1-stable rake
+  ```
+
+* **Re-recording Getty cassettes** is a deliberate step that uses the real Getty endpoints, so it needs network access
+  and is slow (requests are throttled):
+
+  ```
+  bundle exec rake getty:record                            # tgn_test, tgn_lookup_test, geomash_test
+  bundle exec rake getty:record TEST="test/tgn_test.rb"    # only the given files
+  GEOMASH_RECORD_DELAY=10 bundle exec rake getty:record    # seconds to pause before each real request (default 5)
+  ```
+
+  Review `git diff test/cassettes` before submitting: cassettes must not contain credentials or session headers.
+* Never commit `config/geomash.yml`, `.env` files or keys.
+
 ## Contribution Tasks
 
 * Reporting Issues
@@ -56,7 +97,7 @@ further details.
 ### Reporting Issues
 
 * Make sure you have a [GitHub account](https://github.com/signup/free)
-* Submit a [Github issue](https://github.com/samvera/{{library}}/issues/) by:
+* Submit a [Github issue](https://github.com/samvera-labs/geomash/issues/) by:
   * Clearly describing the issue
     * Provide a descriptive summary
     * Explain the expected behavior
@@ -74,7 +115,7 @@ further details.
   * Please do not create a branch called `master`. (See note below.)
   * You may find the [hub suite of commands](https://github.com/defunkt/hub) helpful
 * Make sure you have added sufficient tests and documentation for your changes.
-  * Test functionality with RSpec; Test features / UI with Capybara.
+  * Tests are plain Minitest (`test/`); see "Development setup and tests" below.
 * Run _all_ the tests to assure nothing else was accidentally broken.
 
 NOTE: This repository follows the [Samvera Community Code of Conduct](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405212316/Code+of+Conduct)
@@ -156,10 +197,9 @@ be considered for inclusion in the code base and history of this repository.
 We adopted [Github's Pull Request Review](https://help.github.com/articles/about-pull-request-reviews/) for our repositories.
 Common checks that may occur in our repositories:
 
-1. [CircleCI](https://circleci.com/gh/samvera) - where our automated tests are running
-2. RuboCop/Bixby - where we check for style violations
+1. GitHub Actions (`.github/workflows/ci.yml`) -  runs the test suite against supported Ruby and Rails versions and Rubocop
+2. RuboCop - where we check for style violations
 3. Approval Required - Github enforces at least one person approve a pull request. Also, all reviewers that have chimed in must approve.
-4. CodeClimate - is our code remaining healthy (at least according to static code analysis)
 
 If one or more of the required checks failed (or are incomplete), the code should not be merged (and the UI will not allow it). If all of the checks have passed, then anyone on the project (including the pull request submitter) may merge the code.
 

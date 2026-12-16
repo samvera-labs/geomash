@@ -1,0 +1,136 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20DISTINCT%20%3Fid%20WHERE%20%7B%0A%20%20%3Fplace%20rdfs%3Alabel%20%3Fl%20.%0A%20%20%3Fplace%20crm%3AP190_has_symbolic_content%20%3Fid%20%3B%0A%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20FILTER%28%3Ftype%20IN%20%28aat%3A300128207%29%29%0A%20%20FILTER%28LCASE%28STR%28%3Fl%29%29%20%3D%20%22united%20states%22%29%0A%7D%20LIMIT%205%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 19:00:42 GMT
+      X-Amzn-Requestid:
+      - b0d12b83-c638-4299-2ff5-474df973e366
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '330'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '102'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["id"]},"results":{"bindings":[{"id":{"datatype":"http://www.w3.org/2001/XMLSchema#integer","type":"literal","value":"7012149"}},{"id":{"type":"literal","value":"United
+        States"}}]}}'
+  recorded_at: Tue, 08 Dec 2026 19:00:42 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20DISTINCT%20%3Fid%20WHERE%20%7B%0A%20%20%3Fplace%20rdfs%3Alabel%20%3Fl%20.%0A%20%20%3Fplace%20crm%3AP190_has_symbolic_content%20%3Fid%20%3B%0A%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20%3Fplace%20crm%3AP89_falls_within%20tgn%3A7012149%20.%0A%20%20FILTER%28%3Ftype%20IN%20%28aat%3A300000776%2C%20aat%3A300387081%29%29%0A%20%20FILTER%28LCASE%28STR%28%3Fl%29%29%20%3D%20%22michigan%22%29%0A%7D%20LIMIT%205%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 19:03:37 GMT
+      X-Amzn-Requestid:
+      - f2d12b85-1bb2-c18a-f685-f7b868fff9e8
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '236'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '60'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["id"]},"results":{"bindings":[{"id":{"datatype":"http://www.w3.org/2001/XMLSchema#integer","type":"literal","value":"7007520"}}]}}'
+  recorded_at: Tue, 08 Dec 2026 19:03:37 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20DISTINCT%20%3Fid%20WHERE%20%7B%0A%20%20%3Fplace%20rdfs%3Alabel%20%3Fl%20.%0A%20%20%3Fplace%20crm%3AP190_has_symbolic_content%20%3Fid%20%3B%0A%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20%3Fplace%20crm%3AP89_falls_within%2B%20tgn%3A7007520%20.%0A%20%20FILTER%28%3Ftype%20IN%20%28aat%3A300008347%29%29%0A%20%20FILTER%28LCASE%28STR%28%3Fl%29%29%20%3D%20%22atlanta%22%29%0A%7D%20LIMIT%205%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 19:03:45 GMT
+      X-Amzn-Requestid:
+      - f0d12b85-2bc1-b655-823e-99d470d1513c
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '236'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '630'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["id"]},"results":{"bindings":[{"id":{"datatype":"http://www.w3.org/2001/XMLSchema#integer","type":"literal","value":"2051159"}}]}}'
+  recorded_at: Tue, 08 Dec 2026 19:03:45 GMT
+recorded_with: VCR 6.4.1

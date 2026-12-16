@@ -1,0 +1,142 @@
+{
+  "id": "https://data.getty.edu/vocab/tgn/7013534",
+  "_label": "Canaveral, Cape",
+  "classified_as": [
+    {
+      "_label": "physical features",
+      "id": "http://vocab.getty.edu/aat/300387105",
+      "type": "Type"
+    },
+    {
+      "_label": "capes (landforms)",
+      "attributed_by": [
+        {
+          "assigned": [
+            {
+              "_label": "preferred place type",
+              "id": "http://vocab.getty.edu/aat/300460407",
+              "type": "Type"
+            }
+          ],
+          "assigned_property": "classified_as",
+          "type": "AttributeAssignment"
+        }
+      ],
+      "classified_as": [
+        {
+          "_label": "place types",
+          "id": "http://vocab.getty.edu/aat/300435109",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/aat/300008850",
+      "type": "Type"
+    }
+  ],
+  "defined_by": "POINT(-80.5333 28.45)",
+  "identified_by": [
+    {
+      "classified_as": [
+        {
+          "_label": "Getty Vocabularies Identifier",
+          "id": "http://vocab.getty.edu/aat/300404629",
+          "type": "Type"
+        }
+      ],
+      "content": 7013534,
+      "id": "http://vocab.getty.edu/tgn/7013534",
+      "type": "Identifier"
+    },
+    {
+      "attributed_by": {
+        "assigned": [
+          {
+            "_label": "preferred term",
+            "id": "http://vocab.getty.edu/aat/300404670",
+            "type": "Type"
+          }
+        ],
+        "assigned_property": "classified_as",
+        "id": "http://vocab.getty.edu/tgn/term/7013534#preferred-term-assignment",
+        "influenced_by": [
+          {
+            "_label": "Getty Vocabulary Program",
+            "content": "Getty Vocabulary Program",
+            "id": "http://vocab.getty.edu/contributor/10000000",
+            "type": "Group"
+          }
+        ],
+        "type": "AttributeAssignment"
+      },
+      "classified_as": [
+        {
+          "_label": "preferred term",
+          "id": "http://vocab.getty.edu/aat/300404670",
+          "type": "Type"
+        }
+      ],
+      "content": "Canaveral, Cape",
+      "id": "http://vocab.getty.edu/tgn/term/1010010819",
+      "type": "Name"
+    },
+    {
+      "content": "Cape Canaveral",
+      "id": "http://vocab.getty.edu/tgn/term/1001200566",
+      "type": "Name"
+    },
+    {
+      "content": "Cabo de Canaveral",
+      "id": "http://vocab.getty.edu/tgn/term/1010370456",
+      "type": "Name"
+    },
+    {
+      "content": "Cabo de las Corrientes",
+      "id": "http://vocab.getty.edu/tgn/term/1010370457",
+      "type": "Name"
+    },
+    {
+      "content": "Cape Caniaberal",
+      "id": "http://vocab.getty.edu/tgn/term/1010370458",
+      "type": "Name"
+    },
+    {
+      "content": "Cabo de Canareal",
+      "id": "http://vocab.getty.edu/tgn/term/1010370455",
+      "type": "Name"
+    },
+    {
+      "content": "Cabo Canaveral",
+      "id": "http://vocab.getty.edu/tgn/term/1010370454",
+      "type": "Name"
+    },
+    {
+      "content": "Cape of Currents",
+      "id": "http://vocab.getty.edu/tgn/term/1010370459",
+      "type": "Name"
+    },
+    {
+      "content": "Kennedy, Cape",
+      "id": "http://vocab.getty.edu/tgn/term/1010138719",
+      "type": "Name"
+    },
+    {
+      "content": "Cape Kennedy",
+      "id": "http://vocab.getty.edu/tgn/term/1010172535",
+      "type": "Name"
+    }
+  ],
+  "part_of": [
+    {
+      "_label": "Brevard",
+      "classified_as": [
+        {
+          "_label": "preferred parent",
+          "id": "http://vocab.getty.edu/aat/300449152",
+          "type": "Type"
+        }
+      ],
+      "id": "http://vocab.getty.edu/tgn/1002200",
+      "type": "Place"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "address_components": [
+        { "long_name": "Roxbury", "short_name": "Roxbury", "types": ["neighborhood", "political"] },
+        { "long_name": "Boston", "short_name": "Boston", "types": ["locality", "political"] },
+        { "long_name": "Suffolk County", "short_name": "Suffolk County", "types": ["administrative_area_level_2", "political"] },
+        { "long_name": "Massachusetts", "short_name": "MA", "types": ["administrative_area_level_1", "political"] },
+        { "long_name": "United States", "short_name": "US", "types": ["country", "political"] }
+      ],
+      "formatted_address": "Roxbury, Boston, MA, USA",
+      "geometry": {
+        "bounds": {
+          "northeast": { "lat": 42.3358, "lng": -71.0733 },
+          "southwest": { "lat": 42.3050, "lng": -71.1060 }
+        },
+        "location": { "lat": 42.3293, "lng": -71.0855 },
+        "location_type": "APPROXIMATE",
+        "viewport": {
+          "northeast": { "lat": 42.3358, "lng": -71.0733 },
+          "southwest": { "lat": 42.3050, "lng": -71.1060 }
+        }
+      },
+      "place_id": "test-place-roxbury",
+      "types": ["neighborhood", "political"]
+    }
+  ],
+  "status": "OK"
+}

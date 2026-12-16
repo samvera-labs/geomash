@@ -1,0 +1,81 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://api.geonames.org/search?country=US&lang=en&name_equals=Atlanta&q=Atlanta,%20Michigan,%20United%20States&style=FULL&username=<GEONAMES_USERNAME>
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      User-Agent:
+      - Typhoeus - https://github.com/typhoeus/typhoeus
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: '200'
+    headers:
+      Date:
+      - Mon, 14 Dec 2026 15:24:07 GMT
+      Server:
+      - Apache/2.4.6 (CentOS) mod_jk/1.2.46 OpenSSL/1.0.2k-fips
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Frame-Options:
+      - sameorigin
+      Cache-Control:
+      - no-cache
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/xml;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+        <geonames style="FULL">
+            <totalResultsCount>1</totalResultsCount>
+            <geoname>
+                <toponymName>Atlanta</toponymName>
+                <name>Atlanta</name>
+                <lat>45.00473</lat>
+                <lng>-84.14389</lng>
+                <geonameId>4984500</geonameId>
+                <countryCode>US</countryCode>
+                <countryName>United States</countryName>
+                <fcl>P</fcl>
+                <fcode>PPLA2</fcode>
+                <fclName>city, village,...</fclName>
+                <fcodeName>seat of a second-order administrative division</fcodeName>
+                <population>827</population>
+                <adminCode1 ISO3166-2="MI">MI</adminCode1>
+                <adminName1>Michigan</adminName1>
+                <asciiName>Atlanta</asciiName>
+                <alternateNames>Atlanta,Атланта</alternateNames>
+                <elevation>272</elevation>
+                <srtm3>268</srtm3>
+                <astergdem>267</astergdem>
+                <continentCode>NA</continentCode>
+                <adminCode2>119</adminCode2>
+                <adminName2>Montmorency</adminName2>
+                <adminCode3>10660</adminCode3>
+                <adminName3>Briley Township</adminName3>
+                <alternateName lang="link">https://en.wikipedia.org/wiki/Atlanta%2C_Michigan</alternateName>
+                <alternateName lang="post">49709</alternateName>
+                <alternateName lang="ru">Атланта</alternateName>
+                <alternateName lang="unlc">USQJA</alternateName>
+                <alternateName lang="wkdt">Q2316365</alternateName>
+                <timezone dstOffset="-4.0" gmtOffset="-5.0">America/Detroit</timezone>
+                <bbox>
+                    <west>-84.18404</west>
+                    <north>45.01697</north>
+                    <east>-84.11884</east>
+                    <south>44.9886</south>
+                    <accuracyLevel>10</accuracyLevel>
+                </bbox>
+                <score>50.96241760253906</score>
+            </geoname>
+        </geonames>
+  recorded_at: Mon, 14 Dec 2026 15:24:07 GMT
+recorded_with: VCR 6.4.1

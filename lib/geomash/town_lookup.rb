@@ -2,20 +2,19 @@
 
 module Geomash
   class TownLookup
-    #Only returns one result for now...
-    #Need to avoid cases like "Boston" and "East Boston"
+    # Returns the TGN id (a String) of the town named in +string+ for the given
+    # state, or nil when the state is unknown, the string is blank or no town
+    # matches. When several towns match, the longest name wins, so "East Boston"
+    # is preferred over "Boston". Only one result is returned.
     def self.state_town_lookup(state_key, string)
-      return_tgn_id = nil
-      matched_terms_count = 0
-      matching_towns = Geomash::Constants::STATE_TOWN_TGN_IDS[state_key.to_sym].select { |hash| string.include?(hash[:location_name]) }
-      matching_towns.each do |matching_town|
-        if matching_town[:location_name].split(' ').length > matched_terms_count
-          return_tgn_id = matching_town[:tgn_id]
-          matched_terms_count = matching_town[:location_name].split(' ').length
-        end
-      end
+      return nil if state_key.blank? || string.blank?
 
-      return_tgn_id
+      towns = Geomash::Constants::STATE_TOWN_TGN_IDS[state_key.to_sym]
+      return nil unless towns
+
+      towns.select { |town| string.include?(town[:location_name]) }
+           .max_by { |town| town[:location_name].length }
+           &.fetch(:tgn_id)
     end
   end
 end

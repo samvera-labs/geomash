@@ -20,6 +20,14 @@ pickle-email-*.html
 # Specific configuration files #
 ################################
 geomash.yml
+!test/internal/config/geomash.yml
+
+# Secrets and key material #
+############################
+.env
+.env.*
+*.key
+*.pem
 
 # Generated gems #
 ################################
@@ -48,8 +56,10 @@ Icon?
 ehthumbs.db
 .idea # Rubymine config files
 /.idea/*
+/gemfiles/*.gemfile.lock
 .ruby-version
 Gemfile.lock
+*.bak
 
 # Directories to ignore #
 #########################
@@ -62,6 +72,12 @@ Gemfile.lock
 /*jetty*
 /test/dummy/log/*
 /pkg/*
+
+# Local AI tooling workspaces (docs/agents is committable but must never #
+# contain credentials)                                                        #
+/.claude/
+/.superpowers/
+/superpowers/
 
 # Ignore edited Linux files #
 #############################

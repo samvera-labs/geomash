@@ -1,0 +1,441 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/8728596
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:20:33 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '3267'
+      Last-Modified:
+      - '2026-11-09T01:10:45'
+      Etag:
+      - '"7e23593d7b46b6f89710996cf9953947c536f9532f6df3519e2798a1d659bcb4"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/8728596>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/8728596>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/8728596>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/8728596?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '7'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Eastern
+        District","classified_as":[{"_label":"district","attributed_by":[{"assigned":[{"_label":"preferred
+        place types","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300000705","type":"Type"},{"_label":"first
+        level subdivision","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387064","type":"Type"}],"defined_by":"POINT(170.65
+        14.26667)","id":"https://data.getty.edu/vocab/tgn/8728596","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":8728596,"id":"http://vocab.getty.edu/tgn/8728596","type":"Identifier"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/8728596#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/tgn/10000000","type":"Group"}],"type":"AttributeAssignment"},"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Eastern
+        District","id":"http://vocab.getty.edu/tgn/term/1005802776","type":"Name"}],"part_of":[{"classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"content":"American
+        Samoa","id":"http://vocab.getty.edu/tgn/7005667","type":"Place"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:20:33 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/7005667
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:20:54 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '132183'
+      Last-Modified:
+      - '2026-12-02T03:53:52'
+      Etag:
+      - '"68e4d50dbc71d5805cfdece69494240b0e6504aaa13eb996958c6b1f36e6df8a"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/7005667>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/7005667>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/7005667>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/7005667?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '9218'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"American
+        Samoa","attributed_by":[{"assigned":[{"_label":"Pago Pago","id":"http://vocab.getty.edu/tgn/7005921","type":"Place"}],"assigned_property":"gvp:tgn3202_capital_is","type":"AttributeAssignment"}],"classified_as":[{"_label":"administrative
+        entities","id":"http://vocab.getty.edu/aat/300261086","type":"Type"},{"_label":"territories","classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300135982","type":"Type"},{"_label":"island
+        groups","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300386853","type":"Type"},{"_label":"primary
+        political entities","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387054","type":"Type"},{"_label":"dependent
+        states","attributed_by":[{"assigned":[{"_label":"preferred place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387176","type":"Type"}],"defined_by":"POINT(-170.5
+        -14.3167)","id":"https://data.getty.edu/vocab/tgn/7005667","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":7005667,"id":"http://vocab.getty.edu/tgn/7005667","type":"Identifier"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7005667#preferred-term-assignment","influenced_by":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Type"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"American
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1010000319-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7005667#preferred-term-assignment","influenced_by":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Type"}],"type":"AttributeAssignment"},"content":"Samoa
+        américaines","id":"http://vocab.getty.edu/tgn/term/1010329745-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"American
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1008720690","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7005667#preferred-term-assignment","influenced_by":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Type"}],"type":"AttributeAssignment"},"content":"Samoa
+        Americana","id":"http://vocab.getty.edu/tgn/term/1010329744-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7005667#preferred-term-assignment","influenced_by":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Type"}],"type":"AttributeAssignment"},"content":"Amerikaans
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1010138103-nl","language":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7005667#preferred-term-assignment","influenced_by":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Type"}],"type":"AttributeAssignment"},"content":"Amerikanisch-Samoa","id":"http://vocab.getty.edu/tgn/term/1010329742-de","language":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7005667#preferred-term-assignment","influenced_by":[{"_label":"Samoan","id":"http://vocab.getty.edu/aat/300389198","type":"Type"}],"type":"AttributeAssignment"},"content":"Amerika
+        Sāmoa","id":"http://vocab.getty.edu/tgn/term/1010329741-sm","language":[{"_label":"Samoan","id":"http://vocab.getty.edu/aat/300389198","type":"Language"}],"type":"Name"},{"content":"Amerikansk
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802688-nb","language":[{"_label":"Norwegian
+        (Bokmål)","id":"http://vocab.getty.edu/aat/300391418","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Amerika","id":"http://vocab.getty.edu/tgn/term/1005802727-id","language":[{"_label":"Indonesian","id":"http://vocab.getty.edu/aat/300388460","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/7005667#preferred-term-assignment","influenced_by":[{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"American
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1008720691-ms","language":[{"_label":"Malay
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443701","type":"Language"}],"type":"Name"},{"content":"美属萨摩亚","id":"http://vocab.getty.edu/tgn/term/1005802708-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Americana","id":"http://vocab.getty.edu/tgn/term/1008720696-ca","language":[{"_label":"Catalan","id":"http://vocab.getty.edu/aat/300388072","type":"Language"}],"type":"Name"},{"content":"Ameerika
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802691-et","language":[{"_label":"Estonian","id":"http://vocab.getty.edu/aat/300388283","type":"Language"}],"type":"Name"},{"content":"Sāmoa
+        Amelika","id":"http://vocab.getty.edu/tgn/term/1001214426-sm","language":[{"_label":"Samoan","id":"http://vocab.getty.edu/aat/300389198","type":"Language"}],"type":"Name"},{"content":"AQ","id":"http://vocab.getty.edu/tgn/term/1005698336","type":"Name"},{"content":"AS","id":"http://vocab.getty.edu/tgn/term/1011156374","type":"Name"},{"content":"ساموا
+        الأمريكية","id":"http://vocab.getty.edu/tgn/term/1005802722-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"ISO016","id":"http://vocab.getty.edu/tgn/term/1011156375","type":"Name"},{"content":"Territory
+        of American Samoa","id":"http://vocab.getty.edu/tgn/term/1001187600-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Samoa
+        ye Amelika","id":"http://vocab.getty.edu/tgn/term/1005802738-nd","language":[{"_label":"North
+        Ndebele","id":"http://vocab.getty.edu/aat/300443703","type":"Language"}],"type":"Name"},{"content":"ساموای
+        امریکا","id":"http://vocab.getty.edu/tgn/term/1005802752-fa","language":[{"_label":"Persian-Farsi","id":"http://vocab.getty.edu/aat/300389087","type":"Language"}],"type":"Name"},{"content":"Đảo
+        Somoa thuộc Mỹ","id":"http://vocab.getty.edu/tgn/term/1005802681-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"},{"content":"Амерыканскае
+        Самоа","id":"http://vocab.getty.edu/tgn/term/1005802745-be","language":[{"_label":"Belarusian","id":"http://vocab.getty.edu/aat/300387967","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Americanaidd","id":"http://vocab.getty.edu/tgn/term/1005802712-cy","language":[{"_label":"Welsh","id":"http://vocab.getty.edu/aat/300389555","type":"Language"}],"type":"Name"},{"content":"Samoa
+        ye Amerika","id":"http://vocab.getty.edu/tgn/term/1005802713-sn","language":[{"_label":"Shona","id":"http://vocab.getty.edu/aat/300443735","type":"Language"}],"type":"Name"},{"content":"የአሜሪካ
+        ሳሞአ","id":"http://vocab.getty.edu/tgn/term/1005802687-am","language":[{"_label":"Amharic","id":"http://vocab.getty.edu/aat/300387824","type":"Language"}],"type":"Name"},{"content":"아메리칸
+        사모아","id":"http://vocab.getty.edu/tgn/term/1005802729-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Американське
+        Самоа","id":"http://vocab.getty.edu/tgn/term/1005802711-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"Amerikai
+        Szamoa","id":"http://vocab.getty.edu/tgn/term/1005802705-hu","language":[{"_label":"Magyar
+        (Hungarian)","id":"http://vocab.getty.edu/aat/300388770","type":"Language"}],"type":"Name"},{"content":"امریکی
+        ساموآ","id":"http://vocab.getty.edu/tgn/term/1005802683-ur","language":[{"_label":"Urdu","id":"http://vocab.getty.edu/aat/300389502","type":"Language"}],"type":"Name"},{"content":"Amerísku
+        Samóaeyjar","id":"http://vocab.getty.edu/tgn/term/1005802721-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"content":"Американское
+        Самоа","id":"http://vocab.getty.edu/tgn/term/1005802741-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"classified_as":[{"_label":"historical
+        terms","id":"http://vocab.getty.edu/aat/300449151","type":"Type"}],"content":"Eastern
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1010181629","type":"Name"},{"content":"અમેરીકન
+        સમોઆ","id":"http://vocab.getty.edu/tgn/term/1005802766-gu","language":[{"_label":"Gujarati","id":"http://vocab.getty.edu/aat/300388371","type":"Language"}],"type":"Name"},{"content":"Samowa
+        amerikani","id":"http://vocab.getty.edu/tgn/term/1005802748-bm","language":[{"_label":"Bambara","id":"http://vocab.getty.edu/aat/300387937","type":"Language"}],"type":"Name"},{"content":"Америчка
+        Самоа","id":"http://vocab.getty.edu/tgn/term/1005802768-sr","language":[{"_label":"Serbian","id":"http://vocab.getty.edu/aat/300389247","type":"Language"}],"type":"Name"},{"content":"Samoa
+        ya Marekani","id":"http://vocab.getty.edu/tgn/term/1008720703-sw","language":[{"_label":"Swahili
+        (macrolanguage)","id":"http://vocab.getty.edu/aat/300443741","type":"Language"}],"type":"Name"},{"content":"Amerikaans
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1008720692-af","language":[{"_label":"Afrikaans","id":"http://vocab.getty.edu/aat/300387782","type":"Language"}],"type":"Name"},{"content":"סמואה
+        האמריקנית","id":"http://vocab.getty.edu/tgn/term/1005802765-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"Amerikaansch-Samoa","id":"http://vocab.getty.edu/tgn/term/1005802675-nds","language":[{"_label":"Low
+        German","id":"http://vocab.getty.edu/aat/300388737","type":"Language"}],"type":"Name"},{"content":"የአሜሪካ
+        ሳሞአ","id":"http://vocab.getty.edu/tgn/term/1008720697-ti","language":[{"_label":"Tigrinya","id":"http://vocab.getty.edu/aat/300389414","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Americane","id":"http://vocab.getty.edu/tgn/term/1005802685-it","language":[{"_label":"Italian","id":"http://vocab.getty.edu/aat/300388474","type":"Language"}],"type":"Name"},{"content":"ساموای
+        ئەمەریکایی","id":"http://vocab.getty.edu/tgn/term/1005802706-ku","language":[{"_label":"Kurdish","id":"http://vocab.getty.edu/aat/300388656","type":"Language"}],"type":"Name"},{"content":"Bandaríska
+        Samóa","id":"http://vocab.getty.edu/tgn/term/1005802678-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"content":"Samòa
+        americana","id":"http://vocab.getty.edu/tgn/term/1005802739","type":"Name"},{"content":"Samoa","id":"http://vocab.getty.edu/tgn/term/1010329743-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"อเมริกันซามัว","id":"http://vocab.getty.edu/tgn/term/1005802714-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"content":"i-American
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802728-zu","language":[{"_label":"Zulu","id":"http://vocab.getty.edu/aat/300389637","type":"Language"}],"type":"Name"},{"content":"Американска
+        Самоа","id":"http://vocab.getty.edu/tgn/term/1005802718-mk","language":[{"_label":"Macedonian","id":"http://vocab.getty.edu/aat/300388760","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Americana","id":"http://vocab.getty.edu/tgn/term/1008720695-rm","language":[{"_label":"Romansch","id":"http://vocab.getty.edu/aat/300389162","type":"Language"}],"type":"Name"},{"content":"Američka
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1008720700-bs","language":[{"_label":"Bosnian","id":"http://vocab.getty.edu/aat/300388023","type":"Language"}],"type":"Name"},{"content":"अमेरिकी
+        समोआ","id":"http://vocab.getty.edu/tgn/term/1005802720-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"Samoa
+        wa Ameriki","id":"http://vocab.getty.edu/tgn/term/1005802742-lu","language":[{"_label":"Luba-Katanga","id":"http://vocab.getty.edu/aat/300443690","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Americana","id":"http://vocab.getty.edu/tgn/term/1008720694-pt","language":[{"_label":"Portuguese","id":"http://vocab.getty.edu/aat/300389115","type":"Language"}],"type":"Name"},{"content":"Amerikansk
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1008720702-nn","language":[{"_label":"Norwegian
+        (Nynorsk)","id":"http://vocab.getty.edu/aat/300388992","type":"Language"}],"type":"Name"},{"content":"Американско
+        Самоа","id":"http://vocab.getty.edu/tgn/term/1005802717-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"Samowa
+        Amerik","id":"http://vocab.getty.edu/tgn/term/1005802710-ff","language":[{"_label":"Fulah","id":"http://vocab.getty.edu/aat/300443647","type":"Language"}],"type":"Name"},{"content":"ඇමරිකානු
+        සැමෝවාව","id":"http://vocab.getty.edu/tgn/term/1005802725-si","language":[{"_label":"Sinhala","id":"http://vocab.getty.edu/aat/300389279","type":"Language"}],"type":"Name"},{"content":"अमेरिकन
+        सामोआ","id":"http://vocab.getty.edu/tgn/term/1005802693-mr","language":[{"_label":"Marathi","id":"http://vocab.getty.edu/aat/300388821","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Americana","id":"http://vocab.getty.edu/tgn/term/1008720693-gl","language":[{"_label":"Galician","id":"http://vocab.getty.edu/aat/300388327","type":"Language"}],"type":"Name"},{"content":"Amerikan
+        Samoası","id":"http://vocab.getty.edu/tgn/term/1005802682-tr","language":[{"_label":"Turkish","id":"http://vocab.getty.edu/aat/300389470","type":"Language"}],"type":"Name"},{"content":"Amerika
+        Samoa nutome","id":"http://vocab.getty.edu/tgn/term/1005802719-ee","language":[{"_label":"Ewe","id":"http://vocab.getty.edu/aat/300388287","type":"Language"}],"type":"Name"},{"content":"အမေရိကန်
+        စမိုအ","id":"http://vocab.getty.edu/tgn/term/1005802684-my","language":[{"_label":"Burmese","id":"http://vocab.getty.edu/aat/300388042","type":"Language"}],"type":"Name"},{"content":"Amerikos
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802715-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"Samoa
+        ya Ameriki","id":"http://vocab.getty.edu/tgn/term/1005802737-ln","language":[{"_label":"Lingala","id":"http://vocab.getty.edu/aat/300388719","type":"Language"}],"type":"Name"},{"content":"미국령
+        사모아","id":"http://vocab.getty.edu/tgn/term/1005802677-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Αμερικανική
+        Σαμόα","id":"http://vocab.getty.edu/tgn/term/1005802700-el","language":[{"_label":"Greek","id":"http://vocab.getty.edu/aat/300388361","type":"Language"}],"type":"Name"},{"content":"Ameriška
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802709-sl","language":[{"_label":"Slovene","id":"http://vocab.getty.edu/aat/300389291","type":"Language"}],"type":"Name"},{"content":"Amerihká
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802755","type":"Name"},{"content":"அமெரிக்க
+        சமோவா","id":"http://vocab.getty.edu/tgn/term/1005802695-ta","language":[{"_label":"Tamil","id":"http://vocab.getty.edu/aat/300389365","type":"Language"}],"type":"Name"},{"content":"Amerikan
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802740-fi","language":[{"_label":"Finnish","id":"http://vocab.getty.edu/aat/300388299","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Americană","id":"http://vocab.getty.edu/tgn/term/1005802699-ro","language":[{"_label":"Romanian","id":"http://vocab.getty.edu/aat/300389157","type":"Language"}],"type":"Name"},{"content":"Amerikar
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802707-eu","language":[{"_label":"Basque","id":"http://vocab.getty.edu/aat/300387955","type":"Language"}],"type":"Name"},{"content":"Americká
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1008720699-sk","language":[{"_label":"Slovak","id":"http://vocab.getty.edu/aat/300389290","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Amerykańskie","id":"http://vocab.getty.edu/tgn/term/1005802757-pl","language":[{"_label":"Polish","id":"http://vocab.getty.edu/aat/300389109","type":"Language"}],"type":"Name"},{"content":"Samowa
+        omumerika","id":"http://vocab.getty.edu/tgn/term/1005802759-lg","language":[{"_label":"Ganda","id":"http://vocab.getty.edu/aat/300388333","type":"Language"}],"type":"Name"},{"content":"Samöa
+        tî Amerîka","id":"http://vocab.getty.edu/tgn/term/1005802763-sg","language":[{"_label":"Sangho","id":"http://vocab.getty.edu/aat/300389203","type":"Language"}],"type":"Name"},{"content":"Sámóánì
+        ti Orílẹ́ède Àméríkà","id":"http://vocab.getty.edu/tgn/term/1005802744-yo","language":[{"_label":"Yoruba","id":"http://vocab.getty.edu/aat/300389608","type":"Language"}],"type":"Name"},{"content":"米領サモア","id":"http://vocab.getty.edu/tgn/term/1005802724-ja","language":[{"_label":"Japanese","id":"http://vocab.getty.edu/aat/300388486","type":"Language"}],"type":"Name"},{"content":"అమెరికన్
+        సమోవా","id":"http://vocab.getty.edu/tgn/term/1005802761-te","language":[{"_label":"Telugu","id":"http://vocab.getty.edu/aat/300389389","type":"Language"}],"type":"Name"},{"content":"Amerikanska
+        Sámoa","id":"http://vocab.getty.edu/tgn/term/1005802770-fo","language":[{"_label":"Faroese","id":"http://vocab.getty.edu/aat/300388293","type":"Language"}],"type":"Name"},{"content":"Samoa
+        american","id":"http://vocab.getty.edu/tgn/term/1005802767-ia","language":[{"_label":"Interlingua
+        (International Auxiliary Language Association)","id":"http://vocab.getty.edu/aat/300443816","type":"Language"}],"type":"Name"},{"content":"Americká
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802690-cs","language":[{"_label":"Czech","id":"http://vocab.getty.edu/aat/300388191","type":"Language"}],"type":"Name"},{"content":"Samowa
+        nyamerika","id":"http://vocab.getty.edu/tgn/term/1005802692-rn","language":[{"_label":"Rundi","id":"http://vocab.getty.edu/aat/300389166","type":"Language"}],"type":"Name"},{"content":"Amerikanska
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802723-sv","language":[{"_label":"Swedish","id":"http://vocab.getty.edu/aat/300389336","type":"Language"}],"type":"Name"},{"content":"Haʻamoa
+        ʻAmelika","id":"http://vocab.getty.edu/tgn/term/1005802756-to","language":[{"_label":"Tonga
+        (Tonga Islands)","id":"http://vocab.getty.edu/aat/300443748","type":"Language"}],"type":"Name"},{"content":"Amerikansk
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1008720701-da","language":[{"_label":"Danish","id":"http://vocab.getty.edu/aat/300388204","type":"Language"}],"type":"Name"},{"content":"അമേരിക്കന്‍
+        സാമോവ","id":"http://vocab.getty.edu/tgn/term/1005802733-ml","language":[{"_label":"Malayalam","id":"http://vocab.getty.edu/aat/300388787","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Amerikan","id":"http://vocab.getty.edu/tgn/term/1005802701-br","language":[{"_label":"Breton","id":"http://vocab.getty.edu/aat/300388025","type":"Language"}],"type":"Name"},{"content":"Amerika
+        Samoası","id":"http://vocab.getty.edu/tgn/term/1005802747-az","language":[{"_label":"Azerbaijani","id":"http://vocab.getty.edu/aat/300387903","type":"Language"}],"type":"Name"},{"content":"Samoa
+        amerikanina","id":"http://vocab.getty.edu/tgn/term/1005802689-mg","language":[{"_label":"Malagasy","id":"http://vocab.getty.edu/aat/300388783","type":"Language"}],"type":"Name"},{"content":"ଆମେରିକାନ୍
+        ସାମୋଆ","id":"http://vocab.getty.edu/tgn/term/1005802751-or","language":[{"_label":"Odia","id":"http://vocab.getty.edu/aat/300389030","type":"Language"}],"type":"Name"},{"content":"Samoa
+        Amerikana","id":"http://vocab.getty.edu/tgn/term/1005802686-mt","language":[{"_label":"Maltese","id":"http://vocab.getty.edu/aat/300388796","type":"Language"}],"type":"Name"},{"content":"ಅಮೇರಿಕನ್
+        ಸಮೋವಾ","id":"http://vocab.getty.edu/tgn/term/1005802716-kn","language":[{"_label":"Kannada","id":"http://vocab.getty.edu/aat/300388538","type":"Language"}],"type":"Name"},{"content":"Amerikāņu
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802734-lv","language":[{"_label":"Latvian","id":"http://vocab.getty.edu/aat/300388696","type":"Language"}],"type":"Name"},{"content":"Samó
+        Meiriceánach","id":"http://vocab.getty.edu/tgn/term/1005802754-ga","language":[{"_label":"Irish","id":"http://vocab.getty.edu/aat/300388467","type":"Language"}],"type":"Name"},{"content":"Samowa
+        Ameerika","id":"http://vocab.getty.edu/tgn/term/1005802760-so","language":[{"_label":"Somali","id":"http://vocab.getty.edu/aat/300389295","type":"Language"}],"type":"Name"},{"content":"ASM","id":"http://vocab.getty.edu/tgn/term/1010181630","type":"Name"},{"content":"Amerika
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802680","type":"Name"},{"content":"Samoa
+        ya Marekani","id":"http://vocab.getty.edu/tgn/term/1005802750-ki","language":[{"_label":"Kikuyu","id":"http://vocab.getty.edu/aat/300443672","type":"Language"}],"type":"Name"},{"content":"Američka
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802696-hr","language":[{"_label":"Croatian","id":"http://vocab.getty.edu/aat/300388185","type":"Language"}],"type":"Name"},{"content":"ამერიკული
+        სამოა","id":"http://vocab.getty.edu/tgn/term/1005802758-ka","language":[{"_label":"Georgian","id":"http://vocab.getty.edu/aat/300388343","type":"Language"}],"type":"Name"},{"content":"আমেরিকান
+        সামোয়া","id":"http://vocab.getty.edu/tgn/term/1005802704-bn","language":[{"_label":"Bengali","id":"http://vocab.getty.edu/aat/300387971","type":"Language"}],"type":"Name"},{"content":"अमेरिकी
+        समोआ","id":"http://vocab.getty.edu/tgn/term/1008720698-ne","language":[{"_label":"Nepali","id":"http://vocab.getty.edu/aat/300443704","type":"Language"}],"type":"Name"},{"content":"Samowa
+        Ta Amurka","id":"http://vocab.getty.edu/tgn/term/1005802736-ha","language":[{"_label":"Hausa","id":"http://vocab.getty.edu/aat/300388399","type":"Language"}],"type":"Name"},{"content":"Amɛrika
+        Samoa","id":"http://vocab.getty.edu/tgn/term/1005802697-ak","language":[{"_label":"Akan","id":"http://vocab.getty.edu/aat/300387794","type":"Language"}],"type":"Name"}],"part_of":[{"_label":"Oceania","classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/1000006","type":"Place"},{"_label":"United
+        States","id":"http://vocab.getty.edu/tgn/7012149","type":"Place"},{"_label":"Samoa
+        Islands","id":"http://vocab.getty.edu/tgn/7005670","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Comprises
+        eastern Samoa Islands; aboriginal inhabitants are Polynesians closely related
+        to peoples of Hawaii, Tahiti, Tonga, and New Zealand; was ruled by native
+        chiefs until claim to islands was disputed by Britain, Germany and the United
+        States in the 19th century; languages are English and Samoan (Malayo-Polynesian).","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:20:55 GMT
+- request:
+    method: get
+    uri: https://data.getty.edu/vocab/tgn/1000006
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/ld+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:21:12 GMT
+      Content-Type:
+      - application/ld+json;charset=UTF-8
+      Content-Length:
+      - '61928'
+      Last-Modified:
+      - '2026-12-02T03:46:53'
+      Etag:
+      - '"02bd4694eb375ee8c3cc4cc066968ab3f2800207ae60309db476a63b25c6a10d"'
+      Link:
+      - <https://data.getty.edu/vocab/-tm-/tgn/1000006>; rel="timemap"; type="application/link-format"
+        , <https://data.getty.edu/vocab/-tm-/tgn/1000006>; rel="timemap"; type="application/json"
+        , <https://data.getty.edu/vocab/tgn/1000006>; rel="original timegate" , <https://data.getty.edu/vocab/tgn/1000006?_mediatype=application/ld%2Bjson>;rel="canonical";type="application/ld+json"
+      Vary:
+      - accept-datetime, Accept-Encoding
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '11157'
+    body:
+      encoding: UTF-8
+      string: '{"@context":["https://linked.art/ns/v1/linked-art.json",{"gvp":"http://vocab.getty.edu/ontology#"}],"_label":"Oceania","attributed_by":[{"assigned":[{"_label":"South
+        Sea Islands","id":"http://vocab.getty.edu/tgn/7029386","type":"Place"}],"assigned_property":"gvp:tgn3001_distinguished_from","timespan":{"begin_of_the_begin":"1500-01-01T00:00:00","end_of_the_end":"9999-12-31T23:59:59","identified_by":[{"content":"in
+        some classification systems, \"Oceania\" is considered a synonym for South
+        Sea Islands","type":"Name"}],"type":"TimeSpan"},"type":"AttributeAssignment"},{"assigned":[{"_label":"Pacific
+        Islands","id":"http://vocab.getty.edu/tgn/4000123","type":"Place"}],"assigned_property":"gvp:tgn3001_distinguished_from","timespan":{"begin_of_the_begin":"1500-01-01T00:00:00","end_of_the_end":"9999-12-31T23:59:59","identified_by":[{"content":"in
+        some classification schemes, Oceania is a synonym for Pacific Islands","type":"Name"}],"type":"TimeSpan"},"type":"AttributeAssignment"}],"classified_as":[{"_label":"physical
+        features","id":"http://vocab.getty.edu/aat/300387105","type":"Type"},{"_label":"continents","classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300128176","type":"Type"},{"_label":"general
+        regions","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387346","type":"Type"},{"_label":"areas
+        (geography)","classified_as":[{"_label":"place types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300387575","type":"Type"},{"_label":"continents","attributed_by":[{"assigned":[{"_label":"preferred
+        place type","id":"http://vocab.getty.edu/aat/300460407","type":"Type"}],"assigned_property":"classified_as","type":"AttributeAssignment"}],"classified_as":[{"_label":"place
+        types","id":"http://vocab.getty.edu/aat/300435109","type":"Type"}],"id":"http://vocab.getty.edu/aat/300128176","type":"Type"}],"defined_by":"POINT(139.367118
+        -18.510219)","id":"https://data.getty.edu/vocab/tgn/1000006","identified_by":[{"classified_as":[{"_label":"Getty
+        Vocabularies Identifier","id":"http://vocab.getty.edu/aat/300404629","type":"Type"}],"content":1000006,"id":"http://vocab.getty.edu/tgn/1000006","type":"Identifier"},{"classified_as":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"content":"Oceania","id":"http://vocab.getty.edu/tgn/term/1008599630","type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000006#preferred-term-assignment","influenced_by":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Type"},{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Oceania","id":"http://vocab.getty.edu/tgn/term/1010000006-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000006#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Oceania","id":"http://vocab.getty.edu/tgn/term/1008599634-pt","language":[{"_label":"Portuguese","id":"http://vocab.getty.edu/aat/300389115","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000006#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Oceania","id":"http://vocab.getty.edu/tgn/term/1008599633-pl","language":[{"_label":"Polish","id":"http://vocab.getty.edu/aat/300389109","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000006#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Oceania","id":"http://vocab.getty.edu/tgn/term/1008599636-id","language":[{"_label":"Indonesian","id":"http://vocab.getty.edu/aat/300388460","type":"Language"}],"type":"Name"},{"content":"Oseania","id":"http://vocab.getty.edu/tgn/term/1008599639-no","language":[{"_label":"Norwegian","id":"http://vocab.getty.edu/aat/300443706","type":"Language"}],"type":"Name"},{"content":"오세아니아","id":"http://vocab.getty.edu/tgn/term/1005806435-ko","language":[{"_label":"Korean","id":"http://vocab.getty.edu/aat/300388633","type":"Language"}],"type":"Name"},{"content":"Oceanic","id":"http://vocab.getty.edu/tgn/term/1002193160-en","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"Name"},{"content":"Oseania","id":"http://vocab.getty.edu/tgn/term/1008599640","type":"Name"},{"content":"Eyjaálfa","id":"http://vocab.getty.edu/tgn/term/1005806417-is","language":[{"_label":"Icelandic","id":"http://vocab.getty.edu/aat/300388449","type":"Language"}],"type":"Name"},{"content":"Okeanija","id":"http://vocab.getty.edu/tgn/term/1005806402-lt","language":[{"_label":"Lithuanian","id":"http://vocab.getty.edu/aat/300388723","type":"Language"}],"type":"Name"},{"content":"Oceanica","id":"http://vocab.getty.edu/tgn/term/1010326533","type":"Name"},{"content":"Ωκεανία","id":"http://vocab.getty.edu/tgn/term/1005806404-el","language":[{"_label":"Greek","id":"http://vocab.getty.edu/aat/300388361","type":"Language"}],"type":"Name"},{"content":"Oceanië","id":"http://vocab.getty.edu/tgn/term/1005806418-nl","language":[{"_label":"Dutch","id":"http://vocab.getty.edu/aat/300388256","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000006#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Oceania","id":"http://vocab.getty.edu/tgn/term/1008599632-it","language":[{"_label":"Italian","id":"http://vocab.getty.edu/aat/300388474","type":"Language"}],"type":"Name"},{"content":"Okeaania","id":"http://vocab.getty.edu/tgn/term/1005806437-et","language":[{"_label":"Estonian","id":"http://vocab.getty.edu/aat/300388283","type":"Language"}],"type":"Name"},{"content":"ओशीनिया","id":"http://vocab.getty.edu/tgn/term/1005806414-hi","language":[{"_label":"Hindi","id":"http://vocab.getty.edu/aat/300388412","type":"Language"}],"type":"Name"},{"content":"Óceánia","id":"http://vocab.getty.edu/tgn/term/1005806420-hu","language":[{"_label":"Magyar
+        (Hungarian)","id":"http://vocab.getty.edu/aat/300388770","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000006#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Oceania","id":"http://vocab.getty.edu/tgn/term/1008599631-cy","language":[{"_label":"Welsh","id":"http://vocab.getty.edu/aat/300389555","type":"Language"}],"type":"Name"},{"content":"Oceanio","id":"http://vocab.getty.edu/tgn/term/1005806410-eo","language":[{"_label":"Esperanto","id":"http://vocab.getty.edu/aat/300388282","type":"Language"}],"type":"Name"},{"attributed_by":{"assigned":[{"_label":"preferred
+        term","id":"http://vocab.getty.edu/aat/300404670","type":"Type"}],"assigned_property":"classified_as","id":"http://vocab.getty.edu/tgn/term/1000006#preferred-term-assignment","influenced_by":[{"_label":"Israel
+        Museum, Jerusalem (Jerusalem, Israel)","content":"Israel Museum, Jerusalem
+        (Jerusalem, Israel)","id":"http://vocab.getty.edu/contributor/10000298","type":"Group"},{"_label":"Getty
+        Vocabulary Program","content":"Getty Vocabulary Program","id":"http://vocab.getty.edu/contributor/10000000","type":"Group"}],"type":"AttributeAssignment"},"content":"Oceania","id":"http://vocab.getty.edu/tgn/term/1008599635-ca","language":[{"_label":"Catalan","id":"http://vocab.getty.edu/aat/300388072","type":"Language"}],"type":"Name"},{"content":"Oceánia","id":"http://vocab.getty.edu/tgn/term/1005806439-sk","language":[{"_label":"Slovak","id":"http://vocab.getty.edu/aat/300389290","type":"Language"}],"type":"Name"},{"content":"Oceanía","id":"http://vocab.getty.edu/tgn/term/1005806434-es","language":[{"_label":"Spanish","id":"http://vocab.getty.edu/aat/300389311","type":"Language"}],"type":"Name"},{"content":"Oseania","id":"http://vocab.getty.edu/tgn/term/1005806411-nb","language":[{"_label":"Norwegian
+        (Bokmål)","id":"http://vocab.getty.edu/aat/300391418","type":"Language"}],"type":"Name"},{"content":"Océanie","id":"http://vocab.getty.edu/tgn/term/1001175191-fr","language":[{"_label":"French","id":"http://vocab.getty.edu/aat/300388306","type":"Language"}],"type":"Name"},{"content":"أوقيانوسيا","id":"http://vocab.getty.edu/tgn/term/1005806412-ar","language":[{"_label":"Arabic","id":"http://vocab.getty.edu/aat/300387843","type":"Language"}],"type":"Name"},{"content":"Okeānija","id":"http://vocab.getty.edu/tgn/term/1005806423-lv","language":[{"_label":"Latvian","id":"http://vocab.getty.edu/aat/300388696","type":"Language"}],"type":"Name"},{"content":"Oceánie","id":"http://vocab.getty.edu/tgn/term/1005806408-cs","language":[{"_label":"Czech","id":"http://vocab.getty.edu/aat/300388191","type":"Language"}],"type":"Name"},{"content":"大洋洲","id":"http://vocab.getty.edu/tgn/term/1005806413-zh","language":[{"_label":"Chinese","id":"http://vocab.getty.edu/aat/300388113","type":"Language"}],"type":"Name"},{"content":"אוקיאניה","id":"http://vocab.getty.edu/tgn/term/1005694730-he","language":[{"_label":"Hebrew","id":"http://vocab.getty.edu/aat/300388401","type":"Language"}],"type":"Name"},{"content":"Oceanien","id":"http://vocab.getty.edu/tgn/term/1008599637-sv","language":[{"_label":"Swedish","id":"http://vocab.getty.edu/aat/300389336","type":"Language"}],"type":"Name"},{"content":"Oceanien","id":"http://vocab.getty.edu/tgn/term/1005806428-da","language":[{"_label":"Danish","id":"http://vocab.getty.edu/aat/300388204","type":"Language"}],"type":"Name"},{"content":"an
+        Aigéine","id":"http://vocab.getty.edu/tgn/term/1005806419-ga","language":[{"_label":"Irish","id":"http://vocab.getty.edu/aat/300388467","type":"Language"}],"type":"Name"},{"content":"Океания","id":"http://vocab.getty.edu/tgn/term/1005806406-bg","language":[{"_label":"Bulgarian","id":"http://vocab.getty.edu/aat/300388034","type":"Language"}],"type":"Name"},{"content":"Океания","id":"http://vocab.getty.edu/tgn/term/1008599641-ru","language":[{"_label":"Russian","id":"http://vocab.getty.edu/aat/300389168","type":"Language"}],"type":"Name"},{"content":"Ozeanien","id":"http://vocab.getty.edu/tgn/term/1005806438-de","language":[{"_label":"German","id":"http://vocab.getty.edu/aat/300388344","type":"Language"}],"type":"Name"},{"content":"Oseania","id":"http://vocab.getty.edu/tgn/term/1008599638-fi","language":[{"_label":"Finnish","id":"http://vocab.getty.edu/aat/300388299","type":"Language"}],"type":"Name"},{"content":"Okyanusya","id":"http://vocab.getty.edu/tgn/term/1005806403-tr","language":[{"_label":"Turkish","id":"http://vocab.getty.edu/aat/300389470","type":"Language"}],"type":"Name"},{"content":"โอเชียเนีย","id":"http://vocab.getty.edu/tgn/term/1005806426-th","language":[{"_label":"Thai","id":"http://vocab.getty.edu/aat/300389405","type":"Language"}],"type":"Name"},{"content":"オセアニア","id":"http://vocab.getty.edu/tgn/term/1005806407-ja","language":[{"_label":"Japanese","id":"http://vocab.getty.edu/aat/300388486","type":"Language"}],"type":"Name"},{"content":"Океанія","id":"http://vocab.getty.edu/tgn/term/1005806425-uk","language":[{"_label":"Ukrainian","id":"http://vocab.getty.edu/aat/300389489","type":"Language"}],"type":"Name"},{"content":"Châu
+        Đại Dương","id":"http://vocab.getty.edu/tgn/term/1005806405-vi","language":[{"_label":"Vietnamese","id":"http://vocab.getty.edu/aat/300389525","type":"Language"}],"type":"Name"}],"part_of":[{"_label":"World","classified_as":[{"_label":"preferred
+        parent","id":"http://vocab.getty.edu/aat/300449152","type":"Type"}],"id":"http://vocab.getty.edu/tgn/7029392","type":"Place"}],"subject_of":[{"classified_as":[{"_label":"descriptive
+        note","id":"http://vocab.getty.edu/aat/300435416","type":"Type"}],"content":"Oceania
+        comprises islands scattered throughout the Pacific Ocean (generally excluding
+        Japan, Indonesia, and the Philippines), but including Australia. The area
+        was home to Pleistocene cultures from 70,000 BCE, though now many sites lie
+        under water. It was apparently colonized by people from Asia and Europe, although
+        the origins of the early inhabitants of Australia is uncertain. The term may
+        sometimes be used as a synonym for \"Pacific Islands,\" although this term
+        more often refers to a smaller set of islands, excluding Australia.","language":[{"_label":"English","id":"http://vocab.getty.edu/aat/300388277","type":"Language"}],"type":"LinguisticObject"}],"type":"Place"}'
+  recorded_at: Tue, 08 Dec 2026 18:21:12 GMT
+- request:
+    method: post
+    uri: https://data.getty.edu/vocab/sparql
+    body:
+      encoding: UTF-8
+      string: query=PREFIX%20crm%3A%20%3Chttp%3A%2F%2Fwww.cidoc-crm.org%2Fcidoc-crm%2F%3E%0APREFIX%20rdfs%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX%20tgn%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Ftgn%2F%3E%0APREFIX%20aat%3A%20%3Chttp%3A%2F%2Fvocab.getty.edu%2Faat%2F%3E%0ASELECT%20%3Fancestor%20%3Flabel%20%3Flabel_en%20%3Ftype%20%3Fparent%20WHERE%20%7B%0A%20%20tgn%3A8728596%20crm%3AP89_falls_within%2B%20%3Fancestor%20.%0A%20%20%3Fancestor%20rdfs%3Alabel%20%3Flabel%20%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20crm%3AP2_has_type%20%3Ftype%20.%0A%20%20%3Ftype%20crm%3AP2_has_type%20aat%3A300435109%20.%0A%20%20OPTIONAL%20%7B%20%3Fancestor%20crm%3AP89_falls_within%20%3Fparent%20%7D%0A%20%20OPTIONAL%20%7B%0A%20%20%20%20%3Fancestor%20crm%3AP1_is_identified_by%20%3Fname%20.%0A%20%20%20%20%3Fname%20crm%3AP72_has_language%20aat%3A300388277%20%3B%0A%20%20%20%20%20%20%20%20%20%20crm%3AP140i_was_attributed_by%20%3Fassignment%20%3B%0A%20%20%20%20%20%20%20%20%20%20crm%3AP190_has_symbolic_content%20%3Flabel_en%0A%20%20%7D%0A%7D%20LIMIT%20500%0A
+    headers:
+      Accept:
+      - application/sparql-results+json
+      User-Agent:
+      - geomash/0.5.9
+      Expect:
+      - ''
+      Content-Type:
+      - application/x-www-form-urlencoded
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - envoy
+      Date:
+      - Tue, 08 Dec 2026 18:32:26 GMT
+      X-Amzn-Requestid:
+      - 00d12b76-d576-4089-f1c3-cf95ce822d66
+      Content-Type:
+      - application/sparql-results+json; charset=UTF-8
+      Content-Length:
+      - '16804'
+      X-Lodgateway-Capabilities:
+      - 'JSON-LD: ''True'', Subaddressing: ''True'', Versioning: ''True'''
+      Cache-Control:
+      - no-cache
+      Vary:
+      - Accept-Encoding
+      Access-Control-Allow-Origin:
+      - "*"
+      X-Envoy-Upstream-Service-Time:
+      - '96'
+    body:
+      encoding: UTF-8
+      string: '{"head":{"vars":["ancestor","label","label_en","type","parent"]},"results":{"bindings":[{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label":{"type":"literal","value":"Oceania"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387575"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Oceania"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label":{"type":"literal","value":"Oceania"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128176"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Oceania"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label":{"type":"literal","value":"Oceania"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387346"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Oceania"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label":{"type":"literal","value":"Oceania"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387105"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label_en":{"type":"literal","value":"Oceania"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005670"},"label":{"type":"literal","value":"Samoa
+        Islands"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387347"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label_en":{"type":"literal","value":"Samoa
+        Islands"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005670"},"label":{"type":"literal","value":"Samoa
+        Islands"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386853"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label_en":{"type":"literal","value":"Samoa
+        Islands"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label":{"type":"literal","value":"North
+        and Central America"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128176"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label":{"type":"literal","value":"North
+        and Central America"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387105"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label":{"type":"literal","value":"World"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387575"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label_en":{"type":"literal","value":"World"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7029392"},"label":{"type":"literal","value":"World"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386699"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label_en":{"type":"literal","value":"World"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387176"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300135982"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386853"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387176"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300135982"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386853"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000006"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387176"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005670"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005670"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300135982"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005670"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005667"},"label":{"type":"literal","value":"American
+        Samoa"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386853"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/7005670"},"label_en":{"type":"literal","value":"American
+        Samoa"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label":{"type":"literal","value":"North
+        American Free Trade Agreement"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300000853"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label":{"type":"literal","value":"North
+        American Free Trade Agreement"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300025948"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label":{"type":"literal","value":"Top
+        of the TGN hierarchy"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300386699"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000000"},"label":{"type":"literal","value":"Top
+        of the TGN hierarchy"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387516"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387174"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387053"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128207"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/1000001"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387174"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387054"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300387053"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label_en":{"type":"literal","value":"United
+        States"}},{"ancestor":{"type":"uri","value":"http://vocab.getty.edu/tgn/7012149"},"label":{"type":"literal","value":"United
+        States"},"type":{"type":"uri","value":"http://vocab.getty.edu/aat/300128207"},"parent":{"type":"uri","value":"http://vocab.getty.edu/tgn/8725217"},"label_en":{"type":"literal","value":"United
+        States"}}]}}'
+  recorded_at: Tue, 08 Dec 2026 18:32:26 GMT
+recorded_with: VCR 6.4.1

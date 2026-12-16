@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: ['**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Ruby ${{ matrix.ruby }} / ${{ matrix.gemfile }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # Ruby 4.0 is not a required check yet; its failures do not block.
+    continue-on-error: ${{ matrix.ruby == '4.0.10' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        ruby: ['3.3.14', '3.4.13', '4.0.10']
+        gemfile: [rails_7.2, rails_8_stable, rails_8_1_stable]
+    env:
+      BUNDLE_GEMFILE: gemfiles/${{ matrix.gemfile }}.gemfile
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: ${{ matrix.ruby }}
+          bundler-cache: true
+      # The suite is offline: WebMock refuses real HTTP and VCR replays cassettes.
+      - run: bundle exec rake test
+
+  rubocop:
+    name: RuboCop
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4.13'
+          bundler-cache: true
+      - run: bundle exec rubocop

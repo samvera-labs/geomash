@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "address_components": [
+        { "long_name": "North Macedonia", "short_name": "MK", "types": ["country", "political"] }
+      ],
+      "formatted_address": "North Macedonia",
+      "geometry": {
+        "bounds": {
+          "northeast": { "lat": 42.3736, "lng": 23.0340 },
+          "southwest": { "lat": 40.8536, "lng": 20.4529 }
+        },
+        "location": { "lat": 41.608635, "lng": 21.745275 },
+        "location_type": "APPROXIMATE",
+        "viewport": {
+          "northeast": { "lat": 42.3736, "lng": 23.0340 },
+          "southwest": { "lat": 40.8536, "lng": 20.4529 }
+        }
+      },
+      "place_id": "test-place-macedonia",
+      "types": ["country", "political"]
+    }
+  ],
+  "status": "OK"
+}

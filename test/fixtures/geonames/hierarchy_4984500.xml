@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<geonames style="FULL">
+<geoname>
+<toponymName>Earth</toponymName>
+<name>Earth</name>
+<lat>0</lat>
+<lng>0</lng>
+<geonameId>6295630</geonameId>
+<countryCode></countryCode>
+<countryName></countryName>
+<fcl>L</fcl>
+<fcode>AREA</fcode>
+<fclName>parks,area, ...</fclName>
+<fcodeName>area</fcodeName>
+<population>6814400000</population>
+</geoname>
+<geoname>
+<toponymName>North America</toponymName>
+<name>North America</name>
+<lat>46.07323</lat>
+<lng>-100.54688</lng>
+<geonameId>6255149</geonameId>
+<countryCode></countryCode>
+<countryName></countryName>
+<fcl>L</fcl>
+<fcode>CONT</fcode>
+<fclName>parks,area, ...</fclName>
+<fcodeName>continent</fcodeName>
+<population>0</population>
+</geoname>
+<geoname>
+<toponymName>United States</toponymName>
+<name>United States</name>
+<lat>39.76</lat>
+<lng>-98.5</lng>
+<geonameId>6252001</geonameId>
+<countryCode>US</countryCode>
+<countryName>United States</countryName>
+<fcl>A</fcl>
+<fcode>PCLI</fcode>
+<fclName>country, state, region,...</fclName>
+<fcodeName>independent political entity</fcodeName>
+<population>310232863</population>
+<bbox>
+<west>-179.15</west>
+<north>71.39</north>
+<east>179.77</east>
+<south>18.91</south>
+</bbox>
+</geoname>
+<geoname>
+<toponymName>Michigan</toponymName>
+<name>Michigan</name>
+<lat>44.25029</lat>
+<lng>-85.50033</lng>
+<geonameId>5001836</geonameId>
+<countryCode>US</countryCode>
+<countryName>United States</countryName>
+<fcl>A</fcl>
+<fcode>ADM1</fcode>
+<fclName>country, state, region,...</fclName>
+<fcodeName>first-order administrative division</fcodeName>
+<population>9883640</population>
+</geoname>
+<geoname>
+<toponymName>Montmorency County</toponymName>
+<name>Montmorency County</name>
+<lat>45.02453</lat>
+<lng>-84.12922</lng>
+<geonameId>4999830</geonameId>
+<countryCode>US</countryCode>
+<countryName>United States</countryName>
+<fcl>A</fcl>
+<fcode>ADM2</fcode>
+<fclName>country, state, region,...</fclName>
+<fcodeName>second-order administrative division</fcodeName>
+<population>9765</population>
+</geoname>
+<geoname>
+<toponymName>Atlanta</toponymName>
+<name>Atlanta</name>
+<lat>45.00473</lat>
+<lng>-84.14389</lng>
+<geonameId>4984500</geonameId>
+<countryCode>US</countryCode>
+<countryName>United States</countryName>
+<fcl>P</fcl>
+<fcode>PPLA2</fcode>
+<fclName>city, village,...</fclName>
+<fcodeName>seat of a second-order administrative division</fcodeName>
+<population>800</population>
+<bbox>
+<west>-84.18404</west>
+<north>45.01697</north>
+<east>-84.11884</east>
+<south>44.9886</south>
+</bbox>
+</geoname>
+</geonames>
